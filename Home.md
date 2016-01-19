@@ -1,6 +1,6 @@
 Welcome to the 1DV411_crossfitKalmar wiki!
 
-Projektnamn: Project X
+Projektnamn: Project X  
 **Kund med kontaktuppgifter**
 Johan Roth
 johan.roth79@gmail.com  
