@@ -18,6 +18,10 @@ Kevin Amilund Nilsson (kn222gn)
 **Projektets mål**  
 **Resursplan**  
 **Tidplan för projektet, med milstolpar för deadlines**  
+Vecka 5 Inception Major Milestone  
+Vecka 7 Elaboration Major Milestone  
+Vecka 10 Construction Major Milestone  
+Vecka 11 Transition. (Klara)  
 **Kommunikationsplan**  
 **Projektorganisation**  
 **Ansvarsfördelning**  
