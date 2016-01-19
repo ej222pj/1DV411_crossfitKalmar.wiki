@@ -1,6 +1,9 @@
 Welcome to the 1DV411_crossfitKalmar wiki!
 
-**Projektnamn: Project X**      
+**Projektnamn: Project X**  
+
+---  
+
 **Kund med kontaktuppgifter**  
 Johan Roth  
 johan.roth79@gmail.com    
@@ -13,6 +16,7 @@ johan.roth79@gmail.com
 * Eric Sjöström Jennerstrand (ej222pj)  
 * Kristoffer Svensson (ks222rt)  
 * Kevin Amilund Nilsson (kn222gn)  
+
 **Bakgrund till projektets uppkomst**  
 **Syfte med projektet**  
 **Projektets mål**  
