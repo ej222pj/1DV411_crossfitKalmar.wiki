@@ -13,11 +13,11 @@ Filip Rydberg (fr222cy)
 Eric Sjöström Jennerstrand (ej222pj)  
 Kristoffer Svensson (ks222rt)  
 Kevin Amilund Nilsson (kn222gn)  
-Bakgrund till projektets uppkomst
-Syfte med projektet
-Projektets mål
-Resursplan
-Tidplan för projektet, med milstolpar för deadlines
-Kommunikationsplan
-Projektorganisation
-Ansvarsfördelning
+**Bakgrund till projektets uppkomst**  
+**Syfte med projektet**  
+**Projektets mål**  
+**Resursplan**  
+**Tidplan för projektet, med milstolpar för deadlines**  
+**Kommunikationsplan**  
+**Projektorganisation**  
+**Ansvarsfördelning**  
