@@ -6,30 +6,29 @@ Johan Roth
 johan.roth79@gmail.com    
 0709-35 87 54    
 **Uppdragstagare med kontaktuppgifter**    
-Linus Anderson (la222tc)  
-Patrik Erlandsson (pe22dw)  
-Kim Nilsson (kn222gp)  
-Filip Rydberg (fr222cy)  
-Eric Sjöström Jennerstrand (ej222pj)  
-Kristoffer Svensson (ks222rt)  
-Kevin Amilund Nilsson (kn222gn)  
+* Linus Anderson (la222tc)  
+* Patrik Erlandsson (pe22dw)  
+* Kim Nilsson (kn222gp)  
+* Filip Rydberg (fr222cy)  
+* Eric Sjöström Jennerstrand (ej222pj)  
+* Kristoffer Svensson (ks222rt)  
+* Kevin Amilund Nilsson (kn222gn)  
 **Bakgrund till projektets uppkomst**  
 **Syfte med projektet**  
 **Projektets mål**  
 **Resursplan**  
 **Tidplan för projektet, med milstolpar för deadlines**  
-Vecka 5 Inception Major Milestone  
-Vecka 7 Elaboration Major Milestone  
-Vecka 10 Construction Major Milestone  
-Vecka 11 Transition. (Klara)  
+* Vecka 5 Inception Major Milestone  
+* Vecka 7 Elaboration Major Milestone  
+* Vecka 10 Construction Major Milestone  
+* Vecka 11 Transition. (Klara)  
 **Kommunikationsplan**  
 **Projektorganisation**  
 **Ansvarsfördelning**  
-Linus Anderson (la222tc): Kund/Krav-ansvarig.    
-Kristoffer Svensson (ks222rt): Projektledare.  
-Kevin Amilund Nilsson (kn222gn): Testansvarig.  
-Eric Sjöström Jennerstrand(ej222pj): Projektledare.  
-Filip Rydberg (fr222cy): Tekniskt-ansvarig.  
-Kim Nilsson (kn222gp): Tekniskt-ansvarig.  
-Patrik Erlandsson (pe22dw): Kund/Krav-ansvarig.  
-
+* Linus Anderson (la222tc): Kund/Krav-ansvarig.    
+* Kristoffer Svensson (ks222rt): Projektledare.  
+* Kevin Amilund Nilsson (kn222gn): Testansvarig.  
+* Eric Sjöström Jennerstrand(ej222pj): Projektledare.  
+* Filip Rydberg (fr222cy): Tekniskt-ansvarig.  
+* Kim Nilsson (kn222gp): Tekniskt-ansvarig.  
+* Patrik Erlandsson (pe22dw): Kund/Krav-ansvarig.  
