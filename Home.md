@@ -26,10 +26,10 @@ Vecka 11 Transition. (Klara)
 **Projektorganisation**  
 **Ansvarsfördelning**  
 Linus Anderson (la222tc): Kund/Krav-ansvarig.    
-Kristoffer Svensson (ks222rt): Kund/Krav-ansvarig.  
+Kristoffer Svensson (ks222rt): Projektledare.  
 Kevin Amilund Nilsson (kn222gn): Testansvarig.  
 Eric Sjöström Jennerstrand(ej222pj): Projektledare.  
 Filip Rydberg (fr222cy): Tekniskt-ansvarig.  
-Kim Nilsson (kn222gp): -.  
-Patrik Erlandsson (pe22dw): -.  
+Kim Nilsson (kn222gp): Tekniskt-ansvarig.  
+Patrik Erlandsson (pe22dw): Kund/Krav-ansvarig.  
 
