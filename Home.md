@@ -47,7 +47,13 @@ johan.roth79@gmail.com
 ---  
 
 **Kommunikationsplan**  
+
+---  
+
 **Projektorganisation**  
+
+---  
+
 **Ansvarsfördelning**  
 * Linus Anderson (la222tc): Kund/Krav-ansvarig.    
 * Kristoffer Svensson (ks222rt): Projektledare.  
