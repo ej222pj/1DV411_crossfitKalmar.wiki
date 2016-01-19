@@ -1,7 +1,10 @@
 Welcome to the 1DV411_crossfitKalmar wiki!
 
 Projektnamn: Project X
-Kund med kontaktuppgifter:  Johan Roth  johan.roth79@gmail.com, 0709-35 87 54  
+**Kund med kontaktuppgifter**
+Johan Roth
+johan.roth79@gmail.com  
+0709-35 87 54  
 Uppdragstagare med kontaktuppgifter: 
 Linus Anderson (la222tc)  
 Patrik Erlandsson (pe22dw)  
