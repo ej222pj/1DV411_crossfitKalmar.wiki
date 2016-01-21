@@ -19,4 +19,26 @@ Text
 **Sannolikhetsstrategi**
 
 Text
+
+### R2 - Komma igång
+
+**Beskrivning**
+
+Skaparen av programmet visste inte att det hade blivit ett skolprojekt av detta. Kan gå åt lite extra tid att involvera honom på det sätt han önskar.
+
+* Sannolikhet: 3
+* Konsekvens: 4
+* Prioritet: 12 ?
+ 
+**Bevakningsstrategi**
+
+Text
+
+**Konsekvensstrategi**
+
+Text
+
+**Sannolikhetsstrategi**
+
+Text
  
