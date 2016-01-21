@@ -13,6 +13,9 @@ Johan Roth
 johan.roth79@gmail.com    
 0709-35 87 54    
 
+Johan Lundström
+lundstrom.se@gmail.com
+
 ---  
 
 **Uppdragstagare med kontaktuppgifter**    
