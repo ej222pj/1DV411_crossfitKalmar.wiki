@@ -1,6 +1,6 @@
 ##1DV411_crossfitKalmar
 
-**Projektnamn: Project X**  
+**Projektnamn: Crosstag**  
 
 ---  
 
@@ -28,7 +28,7 @@ johan.roth79@gmail.com
 
 **Syfte med projektet**  
 
----  
+Utöka ett fungerande tag-system med funktioner såsom statistik, kunduppgifter mm. för att underlätta medlemshantering för gymägarna och skapa mervärde för alla medlemmar.
 
 **Projektets mål**  
 
