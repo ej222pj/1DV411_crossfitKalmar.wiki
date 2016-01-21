@@ -1,3 +1,5 @@
+[Start](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki)
+
 ### R1 - Nytt språk
 
 **Beskrivning**
