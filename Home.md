@@ -4,7 +4,7 @@
 
 https://github.com/lundstrj/crosstag  
 
-1. Risklista<https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Risklista>
+1. [Risklista](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Risklista)
 
 ---  
 
