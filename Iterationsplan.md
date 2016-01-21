@@ -11,7 +11,7 @@
 * Alla har läst minst en projektrapport från något föregående år. Synpunkter sammanfattas och gås igenom på handledarmötet.
 * Fundera över och ge förslag på hur ni skall hantera olika ambitionsnivåer i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.
 * ~~Fundera över hur konflikter skall lösas i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.~~
-* Projektplanen påbörjas. Så mycket som möjligt nedan skall finnas med. Dock kan det i många fall kräva ett kundmöte innan allt kan fastställas.  
+* ~~Projektplanen påbörjas. Så mycket som möjligt nedan skall finnas med. Dock kan det i många fall kräva ett kundmöte innan allt kan fastställas.~~  
 
 Projektplanen skall innehålla:
 * Projektnamn
