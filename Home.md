@@ -9,11 +9,13 @@ https://github.com/lundstrj/crosstag
 ---  
 
 **Kund med kontaktuppgifter**  
+Kund:  
 Johan Roth  
 johan.roth79@gmail.com    
 0709-35 87 54    
 
-Johan Lundström
+Grundutvecklare:  
+Johan Lundström  
 lundstrom.se@gmail.com
 
 ---  
