@@ -30,6 +30,8 @@ johan.roth79@gmail.com
 
 Utöka ett fungerande tag-system med funktioner såsom statistik, kunduppgifter mm. för att underlätta medlemshantering för gymägarna och skapa mervärde för alla medlemmar.
 
+---
+
 **Projektets mål**  
 
 ---  
