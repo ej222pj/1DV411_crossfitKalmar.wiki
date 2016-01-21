@@ -1,7 +1,7 @@
 ##Vecka 3 (Uppstart)
 
 ###Uppgifter
-* Introduktionsföreläsning Tisdag 19/1 9:15-10:00, Ny105 och online
+* ~~Introduktionsföreläsning Tisdag 19/1 9:15-10:00, Ny105 och online~~
 * En kontakt skall etableras med er kund, gärna ett kundmöte denna vecka om det går.
 * Roller ska fördelas: Projektledare, Testansvarig, Tekniskt-ansvarig, Kund/Krav-ansvarig
 * Alla är medvetna om respektive grupps respositorium och har koll på versionshantering.
