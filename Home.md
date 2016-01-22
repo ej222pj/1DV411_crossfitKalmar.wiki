@@ -34,7 +34,7 @@ lundstrom.se@gmail.com
 
 **Bakgrund till projektets uppkomst**  
 
-CrossFit Kalmar har funnits sedan 2008 och har sedan dess vuxit mer och mer för varje år. Ju fler medlemmar som kommit till desto svårare har det blivit att hålla koll på när och hur ofta folk tränar. Någon gång under 2014 började Johan Lundström bygga på ett tag-system som skulle underlätta hantering av alla medlemmar. Systemet blev så pass klart att det gick att "scanna" en tag som datorn kände av, men ingen direkt koppling till CrossFit Kalmars verksamhet. När Johan var på besök under julen 2015 så pratade Johan och Patrik om detta och att det kanske skulle kunna bli ett bra skolprojekt att bygga på mer funktionalitet i systemet beroende på vad gymägarna vill ha. Så blev det!
+CrossFit Kalmar har funnits sedan 2008 och har sedan dess vuxit mer och mer för varje år. Ju fler medlemmar som kommit till desto svårare har det blivit att hålla koll på när och hur ofta folk tränar. Någon gång under 2014 började Johan Lundström bygga på ett tag-system som skulle underlätta hanteringen av alla medlemmar. Systemet blev så pass klart att det gick att "scanna" en tag som datorn kände av, men det hade ännu ingen direkt koppling till CrossFit Kalmars verksamhet. När Johan var på besök under julen 2015 så pratade Johan och Patrik om detta och att det kanske skulle kunna bli ett bra skolprojekt att bygga på mer funktionalitet i systemet beroende på vad gymägarna ville ha. Så blev det!
 
 ---  
 
