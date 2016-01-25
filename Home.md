@@ -46,7 +46,7 @@ Utöka ett fungerande tag-system med funktioner såsom statistik, kunduppgifter 
 ---
 
 **Projektets mål**  
-Målet med projectet är att leverera en slutprodukt till CrossFit Kalmar, vars funktionalitet är ett tag-system.
+Målet med projektet är att leverera en slutprodukt till CrossFit Kalmar, vars funktionalitet är ett tag-system.
 Till detta tag-systemet ska det finnas en databas med medlemsregister och när en medlem "blippar" sin tag ska det, i ett webbinterface, visas information så som namn, statistik, personbästa, med mera. 
 
 ---  
