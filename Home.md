@@ -4,7 +4,6 @@
 
 [Tidigare version av crosstag](https://github.com/lundstrj/crosstag)  
 [Projektkalender](https://calendar.google.com/calendar/render?mode=day&date=20160125T105924&pli=1#main_7%7Cweek)    
-
 [Tidslogg](https://docs.google.com/spreadsheets/d/1eLg_zzfjnxw0spCltzhNCNHh47BlhOutaZyRoQCn_Q4/edit#gid=372339645)    
 
 1. [Risklista](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Risklista)
