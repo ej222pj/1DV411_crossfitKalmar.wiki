@@ -68,8 +68,8 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
 
 **Kommunikationsplan**   
 
-Användning av Slack / Discord samt skype  
-
+Användning av Slack / Discord samt skype.    
+[Projektkalender](https://calendar.google.com/calendar/render?mode=day&date=20160125T105924&pli=1#main_7)  
 ---  
 
 
