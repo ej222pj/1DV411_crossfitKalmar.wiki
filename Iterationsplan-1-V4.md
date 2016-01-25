@@ -22,7 +22,7 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 #### Mål Iteration 1
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
-|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0.5 h|0 h|
+|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0.5 h|0.5 h|
 |Visionen påbörjas|0 h|0 h|
 |Kravspecifikation påbörjas|0 h|0 h|
 |Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet|0 h|0 h|
