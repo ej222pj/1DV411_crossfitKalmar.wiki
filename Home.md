@@ -57,6 +57,9 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
 
 **Resursplan**  
 
+180 timmar per person fördelat på 9 veckor.
+Rapporteras i ett gemensamt dokument.
+
 ---  
 
 **Tidplan för projektet, med milstolpar för deadlines**  
