@@ -2,8 +2,8 @@
 
 **Projektnamn: Crosstag**  
 
-https://github.com/lundstrj/crosstag  
-[Kalender](https://calendar.google.com/calendar/render?mode=day&date=20160125T105924&pli=1#main_7)  
+[Tidigare version av crosstag](https://github.com/lundstrj/crosstag)  
+[Projektkalender](https://calendar.google.com/calendar/render?mode=day&date=20160125T105924&pli=1#main_7)  
 
 1. [Risklista](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Risklista)
 2. [Iterationsplan](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan)
