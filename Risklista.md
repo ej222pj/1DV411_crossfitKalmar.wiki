@@ -42,5 +42,15 @@ Text
 
 **Sannolikhetsstrategi**
 
-Text
- 
+Text  
+
+### R3 - Jobba med Branches  
+
+**Beskrivning**  
+
+Ingen i gruppen har jobbat med branches i git tidigare.  
+
+
+### R4 - Jobba med Python i Linux
+
+**Beskrivning**  
