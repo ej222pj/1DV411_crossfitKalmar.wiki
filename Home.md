@@ -66,8 +66,9 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
 
 ---  
 
-**Kommunikationsplan**  
+**Kommunikationsplan**   
 
+---  
 Användning av Slack / Discord samt skype  
 ---  
 
