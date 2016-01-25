@@ -42,6 +42,13 @@ Projektplanen skall innehålla:
 * Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)
 * Iterationsplan  
 
+###Övrigt (punkter från Johan L)
+* Crossfitlokalen som dedikerad plats? (försöka fixa skrivbord till datorerna) - Patrik kollar!
+* Gemensam kalender som vi skriver in planerade arbetstillfällen i
+* Helst ha Linux som utvecklingsmiljö i projektet (går att köra genom Virtual Box)
+* Gärna ha hittat på något tillsammans - träning/öl/vadsomhelst tills Johan dyker upp på plats runt den 4:e februari.
+* Bestämma oss för en tid som passar för en inledande "standup" på varje arbetstillfälle (man berättar vad man planerar att göra under arbetstillfället i stort sett..)
+
 ---  
 
 ##Vecka 5 (Iteration 2, Inception)
