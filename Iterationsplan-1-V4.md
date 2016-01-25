@@ -15,7 +15,9 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Alla har läst minst en projektrapport från något föregående år. Synpunkter sammanfattas och gås igenom på handledarmötet.|1 h|1 h|
 |Fundera över och ge förslag på hur ni skall hantera olika ambitionsnivåer i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.|0.5 h|0.5 h|
 |Fundera över hur konflikter skall lösas i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.|0.5 h|0.5 h|
-|Projektplanen påbörjas. Så mycket som möjligt nedan skall finnas med. Dock kan det i många fall kräva ett kundmöte innan allt kan fastställas.|1 h|1 h|
+|Projektplanen påbörjas. Så mycket som möjligt nedan skall finnas med. Dock kan det i många fall kräva ett kundmöte innan allt kan fastställas.|1 h|1 h|  
+|Total tid.|7.5 h|7.5 h|  
+
 
 #### Mål Iteration 1
 |Uppgift|Skattad Tid|Verklig tid|
