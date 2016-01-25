@@ -54,3 +54,5 @@ Ingen i gruppen har jobbat med branches i git tidigare.
 ### R4 - Jobba med Python i Linux
 
 **Beskrivning**  
+
+Nytt för samtliga
