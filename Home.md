@@ -50,7 +50,7 @@ Utöka ett fungerande tag-system med funktioner såsom statistik, kunduppgifter 
 
 Målet med projektet är att leverera en slutprodukt till CrossFit Kalmar, vars funktionalitet är ett tag-system.
 Till detta tag-systemet ska det finnas en databas med medlemsregister och när en medlem "blippar" sin tag ska det, i ett webbinterface, visas information så som namn, statistik, personbästa, med mera. 
-Utöver att leverera en produkt till kund så är även ett mål att lära oss koda i "Python", då ingen av oss i gruppen har några tidigare erfarenheter av det språket.
+Utöver att leverera en produkt till kund så är även ett mål att lära oss koda i "Python", då ingen av oss i gruppen har några tidigare erfarenheter av det språket. Vi har också som mål att lära oss att samarbeta bra i en större grupp samt att kunna ha ett bra workflow i Git med olika branches.
 
 ---  
 
