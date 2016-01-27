@@ -2,7 +2,7 @@
 
 **Introduktion**
 
-Vårt projekt innebär att vi ska bygga vidare på ett existerande tag-system åt vår kund Crossfit Kalmar. Tag-systemet som kallas för Crosstag är skapat av Johan Lundström och är skrivet i programmeringsspråket Python. Johan Lundström kommer att vara delaktig i projektet från början till slut som produktägare.
+Vårt projekt innebär att vi ska bygga vidare på ett existerande tag-system åt vår kund Crossfit Kalmar. Tag-systemet som kallas för Crosstag är skapat av Johan Lundström och är skrivet i programmeringsspråket Python. Johan Lundström kommer att vara delaktig i projektet från början till slut som produktägare. Målet är att producera en produkt som erbjuder det som Crossfit Kalmar behöver för att förbättra hanteringen av sina medlemmar.
 
 **Krav**
 
@@ -15,10 +15,14 @@ I nuläget har vår kontaktperson Johan Roth på Crossfit Kalmar kommit med någ
 * Någon sorts tävling för att få igång "blippandet" och motivera till träning
 * Ordna med autogiro
 
-**Product/Solution Overview**
+**Produktöversikt?**
 
-**Major Features (Optional)**
 
-**Scope & Limitations**
+**Begränsningar?**
 
-**Other Needs**
+
+**Tidsåtgång**
+
+Projektet kommer löpa under 9 veckor med 180 avsatta timmar per person.
+
+
