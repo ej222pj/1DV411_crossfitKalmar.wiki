@@ -7,9 +7,9 @@
 * ~~En kontakt skall etableras med er kund, gärna ett kundmöte denna vecka om det går.~~
 * ~~Roller ska fördelas: Projektledare, Testansvarig, Tekniskt-ansvarig, Kund/Krav-ansvarig~~
 * ~~Alla är medvetna om respektive grupps respositorium och har koll på versionshantering.~~
-* Alla är medvetna om processen och arbetsmomenten som skall genomföras.
-* Alla har läst minst en projektrapport från något föregående år. Synpunkter sammanfattas och gås igenom på handledarmötet.
-* Fundera över och ge förslag på hur ni skall hantera olika ambitionsnivåer i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.
+* ~~Alla är medvetna om processen och arbetsmomenten som skall genomföras.~~
+* ~~Alla har läst minst en projektrapport från något föregående år. Synpunkter sammanfattas och gås igenom på handledarmötet.~~
+* ~~Fundera över och ge förslag på hur ni skall hantera olika ambitionsnivåer i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.~~
 * ~~Fundera över hur konflikter skall lösas i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.~~
 * ~~Projektplanen påbörjas. Så mycket som möjligt nedan skall finnas med. Dock kan det i många fall kräva ett kundmöte innan allt kan fastställas.~~  
 
@@ -35,19 +35,21 @@ Projektplanen skall innehålla:
 ##Vecka 4 (Iteration 1, Inception)
 
 ###Uppgifter
-* Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.
-* Visionen påbörjas
-* Kravspecifikation påbörjas
+* ~~Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter~~
+* ~~Visionen påbörjas~~
+* ~~Kravspecifikation påbörjas~~
 * Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet
 * Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)
 * Iterationsplan  
 
 ###Övrigt (punkter från Johan L)
-* Crossfitlokalen som dedikerad plats? (försöka fixa skrivbord till datorerna) - Patrik kollar!
-* Gemensam kalender som vi skriver in planerade arbetstillfällen i
-* Helst ha Linux som utvecklingsmiljö i projektet (går att köra genom Virtual Box)
+* ~~Kolla om det går bra att sitta och jobba i crossfitlokalen~~
+* ~~Gemensam kalender som vi skriver in planerade arbetstillfällen i~~
+* ~~Helst ha Linux som utvecklingsmiljö i projektet (går att köra genom Virtual Box)~~
 * Gärna ha hittat på något tillsammans - träning/öl/vadsomhelst tills Johan dyker upp på plats runt den 4:e februari.
-* Bestämma oss för en tid som passar för en inledande "standup" på varje arbetstillfälle (man berättar vad man planerar att göra under arbetstillfället i stort sett..)
+* Skrivbord/bänkar till övervåningen i crossfitlokalen - Väntar på svar!
+* Bestämma oss för en tid som passar för "standup" varje dag
+* Bestämma vilken tider vi dyker upp på "kontoret" varje dag
 
 ---  
 
