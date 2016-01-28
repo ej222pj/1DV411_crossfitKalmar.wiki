@@ -15,12 +15,6 @@ I nuläget har vår kontaktperson Johan Roth på Crossfit Kalmar kommit med någ
 * Någon sorts tävling för att få igång "blippandet" och motivera till träning
 * Ordna med autogiro
 
-**Produktöversikt?**
-
-
-**Begränsningar?**
-
-
 **Tidsåtgång**
 
 Projektet kommer löpa under 9 veckor med 180 avsatta timmar per person.
