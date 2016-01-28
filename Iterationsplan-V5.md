@@ -23,4 +23,5 @@
 |Iterationsplan |0.5 h|0 h|
 |Systemtest och testrapport |2 h|0 h|
 |Skicka material till referensgrupp |1 h|0 h|
-|Tid totalt i projektet| 92 | 0 h|
+|Möte med Johan i boxen |5 h|0 h|
+|Tid totalt i projektet| 132 h | 0 h|
