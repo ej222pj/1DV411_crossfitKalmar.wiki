@@ -12,19 +12,15 @@
 |Läsa på om Python|1 h|1 h|
 |Tid totalt i projektet|   | 136 h|
 
-###Uppgifter
-* ~~Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter~~
-* ~~Visionen påbörjas~~
-* ~~Kravspecifikation påbörjas~~
-* Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet
-* Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)
-* Iterationsplan  
-
-###Övrigt (punkter från Johan L)
-* ~~Kolla om det går bra att sitta och jobba i crossfitlokalen~~
-* ~~Gemensam kalender som vi skriver in planerade arbetstillfällen i~~
-* ~~Helst ha Linux som utvecklingsmiljö i projektet (går att köra genom Virtual Box)~~
-* Gärna ha hittat på något tillsammans - träning/öl/vadsomhelst tills Johan dyker upp på plats runt den 4:e februari.
-* Skrivbord/bänkar till övervåningen i crossfitlokalen - Väntar på svar!
-* Bestämma oss för en tid som passar för "standup" varje dag
-* Bestämma vilken tider vi dyker upp på "kontoret" varje dag
+#### Planering Iteration 2
+|Uppgift|Skattad Tid|Verklig tid|
+|---|---|---|---|
+|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0.5 h|0 h|
+|Visionen godkänns av kund |0,5 h|0 h|
+|Fortsatt implementation |3 h|0 h|
+|Testspecifikation påbörjas |2 h|0 h|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|2 h|0 h|
+|Iterationsplan |0.5 h|0 h|
+|Systemtest och testrapport |2 h|0 h|
+|Skicka material till referensgrupp |1 h|0 h|
+|Tid totalt i projektet| 92 | 0 h|
