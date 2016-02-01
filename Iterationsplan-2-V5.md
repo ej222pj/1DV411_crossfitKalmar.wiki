@@ -1,4 +1,4 @@
-#### Tidsrapport Iteration 1
+#### Tidsrapport Iteration 1 V4
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0.5 h|0,5 h|
@@ -24,4 +24,5 @@
 |Systemtest och testrapport |2 h|0 h|
 |Skicka material till referensgrupp |1 h|0 h|
 |Möte med Johan i boxen |5 h|0 h|
-|Tid totalt i projektet| 132 h | 0 h|
+|Kolla upp boxlog |3 h|0 h|
+|Tid totalt i projektet| 156 h | 0 h|
