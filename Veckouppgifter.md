@@ -55,7 +55,7 @@ Projektplanen skall innehålla:
 ##Vecka 5 (Iteration 2, Inception)
 
 ###Uppgifter
-* Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.
+* ~~Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.~~
 * Vision godkäns och signeras av kund
 * Implementationen fortsätter, fokusera på att undersöka teknisk storlek och genomförbarhet, undersök en möjligt mjukvaruarkitektur
 * Testspecifikation påbörjas
