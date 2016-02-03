@@ -9,6 +9,7 @@
 * Skapa separat övningstabell - 
 * Webbsida som visas vid taggning -
 * Lägga till mer info i viewer vid taggning -  
+* Sammanställa allt vi har gjort till vårt kursrepo - 
 
 **Önskemål från kund**
 
