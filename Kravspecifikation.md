@@ -7,8 +7,8 @@
 * Statistik totala antalet taggningar - check!
 * Skapa relationer i databas - 
 * Skapa separat övningstabell - 
-
-* Webbsida som visas vid taggning - 
+* Webbsida som visas vid taggning -
+* Lägga till mer info i viewer vid taggning -  
 
 **Önskemål från kund**
 
