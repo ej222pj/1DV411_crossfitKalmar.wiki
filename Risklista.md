@@ -57,3 +57,6 @@ Skaparen av programmet visste inte att det hade blivit ett skolprojekt av detta.
 * Prioritet: 4 (12)
 
 **Strategi**
+
+* Dialog på Discord om vad som behöver göras varje dag.
+* Personligt möte fredag 5/2.
