@@ -6,21 +6,9 @@
 
 Python är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå programmet.
 
-* Sannolikhet: 5
-* Konsekvens: 5
-* Prioritet: 25
- 
-**Bevakningsstrategi**
-
-Text
-
-**Konsekvensstrategi**
-
-Text
-
-**Sannolikhetsstrategi**
-
-Text
+* Sannolikhet: 4
+* Konsekvens: 4
+* Prioritet: 16
 
 ### R2 - Ny utvecklingsmiljö
 
@@ -28,21 +16,9 @@ Text
 
 Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur allting fungerar.
 
-* Sannolikhet: 4
-* Konsekvens: 5
-* Prioritet: 20
- 
-**Bevakningsstrategi**
-
-Text
-
-**Konsekvensstrategi**
-
-Text
-
-**Sannolikhetsstrategi**
-
-Text
+* Sannolikhet: 3
+* Konsekvens: 4
+* Prioritet: 12
 
 ### R3 - Branches
 
@@ -50,21 +26,9 @@ Text
 
 Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå arbetsflödet.
 
-* Sannolikhet: 4
-* Konsekvens: 4
-* Prioritet: 16
- 
-**Bevakningsstrategi**
-
-Text
-
-**Konsekvensstrategi**
-
-Text
-
-**Sannolikhetsstrategi**
-
-Text
+* Sannolikhet: 3
+* Konsekvens: 3
+* Prioritet: 9
 
 ### R4 - Komma igång
 
@@ -72,18 +36,6 @@ Text
 
 Skaparen av programmet visste inte att det hade blivit ett skolprojekt av detta. Kan gå åt lite extra tid att involvera honom på det sätt han önskar.
 
-* Sannolikhet: 2
+* Sannolikhet: 1
 * Konsekvens: 4
-* Prioritet: 8
- 
-**Bevakningsstrategi**
-
-Text
-
-**Konsekvensstrategi**
-
-Text
-
-**Sannolikhetsstrategi**
-
-Text  
+* Prioritet: 4
