@@ -1,6 +1,6 @@
 ## Kravspecifikation
 
-**To do**
+**Stuff to do**
 
 * Statistik män/kvinnor - check!
 * Statistik taggningar män/kvinnor - check!
@@ -10,6 +10,9 @@
 * Webbsida som visas vid taggning -
 * Lägga till mer info i viewer vid taggning -  
 * Sammanställa allt vi har gjort till vårt kursrepo - 
+* Få vision godkänd av kund - 
+* Leverans till kund - 
+
 
 **Önskemål från kund**
 
