@@ -1,6 +1,16 @@
 ## Kravspecifikation
 
-I nuläget har vår kontaktperson Johan Roth på Crossfit Kalmar kommit med några önskemål om vad systemet ska kunna erbjuda. Listan kommer att fyllas på efterhand som fler krav definieras.
+**To do**
+
+* Statistik män/kvinnor - check!
+* Statistik taggningar män/kvinnor - check!
+* Statistik totala antalet taggningar - check!
+* Skapa relationer i databas - 
+* Skapa separat övningstabell - 
+
+* Webbsida som visas vid taggning - 
+
+**Önskemål från kund**
 
 * Statistik
 * Meddelande för när någon inte kommit och tränat på länge, gärna automatiskt mailutskick också
