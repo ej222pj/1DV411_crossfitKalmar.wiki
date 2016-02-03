@@ -8,6 +8,7 @@
 
 1. [Risklista](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Risklista)
 2. [Iterationsplan](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan)
+3. [Kravspecifikation](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Kravspecifikation)
 
 ---  
 
