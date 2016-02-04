@@ -5,11 +5,14 @@
 * Statistik män/kvinnor - check!
 * Statistik taggningar män/kvinnor - check!
 * Statistik totala antalet taggningar - check!
-* Skapa relationer i databas - 
+* Statistik ålder - 
+* Skapa relationer mellan tabeller i databas - 
 * Skapa separat övningstabell - 
-* Webbsida som visas vid taggning -
+* Joina tabellerna i Python - 
+* Statisk webbsida som visas vid taggning -
 * Lägga till mer info i viewer vid taggning -  
 * Sammanställa allt vi har gjort till vårt kursrepo - 
+* Pusha till Lundströms repo - 
 * Få vision godkänd av kund - 
 * Leverans till kund - 
 
