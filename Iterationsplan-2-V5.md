@@ -34,7 +34,7 @@
 * Statistik totala antalet taggningar - check!
 * Skapa separat övningstabell - check!
 * Lägga till mer info i viewer vid taggning -  check!
-* Få vision godkänd av kund - check! 4/2
+* Få vision godkänd av kund - check!
 * Boka möte för leverans - check!
 * Statistik ålder - 
 * Skapa relationer mellan tabeller i databas - 
