@@ -36,10 +36,10 @@
 * Lägga till mer info i viewer vid taggning -  check!
 * Få vision godkänd av kund - check!
 * Boka möte för leverans - check!
-* Statistik ålder - 
-* Skapa relationer mellan tabeller i databas - 
+* Statistik ålder - check!
+* Skapa relationer mellan tabeller i databas - check!
 * Joina tabellerna i Python - 
 * Statisk webbsida som visas vid taggning -
-* Sammanställa allt vi har gjort till vårt kursrepo - 
+* Sammanställa allt vi har gjort till vårt kursrepo - check!
 * Pusha till Lundströms repo - 
 * Leverans till kund - 
