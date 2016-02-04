@@ -78,6 +78,7 @@ Användning av Slack / Discord samt skype.
 
 
 **Projektorganisation**  
+Kommer på ett namn om några öl!
 
 ---  
 
