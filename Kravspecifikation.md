@@ -1,20 +1,30 @@
 ## Kravspecifikation
 
-
-
-
 **Önskemål från kund**
+## Hög prio
 
 ### Statistik
- * Medlemmar
-  * Indelning Kön
-  * Indelning  
- * Taggningar 
-  * Antal taggningar per kön
-  * Taggningar per månad
+* Medlemmar
+ * Indelning Kön
+ * Indelning Ålder
+* Taggningar 
+ * Antal taggningar per kön
+ * Taggningar per månad
 
+### Eftersläntrare
 * Meddelande för när någon inte kommit och tränat på länge, gärna automatiskt mailutskick också
-* Mer utförligt medlemsregister och generellt enklare hantering av medlemmar
-* Databank med medlemmars personbästa 
-* Någon sorts tävling för att få igång "blippandet" och motivera till träning
-* Ordna med autogiro
+
+### Medlemsbank 
+* Mer utförligt medlemsregister 
+* Generellt enklare hantering av medlemmar
+
+### Fortnox
+* Autogiro
+
+## Lägre prio
+
+### Övningsbank
+* Personbästa
+
+### Blip Tävling 
+* Någon form av tävling för flest blip
