@@ -99,4 +99,4 @@ Kommer på ett namn om några öl!
 * Filip Rydberg (fr222cy): Tekniskt-ansvarig.  
 * Kim Nilsson (kn222gp): Tekniskt-ansvarig.  
 * Patrik Erlandsson (pe22dw): Kund/Krav-ansvarig.  
-* Adam Österlund (ao222qc): Gitansvarig.
+* Adam Österlund (ao222qc): Git- och kaffeansvarig.
