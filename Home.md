@@ -2,7 +2,7 @@
 
 **Projektnamn: Crosstag**  
 
-[Tidigare version av crosstag](https://github.com/lundstrj/crosstag)      
+[Officiella Crosstag-repot](https://github.com/lundstrj/crosstag)      
 
 1. [Risklista](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Risklista)
 2. [Iterationsplan](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan)
