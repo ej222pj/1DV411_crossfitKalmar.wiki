@@ -1,7 +1,6 @@
-## Kravspecifikation
 **Önskemål från kund**
 
-## Hög prio
+# Hög prio
 
 ### Statistik
 * Medlemmar
@@ -21,7 +20,7 @@
 ### Fortnox
 * Autogiro
 
-## Lägre prio
+# Lägre prio
 
 ### Övningsbank
 * Personbästa
