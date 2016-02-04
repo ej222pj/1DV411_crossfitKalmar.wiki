@@ -7,11 +7,11 @@
 
 * Statistik
  * Medlemmar
-  * Indelning Kön
-  * Indelning  
+ - Indelning Kön
+ - Indelning  
  * Taggningar 
-  * Antal taggningar per kön
-  * Taggningar per månad
+ - Antal taggningar per kön
+ - Taggningar per månad
 
 * Meddelande för när någon inte kommit och tränat på länge, gärna automatiskt mailutskick också
 * Mer utförligt medlemsregister och generellt enklare hantering av medlemmar
