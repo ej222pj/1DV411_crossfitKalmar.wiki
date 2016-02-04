@@ -13,6 +13,7 @@
 ---  
 
 **Kund med kontaktuppgifter**  
+
 Kund:  
 Johan Roth  
 johan.roth79@gmail.com    
@@ -25,6 +26,7 @@ lundstrom.se@gmail.com
 ---  
 
 **Uppdragstagare med kontaktuppgifter**    
+
 * Linus Anderson (la222tc)  
 * Patrik Erlandsson (pe22dw)  
 * Kim Nilsson (kn222gp)  
@@ -64,6 +66,7 @@ Rapporteras i ett gemensamt dokument.
 ---  
 
 **Tidplan för projektet, med milstolpar för deadlines**  
+
 * Vecka 5 Inception Major Milestone  
 * Vecka 7 Elaboration Major Milestone  
 * Vecka 10 Construction Major Milestone  
@@ -79,6 +82,7 @@ Användning av Slack / Discord samt skype.
 
 
 **Projektorganisation**  
+
 Kommer på ett namn om några öl!
 
 [Projektkalender](https://calendar.google.com/calendar/b/1/render#main_7)
@@ -86,6 +90,7 @@ Kommer på ett namn om några öl!
 ---  
 
 **Ansvarsfördelning**  
+
 * Linus Anderson (la222tc): Kund/Krav-ansvarig.    
 * Kristoffer Svensson (ks222rt): Projektledare.  
 * Kevin Amilund Nilsson (kn222gn): Testansvarig.  
