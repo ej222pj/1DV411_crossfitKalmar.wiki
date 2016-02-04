@@ -12,3 +12,5 @@ Det huvudsakliga målet med projektet är att förbättra Crossfit Kalmars medle
 
 Projektet kommer att löpa på halvtid under 9 veckor vilket innebär 180 timmar per person. 
 Då vi är 8 personer i detta projekt så ger det en totaltid på 1440 timmar.
+
+_Signerad av John Rooth 2016-02-04_
