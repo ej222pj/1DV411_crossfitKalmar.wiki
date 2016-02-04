@@ -4,4 +4,4 @@
 
 [Iterationsplan 2 - Vecka 5](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-2-V5)  
 
-[Iterationsplan 2 - Vecka 5](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-3-V6)
+[Iterationsplan 3 - Vecka 6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-3-V6)
