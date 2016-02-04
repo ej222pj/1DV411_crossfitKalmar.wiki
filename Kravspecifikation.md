@@ -6,7 +6,13 @@
 **Önskemål från kund**
 
 * Statistik
- * hej
+ * Medlemmar
+  * Indelning Kön
+  * Indelning  
+ * Taggningar 
+  * Antal taggningar per kön
+  * Taggningar per månad
+
 * Meddelande för när någon inte kommit och tränat på länge, gärna automatiskt mailutskick också
 * Mer utförligt medlemsregister och generellt enklare hantering av medlemmar
 * Databank med medlemmars personbästa 
