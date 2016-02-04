@@ -32,3 +32,12 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Läsa på om Github i grupp|1 h|0 h|
 |Läsa på om Python|1 h|0 h|
 |Tid totalt i projektet|   | 0 h|
+
+**Stuff to do**
+
+* ~~Kolla om det går bra att sitta och jobba i crossfitlokalen~~
+* ~~Gemensam kalender som vi skriver in planerade arbetstillfällen i~~
+* ~~Helst ha Linux som utvecklingsmiljö i projektet (går att köra genom Virtual Box)~~
+* Gärna ha hittat på något tillsammans - träning/öl/vadsomhelst tills Johan dyker upp på plats runt den 4:e februari.
+* ~~Skrivbord/bänkar till övervåningen i crossfitlokalen - Väntar på svar!~~
+* ~~Bestämma oss för en tid som passar för "standup" varje dag~~
