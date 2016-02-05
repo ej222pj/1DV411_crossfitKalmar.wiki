@@ -57,4 +57,34 @@ Skaparen av programmet visste inte att det hade blivit ett skolprojekt av detta.
 **Strategi**
 
 * Dialog på Discord om vad som behöver göras varje dag.
-* Personligt möte fredag 5/2.
+* Personligt möte fredag 5/2.  
+
+### R5 - Fortnox API för autogiro  
+  
+**Beskrivning**  
+
+Medlemmar skall kunna välja autogiro för att betala månadsavgiften och detta skall dras automatiskt med fortnox api som är kopplat mot databasen med medlemmar. Känslig information om betalsätt och konton är en viktig aspekt att hålla koll på.  
+
+* Sannolikhet: 4  
+* Konsekvens: 5  
+* Prioritet: 20  
+
+**Strategi**  
+
+* Sätta oss in i hur API:et fungerar för att få en större förståelse.  
+* Kolla med Johan Lundström om tips.  
+
+### R& - Medlemsbanken  
+
+**Beskrivning**  
+
+Lägga till alla medlemmar från excelfilen till den omgjorda databasen och se så att alla relationer fungerar och att ingenting kraschar. Då detta är en viktig del i projektet skall detta ses över direkt.  
+
+* Sannolikhet: 5  
+* Konsekvens: 5  
+* Prioritet: 25  
+
+**Strategi**  
+
+* Pröva med en "test" excelfil först och se om det fungerar.  
+* Fungerar överstående fil kör vi in alla medlemmar i databasen och provar så att inte databasen kraschar.    
