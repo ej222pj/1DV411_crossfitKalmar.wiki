@@ -11,19 +11,11 @@
 |5|Antal taggningar per dag/veckovis|R8|Ej Påbörjat|-|  
 |6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Ej påbörjat|-|   
 
+### Eftersläntrare  
 
-# Hög prio
-
-### Statistik
-* Medlemmar
- * Indelning Kön
- * Indelning Ålder
-* Taggningar 
- * Antal taggningar per kön
- * Taggningar per månad
-
-### Eftersläntrare
-* Meddelande för när någon inte kommit och tränat på länge, gärna automatiskt mailutskick också
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|7|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Ej påbörjat|-|  
 
 ### Medlemsbank 
 * Mer utförligt medlemsregister 
