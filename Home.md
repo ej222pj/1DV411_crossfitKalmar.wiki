@@ -86,7 +86,8 @@ Användning av Slack / Discord samt skype.
 
 **Projektorganisation**  
 
-Autistic 8, 8 balls and a pie
+Autistic 8, 8 balls and a pie  
+
 ---  
 
 **Ansvarsfördelning**  
