@@ -1,5 +1,9 @@
 ### Testrapport
 
+TODO: 
+
+Börja med testfall för att senare lägga in dem i en testsvit i testspecifikationen
+
 #### 1.
 * 2016-02-05
 * Testning efter iteration 2.
