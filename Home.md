@@ -86,10 +86,7 @@ Användning av Slack / Discord samt skype.
 
 **Projektorganisation**  
 
-Kommer på ett namn om några öl!
-
-[Projektkalender](https://calendar.google.com/calendar/b/1/render#main_7)
-
+Autistic 8, 8 balls and a pie
 ---  
 
 **Ansvarsfördelning**  
