@@ -11,9 +11,9 @@
 
 Python är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå programmet.
 
-* Sannolikhet: 4
-* Konsekvens: 4
-* Prioritet: 16
+* Sannolikhet: 3
+* Konsekvens: 3
+* Prioritet: 9
 
 **Strategi**
 
@@ -43,8 +43,8 @@ Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur 
 Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå arbetsflödet.
 
 * Sannolikhet: 4
-* Konsekvens: 4
-* Prioritet: 16
+* Konsekvens: 3
+* Prioritet: 12
 
 **Strategi**
 
@@ -136,8 +136,8 @@ Visa statistik för ägarna om antal taggning och allmän information om medlemm
 Ge medlemmarna en extra boost i tränande då man kan ge dem chansen att spara sina personbästa och visa dem vid en taggning.  
 
 * Sannolikhet: 4  
-* Konsekvens: 4  
-* Prioritet: 16  
+* Konsekvens: 3  
+* Prioritet: 12  
 
 **Strategi**  
 
@@ -151,9 +151,9 @@ Ge medlemmarna en extra boost i tränande då man kan ge dem chansen att spara s
 
 Ge medlemmarna en "morot" för att verkligen tagga in sig vid träning. Den som tränar mest vinner något. Måste ha koll på alla medlemmars tagevents.  
 
-* Sannolikhet: 3  
-* Konsekvens: 3  
-* Prioritet: 12  
+* Sannolikhet: 4  
+* Konsekvens: 4  
+* Prioritet: 16  
 
 **Strategi** 
 
