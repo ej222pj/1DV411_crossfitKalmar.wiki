@@ -94,4 +94,19 @@ Lägga till alla medlemmar från excelfilen till den omgjorda databasen och se s
 **Strategi**  
 
 * Pröva med en "test" excelfil först och se om det fungerar.  
-* Fungerar överstående fil kör vi in alla medlemmar i databasen och provar så att inte databasen kraschar.    
+* Fungerar överstående fil kör vi in alla medlemmar i databasen och provar så att inte databasen kraschar.   
+
+### R7 - Eftersläntrarna  
+
+**Beskrivning**  
+
+Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.  
+
+* Sannolikhet: 4
+* Konsekvens: 4.5  
+* Prioritet: 18   
+
+**Strategi**   
+
+* Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.  
+* Välja ut i vilken form ägarna skall få notis, via mejl?  
