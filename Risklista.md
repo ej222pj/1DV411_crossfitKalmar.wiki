@@ -110,3 +110,52 @@ Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte ha
 
 * Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.  
 * Välja ut i vilken form ägarna skall få notis, via mejl?  
+
+
+### R8 - Statistik  
+
+**Beskrivning**  
+
+Visa statistik för ägarna om antal taggning och allmän information om medlemmarna. För att underlätta så att ägarna kan se hur ofta och när medlemmar tränar men även ge medlemmarna chans att se hur ofta de tränar.  
+
+* Sannolikhet: 4 
+* Konsekvens: 4.5  
+* Prioritet: 18  
+
+**Strategi**  
+
+* Hantera tabellen i databasen för tagevents baserade på datum och tid.  
+* Databasen returnera strängar istället för dateobjekt vilket kan medföra problem.  
+* Undersöka tillsammans för att göra jobbet lättare.  
+
+
+### R9 - Övningsbank  
+
+**Beskrivning**  
+
+Ge medlemmarna en extra boost i tränande då man kan ge dem chansen att spara sina personbästa och visa dem vid en taggning.  
+
+* Sannolikhet: 4  
+* Konsekvens: 4  
+* Prioritet: 16  
+
+**Strategi**  
+
+* Skapa tabeller för resultat och övningar.  
+* Binda tabellerna med UserID.  
+* Prova att lägga till medlemmar och resultat och sedan hämta dem för att se att allt fungerar.  
+
+### R10 - Blipp tävling  
+
+**Beskrivning**  
+
+Ge medlemmarna en "morot" för att verkligen tagga in sig vid träning. Den som tränar mest vinner något. Måste ha koll på alla medlemmars tagevents.  
+
+* Sannolikhet: 3  
+* Konsekvens: 3  
+* Prioritet: 12  
+
+**Strategi** 
+
+* Hantera varje medlems tagevents och spara undan dem  
+* Ge ägarna chansen att få reda på vem personen är som "vunnit"  
