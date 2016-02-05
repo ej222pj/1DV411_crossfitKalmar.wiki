@@ -73,6 +73,8 @@ Rapporteras i ett gemensamt dokument.
 * Vecka 10 Construction Major Milestone  
 * Vecka 11 Transition. (Klara)  
 
+Förutom dessa större milstolparna så jobbar vi varje vecka med små iterationer. Planering varje vecka för kommande vecka och projektmedlemmar loggar sin tid i ett separat excel fil. 
+
 ---  
 
 **Kommunikationsplan**   
