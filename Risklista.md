@@ -1,3 +1,10 @@
+##Top 5 risker  
+1. R6 - prioritet: 25   
+2. R5 - prioritet: 22.5    
+3. R7 - prioritet: 20  
+4. R1 - prioritet: 16  
+5. R3 - prioritet: 16 
+
 ### R1 - Nytt språk
 
 **Beskrivning**
@@ -21,8 +28,8 @@ Python är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå pro
 Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur allting fungerar.
 
 * Sannolikhet: 3
-* Konsekvens: 4
-* Prioritet: 12
+* Konsekvens: 3
+* Prioritet: 9
 
 **Strategi**
 
@@ -35,9 +42,9 @@ Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur 
 
 Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå arbetsflödet.
 
-* Sannolikhet: 3
-* Konsekvens: 3
-* Prioritet: 9
+* Sannolikhet: 4
+* Konsekvens: 4
+* Prioritet: 16
 
 **Strategi**
 
@@ -65,9 +72,9 @@ Skaparen av programmet visste inte att det hade blivit ett skolprojekt av detta.
 
 Medlemmar skall kunna välja autogiro för att betala månadsavgiften och detta skall dras automatiskt med fortnox api som är kopplat mot databasen med medlemmar. Känslig information om betalsätt och konton är en viktig aspekt att hålla koll på.  
 
-* Sannolikhet: 4  
+* Sannolikhet: 4.5  
 * Konsekvens: 5  
-* Prioritet: 20  
+* Prioritet: 22.5  
 
 **Strategi**  
 
