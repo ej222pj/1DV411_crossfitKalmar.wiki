@@ -1,8 +1,15 @@
-**Önskemål från kund**  
+# Hög prio  
+
+## Statistik  
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|Koisok|koisok|koisko|kosik|koks|  
+|1|Visa antalet kvinnor och män som tränar på gymmet|R8|Påbörjat|-| 
+|2|Visa åldersgrupper på medlemmarna|R8|Påbörjat|-|  
+|3|Visa antal taggningar per kön| R8| Påbörjat| -|  
+|4|Antal taggningar per månad|R8|Påbörjat|-|  
+|5|Antal taggningar per dag/veckovis|R8|Ej Påbörjat|-|  
+|6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Ej påbörjat|-|   
 
 
 # Hög prio
