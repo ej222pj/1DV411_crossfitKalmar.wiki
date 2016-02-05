@@ -74,7 +74,7 @@ Medlemmar skall kunna välja autogiro för att betala månadsavgiften och detta 
 * Sätta oss in i hur API:et fungerar för att få en större förståelse.  
 * Kolla med Johan Lundström om tips.  
 
-### R& - Medlemsbanken  
+### R6 - Medlemsbanken  
 
 **Beskrivning**  
 
