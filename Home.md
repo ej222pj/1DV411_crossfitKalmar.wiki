@@ -59,6 +59,22 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
 
 ---  
 
+**Teknisk Dokumentation**  
+
+* Driftsättning
+ Systemet kommer driftsättas på en raspberry pi på Crossfit Kalmar.  
+
+* Versionshantering  
+ Källkoden kommer hanteras på github.  
+
+* Dokumentation  
+ Dokumentation kommer skrivas i wikin på github.  
+
+* Programmeringsspråk  
+ Python 3
+
+---
+
 **Resursplan**  
 
 180 timmar per person fördelat på 9 veckor.
