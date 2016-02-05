@@ -17,9 +17,12 @@
 |---|---|---|---|---|  
 |7|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Ej påbörjat|-|  
 
-### Medlemsbank 
-* Mer utförligt medlemsregister 
-* Generellt enklare hantering av medlemmar
+### Medlemsbank  
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|8|Skapa medlemsdatabas|R6|Klart|-|  
+|9|Lägga till medlemmar till databasen|R6|Ej påbörjat|-|  
 
 ### Fortnox
 * Autogiro
