@@ -1,4 +1,8 @@
 **Önskemål från kund**
+|ID|Beskrivning|Risk ID|Status|Testfall|
+|---|---|---|---|---|
+|Koisok|koisok|koisko|kosik|koks|
+
 
 # Hög prio
 
