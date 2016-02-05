@@ -2,8 +2,8 @@
 1. R6 - prioritet: 25   
 2. R5 - prioritet: 22.5    
 3. R7 - prioritet: 20  
-4. R1 - prioritet: 16  
-5. R3 - prioritet: 16 
+4. R10 - prioritet: 16  
+5. R9 - prioritet: 14 
 
 ### R1 - Nytt språk
 
@@ -136,8 +136,8 @@ Visa statistik för ägarna om antal taggning och allmän information om medlemm
 Ge medlemmarna en extra boost i tränande då man kan ge dem chansen att spara sina personbästa och visa dem vid en taggning.  
 
 * Sannolikhet: 4  
-* Konsekvens: 3  
-* Prioritet: 12  
+* Konsekvens: 3.5  
+* Prioritet: 14  
 
 **Strategi**  
 
