@@ -2,7 +2,7 @@
 
 TODO: 
 
-Börja med testfall för att senare lägga in dem i en testsvit i testspecifikationen
+Börja med testfall för att senare lägga in dem i testrapporten
 
 #### 1.
 * 2016-02-05
