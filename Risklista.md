@@ -103,8 +103,8 @@ Lägga till alla medlemmar från excelfilen till den omgjorda databasen och se s
 Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.  
 
 * Sannolikhet: 4
-* Konsekvens: 4.5  
-* Prioritet: 18   
+* Konsekvens: 5  
+* Prioritet: 20   
 
 **Strategi**   
 
