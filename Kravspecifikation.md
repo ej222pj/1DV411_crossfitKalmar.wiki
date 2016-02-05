@@ -25,12 +25,25 @@
 |9|Lägga till medlemmar till databasen|R6|Ej påbörjat|-|  
 
 ### Fortnox
-* Autogiro
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|10|Hantering av autogiro för medlemmar med fortnox|R5|Ej påbörjat|-|  
 
 # Lägre prio
 
-### Övningsbank
-* Personbästa
+### Övningsbank  
 
-### Blip Tävling 
-* Någon form av tävling för flest blip
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|10|Skapa databas för övningar|R9|Klart|-|  
+|11|Skapa databas för resultat|R9|Klart|-|  
+|12|Skapa Interace för medlemmar|R9|Ej påbörjat|-|  
+|13|Visa resultat för en medlem|R9|Ej påbörjar|-|  
+
+### Blip Tävling  
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|14|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Ej påbörjat|-|  
+|15|Göra någon sorts tävling av bippandet|R10|Ej påbörjat|-|  
