@@ -4,9 +4,9 @@
 
 Python är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå programmet.
 
-* Sannolikhet: 4 < (5) 
-* Konsekvens: 4 < (5)
-* Prioritet: 16 < (25)
+* Sannolikhet: 4
+* Konsekvens: 4
+* Prioritet: 16
 
 **Strategi**
 
@@ -20,9 +20,9 @@ Python är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå pro
 
 Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur allting fungerar.
 
-* Sannolikhet: 3 < (4)
-* Konsekvens: 4 < (5)
-* Prioritet: 12 < (20)
+* Sannolikhet: 3
+* Konsekvens: 4
+* Prioritet: 12
 
 **Strategi**
 
@@ -35,9 +35,9 @@ Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur 
 
 Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå arbetsflödet.
 
-* Sannolikhet: 3 < (4)
-* Konsekvens: 3 < (4)
-* Prioritet: 9 < (16)
+* Sannolikhet: 3
+* Konsekvens: 3
+* Prioritet: 9
 
 **Strategi**
 
@@ -50,9 +50,9 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 
 Skaparen av programmet visste inte att det hade blivit ett skolprojekt av detta. Kan gå åt lite extra tid att involvera honom på det sätt han önskar.
 
-* Sannolikhet: 1 < (3)
-* Konsekvens: 4 < (4)
-* Prioritet: 4 < (12)
+* Sannolikhet: 1
+* Konsekvens: 4
+* Prioritet: 4
 
 **Strategi**
 
