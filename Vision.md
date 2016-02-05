@@ -49,4 +49,5 @@ De flesta gym har någon form av taggningssystem. Allt från att kunna öppna d�
 Projektet kommer att löpa på halvtid under 9 veckor vilket innebär 180 timmar per person. 
 Då vi är 8 personer i detta projekt så ger det en totaltid på 1440 timmar.
 
-_Signerad av Johan Roth 2016-02-04_
+_Signerad av Johan Roth 2016-02-04_  
+_Uppdaterad av Kristoffer Svensson 2016-02-05_
