@@ -12,11 +12,12 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Roller ska fördelas: Projektledare, Testansvarig, Tekniskt-ansvarig, Kund/Krav-ansvarig|0.5 h|0.5 h|
 |Alla är medvetna om respektive grupps respositorium och har koll på versionshantering.|0.5 h|0.5 h|
 |Alla är medvetna om processen och arbetsmomenten som skall genomföras.|0.5 h|0.5 h|
-|Alla har läst minst en projektrapport från något föregående år. Synpunkter sammanfattas och gås igenom på handledarmötet.|1 h|1 h|
+|Alla har läst minst en projektrapport från något föregående år. Synpunkter sammanfattas och gås igenom på handledarmötet.|1 h|0,5 h|
 |Fundera över och ge förslag på hur ni skall hantera olika ambitionsnivåer i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.|0.5 h|0.5 h|
 |Fundera över hur konflikter skall lösas i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.|0.5 h|0.5 h|
 |Projektplanen påbörjas. Så mycket som möjligt nedan skall finnas med. Dock kan det i många fall kräva ett kundmöte innan allt kan fastställas.|1 h|1 h|  
-|Total tid.|7.5 h|7.5 h|  
+|Total tid i denna iteration.| |56 h|  
+|Total tid.| |56 h|  
 
 
 #### Mål Iteration 1
@@ -31,7 +32,7 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Teknisk introduktion via Skype|1 h|1 h|
 |Läsa på om Github i grupp|1 h|1,5 h|
 |Läsa på om Python|1 h|1 h|
-|Tid totalt i projektet|   | 130 h|
+|Tid totalt i projektet|   | 186 h|
 
 **Stuff to do**
 
