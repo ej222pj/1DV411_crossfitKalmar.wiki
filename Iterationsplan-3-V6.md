@@ -6,8 +6,8 @@
 |Implementationen fortsättning|10 h|x h|
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|1 h|x h|
 |Iterationsplan|0.5 h|x h|
-|Tid totalt i denna iteration|   | 130 h|
-|Tid totalt i projektet|   | 186 h|
+|Tid totalt i denna iteration|   | x h|
+|Tid totalt i projektet|   | x h|
 
 #### Planering Iteration 4
 |Uppgift|Skattad Tid|Verklig tid|
