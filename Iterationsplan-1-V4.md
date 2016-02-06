@@ -17,7 +17,7 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Fundera över hur konflikter skall lösas i ert projekt. Vi tar upp detta på handledningsmötet nästa vecka.|0.5 h|0.5 h|
 |Projektplanen påbörjas. Så mycket som möjligt nedan skall finnas med. Dock kan det i många fall kräva ett kundmöte innan allt kan fastställas.|1 h|1 h|  
 |Total tid i denna iteration.| |56 h|  
-|Total tid.| |56 h|  
+|Tid totalt i projektet| |56 h|  
 
 
 #### Mål Iteration 1
@@ -32,6 +32,7 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Teknisk introduktion via Skype|1 h|1 h|
 |Läsa på om Github i grupp|1 h|1,5 h|
 |Läsa på om Python|1 h|1 h|
+|Tid totalt i denna iteration|   | 130 h|
 |Tid totalt i projektet|   | 186 h|
 
 **Stuff to do**
