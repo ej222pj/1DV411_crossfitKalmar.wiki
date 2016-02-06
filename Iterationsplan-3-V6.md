@@ -1,11 +1,12 @@
 #### Tidsrapport Iteration 3 V6
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
-|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0.5 h|0 h|
+|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0,5 h|0 h|
 |Stand-up möte| 2,5 h| 0 h|
 |Påbörja arbete med medlemsbanken|5 h|0 h|
-|Fortsatt jobb med statistik| 3h | 0 h|  
-|Fortsatt jobb med att få PI:en att fungera| 2h| 0h|  
+|Fortsatt jobb med statistik| 5 h | 0 h|  
+|Fortsatt jobb med att få PI:en att fungera| 3 h| 0h|  
+|Leverans till kund| 1 h | 0 h| 
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|2 h|0 h|
 |Iterationsplan|0.5 h|0 h|
 |Tid totalt i denna iteration|   | 0 h|
