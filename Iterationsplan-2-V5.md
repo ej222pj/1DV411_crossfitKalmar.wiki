@@ -10,7 +10,8 @@
 |Teknisk introduktion via Skype|1 h|1 h|
 |Läsa på om Github i grupp|1 h|1,5 h|
 |Läsa på om Python|1 h|1 h|
-|Tid totalt i projektet|   | 130 h|
+|Tid totalt i denna iteration|   | 130 h|
+|Tid totalt i projektet|   | 185,5 h|
 
 #### Planering Iteration 2
 |Uppgift|Skattad Tid|Verklig tid|
@@ -25,7 +26,7 @@
 |Skicka material till referensgrupp |1 h|0 h|
 |Möte med Johan i boxen |5 h|0 h|
 |Kolla upp boxlog |3 h|0 h|
-|Tid totalt i projektet| 272 h | 0 h|
+|Tid totalt i projektet| | x h|
 
 **Stuff to do**
 
