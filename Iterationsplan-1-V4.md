@@ -38,6 +38,6 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 * ~~Kolla om det går bra att sitta och jobba i crossfitlokalen~~
 * ~~Gemensam kalender som vi skriver in planerade arbetstillfällen i~~
 * ~~Helst ha Linux som utvecklingsmiljö i projektet (går att köra genom Virtual Box)~~
-* Gärna ha hittat på något tillsammans - träning/öl/vadsomhelst tills Johan dyker upp på plats runt den 4:e februari.
+* ~~Gärna ha hittat på något tillsammans - träning/öl/vadsomhelst tills Johan dyker upp på plats runt den 4:e februari.~~
 * ~~Skrivbord/bänkar till övervåningen i crossfitlokalen - Väntar på svar!~~
 * ~~Bestämma oss för en tid som passar för "standup" varje dag~~
