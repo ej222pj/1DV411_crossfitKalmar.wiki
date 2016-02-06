@@ -2,15 +2,15 @@
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0.5 h|0,5 h|
-|Visionen påbörjas|0 h|0,5 h|
-|Kravspecifikation påbörjas|0 h|0,5 h|
-|Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet|0 h|9 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|2 h|1 h|
+|Visionen påbörjas|1 h|0,5 h|
+|Kravspecifikation påbörjas|1 h|0,5 h|
+|Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet|10 h|9 h|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|1 h|1 h|
 |Iterationsplan|0.5 h|1 h|
-|Teknisk introduktion via Skype|0 h|2 h|
-|Läsa på om Github i grupp|1 h|1 h|
+|Teknisk introduktion via Skype|1 h|1 h|
+|Läsa på om Github i grupp|1 h|1,5 h|
 |Läsa på om Python|1 h|1 h|
-|Tid totalt i projektet|   | 136 h|
+|Tid totalt i projektet|   | 130 h|
 
 #### Planering Iteration 2
 |Uppgift|Skattad Tid|Verklig tid|
