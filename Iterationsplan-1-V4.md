@@ -26,12 +26,12 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Visionen påbörjas|1 h|0,5 h|
 |Kravspecifikation påbörjas|1 h|0,5 h|
 |Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet|10 h|9 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|2 h|1 h|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|1 h|1 h|
 |Iterationsplan|0.5 h|1 h|
-|Teknisk introduktion via Skype|1 h|2 h|
-|Läsa på om Github i grupp|1 h|1 h|
+|Teknisk introduktion via Skype|1 h|1 h|
+|Läsa på om Github i grupp|1 h|1,5 h|
 |Läsa på om Python|1 h|1 h|
-|Tid totalt i projektet|   | 136 h|
+|Tid totalt i projektet|   | 130 h|
 
 **Stuff to do**
 
