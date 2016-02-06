@@ -1,4 +1,4 @@
-
+OBS - "Total tid" i varje iterationsplan är totala tiden lagd gånger 8, då vi vill veta manstimmar.
 
 [Iterationsplan 1 - Vecka 4](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-1-V4)
 
