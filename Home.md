@@ -87,6 +87,7 @@ Rapporteras i ett gemensamt dokument.
 * Daglig Standup 11.00 i gruppen med Produktägaren Johan Lundström  
 * Skapa en branch i början av dagen och merga till masterbranch i slutet av dagen  
 * Försöka leverera dagligen  
+* Leverans till kund varje fredag    
 
 
 ---  
