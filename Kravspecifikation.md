@@ -1,49 +1,49 @@
 # Hög prio  
 
-## Statistik  
+## Statistik K1 
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1|Visa antalet kvinnor och män som tränar på gymmet|R8|Påbörjat|-| 
-|2|Visa åldersgrupper på medlemmarna|R8|Påbörjat|-|  
-|3|Visa antal taggningar per kön| R8| Påbörjat|-|  
-|4|Antal taggningar per månad|R8|Påbörjat|-|  
-|5|Antal taggningar per dag/veckovis|R8|Ej Påbörjat|-|  
-|6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Ej påbörjat|-|   
+|1.1|Visa antalet kvinnor och män som tränar på gymmet|R8|Påbörjat|-| 
+|1.2|Visa åldersgrupper på medlemmarna|R8|Påbörjat|-|  
+|1.3|Visa antal taggningar per kön| R8| Påbörjat|-|  
+|1.4|Antal taggningar per månad|R8|Påbörjat|-|  
+|1.5|Antal taggningar per dag/veckovis|R8|Ej Påbörjat|-|  
+|1.6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Ej påbörjat|-|   
 
-### Eftersläntrare  
-
-|ID|Beskrivning|Risk ID|Status|Testfall|  
-|---|---|---|---|---|  
-|7|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Ej påbörjat|-|  
-
-### Medlemsbank  
+### Eftersläntrare  K2
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|8|Skapa medlemsdatabas|R6|Klart|-|  
-|9|Lägga till medlemmar till databasen|R6|Ej påbörjat|-|  
+|2.1|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Ej påbörjat|-|  
 
-### Fortnox
+### Medlemsbank  K3
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|10|Hantering av autogiro för medlemmar med fortnox|R5|Ej påbörjat|-|  
+|3.1|Skapa medlemsdatabas|R6|Klart|-|  
+|3.2|Lägga till medlemmar till databasen|R6|Ej påbörjat|-|  
+
+### Fortnox K4
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|4.1|Hantering av autogiro för medlemmar med fortnox|R5|Ej påbörjat|-|  
 
 # Lägre prio
 
-### Övningsbank  
+### Övningsbank  K5
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|11|Skapa databas för övningar|R9|Klart|-|  
-|12|Skapa databas för resultat|R9|Klart|-|  
-|13|Skapa Interace för medlemmar|R9|Ej påbörjat|-|  
-|14|Visa resultat för en medlem|R9|Ej påbörjar|-|  
+|5.1|Skapa databas för övningar|R9|Klart|-|  
+|5.2|Skapa databas för resultat|R9|Klart|-|  
+|5.3|Skapa Interace för medlemmar|R9|Ej påbörjat|-|  
+|5.4|Visa resultat för en medlem|R9|Ej påbörjar|-|  
 
-### Blip Tävling  
+### Blip Tävling  K6
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|15|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Ej påbörjat|-|  
-|16|Göra någon sorts tävling av bippandet|R10|Ej påbörjat|-|  
+|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Ej påbörjat|-|  
+|6.2|Göra någon sorts tävling av bippandet|R10|Ej påbörjat|-|  
