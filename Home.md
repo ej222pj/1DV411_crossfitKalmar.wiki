@@ -81,6 +81,13 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
 180 timmar per person fördelat på 9 veckor.
 Rapporteras i ett gemensamt dokument.
 
+###### Arbetsrutiner  
+* Handledarmöte måndagar 10.30   
+* Daglig Standup 11.00 i gruppen med Produktägaren Johan Lundström  
+* Skapa en branch i början av dagen och merga till masterbranch i slutet av dagen  
+* Försöka leverera dagligen  
+
+
 ---  
 
 **Tidplan för projektet, med milstolpar för deadlines**  
