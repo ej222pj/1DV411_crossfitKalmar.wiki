@@ -30,6 +30,6 @@
 
 **Stuff to do**
 
-Fortsatt jobb med medlemsbanken - Filip, Patrik & Linus  
-Påbörja arbete med Fortnox API - Kim, Kevin & Eric  
-Få pajen att fungera - Stoffe & Adam  
+**Fortsatt jobb med medlemsbanken** - Filip, Patrik & Linus  
+**Påbörja arbete med Fortnox API** - Kim, Kevin & Eric  
+**Få pajen att fungera** - Stoffe & Adam  
