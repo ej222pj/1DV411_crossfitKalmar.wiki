@@ -1,4 +1,4 @@
-#### Plaering & tidsrapport Iteration 3 V6
+#### Planering & tidsrapport Iteration 3 V6
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0,5 h|0 h|
