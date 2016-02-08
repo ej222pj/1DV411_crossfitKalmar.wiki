@@ -10,7 +10,8 @@
 2. [Iterationsplaner](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplaner)
 3. [Kravspecifikation](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Kravspecifikation)
 4. [Vision](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Vision)
-5. [Testspecifikation](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation)
+5. [Testspecifikation](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation)  
+6. [Leveranshistorik](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Leveranshistorik)  
 
 ---  
 
