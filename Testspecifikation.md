@@ -22,7 +22,7 @@
 ### Test av Medlemsbank
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
-|T8 |K3.2 |Lägga till en medlem i databasen, via adminsidan. |Den nya medlemmen finns i databasen.|
+|T8[[|T8-ref]] |K3.2 |Lägga till en medlem i databasen, via adminsidan. |Den nya medlemmen finns i databasen.|
 ---  
 
 ### Test av Fortnox
