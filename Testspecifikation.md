@@ -1,8 +1,8 @@
-## Test av statistik
+## Manuella tester
 
 ---  
-### Manuella tester
 
+### Test av statistik
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
 |T1 |K1.1 |Registrera en ny medlem av vardera kön. |Antalet kvinnor och män ska öka med ett i diagrammet på adminsidan.|
@@ -11,15 +11,39 @@
 |T4 |K1.4 |Tagga en handfull medlemmar. |Stapeln för nuvarande månad i "Tags per month"-diagrammet ska öka.|
 |T5 |K1.5 |Tagga en handfull medlemmar. |Stapeln för nuvarande dag i "Tags per week"-diagrammet ska öka.|
 |T6 |K1.6 |Tagga en handfull medlemmar. |Stapeln för nuvarande timme i "Tags per hour"-diagrammet ska öka.|
+---  
 
+### Test av Eftersläntare
+|Testfall|Krav|Beskrivning|Förväntat utfall|
+|---|---|---|---|
+|T7 |K2.1 |Byta datum på en medlems senaste taggning. |Ett mail ska skickas till bestämd mail, innehållandes medlemmens info.|
+---  
+
+### Test av Medlemsbank
+|Testfall|Krav|Beskrivning|Förväntat utfall|
+|---|---|---|---|
+|T8 |K3.2 |Lägga till en medlem i databasen, via adminsidan. |Den nya medlemmen finns i databasen.|
+---  
+
+### Test av Fortnox
+|Testfall|Krav|Beskrivning|Förväntat utfall|
+|---|---|---|---|
+|T9 |K4.1 |... |...|
+---  
+
+#### Låg prio
+### Test av Övningsbank
+|Testfall|Krav|Beskrivning|Förväntat utfall|
+|---|---|---|---|
+|T10 |K5.4 |... |...|
+---  
+
+### Test av Blipp-tävling
+|Testfall|Krav|Beskrivning|Förväntat utfall|
+|---|---|---|---|
+|T11 |K6.1 |... |...|
+|T12 |K6.2 |... |...|
+---  
 
 ### Övriga tester
 ...
-
-
-
-## Test av databas
-
-Todo:
-
-Börja med testfall
