@@ -12,6 +12,7 @@
 4. [Vision](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Vision)
 5. [Testspecifikation](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation)  
 6. [Leveranshistorik](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Leveranshistorik)  
+7. [Systemdesign](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Systemdesign)  
 
 ---  
 
