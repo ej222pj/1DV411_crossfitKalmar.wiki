@@ -28,7 +28,12 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|4.1|Hantering av autogiro för medlemmar med fortnox|R5|Ej påbörjat|-|  
+|4.1|Hantering av autogiro för medlemmar med Fortnox|R5|Ej påbörjat|-|  
+
+### Ny medlem och tag K7
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Påbörjat|-| 
 
 # Lägre prio
 
