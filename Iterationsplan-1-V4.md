@@ -29,7 +29,7 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Teknisk introduktion via Skype|8 h|0 h|
 |Läsa på om Github i grupp|8 h|0 h|
 |Läsa på om Python|8 h|0 h|
-|Tid totalt i denna iteration|   | 136 h|
+|Tid totalt i denna iteration|136 h||
 
 **Stuff to do**
 
