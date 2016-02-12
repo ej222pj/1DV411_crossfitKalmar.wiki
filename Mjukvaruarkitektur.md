@@ -1,0 +1,3 @@
+* Lista arkitekturellt signifikanta krav och motivera varför just dessa krav valdes
+* Beskrivning av vald struktur och hur de arkitekturellt signifikanta kraven implementerats mha strukturen. Beskrivs med text, klass- och interaktionsdiagram. Här kan det också vara viktigt att inte bara beskriva logiskt, utan även vart filer ska placeras, vilka api:er/bibliotek/komponenter som ska användas. Målet är att en ny utvecklare snabbt ska komma in på banan och kunna börja implementera nya features på ett bra sätt.
+* Strukturens konsekvenser, vilka är strukturens fördelar, vilka är dess nackdelar.
