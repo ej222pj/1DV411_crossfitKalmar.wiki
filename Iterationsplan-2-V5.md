@@ -1,33 +1,33 @@
 #### Tidsrapport Iteration 1 V4
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
-|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0.5 h|0,5 h|
-|Visionen påbörjas|1 h|0,5 h|
-|Kravspecifikation påbörjas|1 h|0,5 h|
-|Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet|10 h|9 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|1 h|1 h|
-|Iterationsplan|0.5 h|1 h|
-|Teknisk introduktion via Skype|1 h|1 h|
-|Läsa på om Github i grupp|1 h|1,5 h|
-|Läsa på om Python|1 h|1 h|
-|Tid totalt i denna iteration|   | 130 h|
+|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|4 h|4 h|
+|Visionen påbörjas|8 h|4 h|
+|Kravspecifikation påbörjas|8 h|4 h|
+|Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet|80 h|76 h|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|8 h|8 h|
+|Iterationsplan|4 h|8 h|
+|Teknisk introduktion via Skype|8 h|8 h|
+|Läsa på om Github i grupp|8 h|12 h|
+|Läsa på om Python|8 h|8 h|
+|Tid totalt i denna iteration|136 h|132  h|
 |Tid totalt i projektet|   | 186 h|
 
 #### Planering Iteration 2
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
-|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0,5 h|0 h|
-|Stand-up möte|2,5 h|0 h|
-|Visionen godkänns av kund |0,5 h|0 h|
-|Fortsatt implementation |3 h|0 h|
-|Testspecifikation påbörjas |2 h|0 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|2 h|0 h|
-|Iterationsplan |0.5 h|0 h|
-|Systemtest och testrapport |2 h|0 h|
-|Skicka material till referensgrupp |1 h|0 h|
-|Möte med Johan i boxen |5 h|0 h|
-|Leverans till kund|1 h |0 h|
-|Tid totalt i denna iteration|   |160 h|
+|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|4 h|0 h|
+|Stand-up möte|20 h|0 h|
+|Visionen godkänns av kund|4 h|0 h|
+|Fortsatt implementation|24 h|0 h|
+|Testspecifikation påbörjas|16 h|0 h|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|16 h|0 h|
+|Iterationsplan|4 h|0 h|
+|Systemtest och testrapport|16 h|0 h|
+|Skicka material till referensgrupp|8 h|0 h|
+|Möte med Johan i boxen|40 h|0 h|
+|Leverans till kund|8 h |0 h|
+|Tid totalt i denna iteration|160 h||
 
 **Stuff to do**
 
