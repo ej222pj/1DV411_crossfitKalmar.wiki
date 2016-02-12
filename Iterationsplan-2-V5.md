@@ -16,19 +16,18 @@
 #### Planering Iteration 2
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
-|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0,5 h|0,5 h|
-|Stand-up möte| 2,5 h| 2,5 h|
-|Visionen godkänns av kund |0,5 h|0,5 h|
-|Fortsatt implementation |3 h| h|
+|Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|0,5 h|0 h|
+|Stand-up möte|2,5 h|0 h|
+|Visionen godkänns av kund |0,5 h|0 h|
+|Fortsatt implementation |3 h|0 h|
 |Testspecifikation påbörjas |2 h|0 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|2 h|2 h|
-|Iterationsplan |0.5 h|0,5 h|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|2 h|0 h|
+|Iterationsplan |0.5 h|0 h|
 |Systemtest och testrapport |2 h|0 h|
-|Skicka material till referensgrupp |1 h|1 h|
-|Möte med Johan i boxen |5 h|3 h|
-|Leverans till kund| 1 h | 5 h|
-|Tid totalt i denna iteration|   | 160 h|
-|Tid totalt i projektet| | X h|
+|Skicka material till referensgrupp |1 h|0 h|
+|Möte med Johan i boxen |5 h|0 h|
+|Leverans till kund|1 h |0 h|
+|Tid totalt i denna iteration|   |160 h|
 
 **Stuff to do**
 
