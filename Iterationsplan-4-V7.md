@@ -10,7 +10,7 @@
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|16 h|16 h|
 |Iterationsplan|4 h|4 h|
 |Tid totalt i denna iteration|160 h|204 h|
-|Tid totalt i projektet| |5+ h|
+|Tid totalt i projektet| |500+ h|
 
 #### Planering Iteration 4
 |Uppgift|Skattad Tid|Verklig tid|
