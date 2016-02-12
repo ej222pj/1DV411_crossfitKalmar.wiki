@@ -2,7 +2,7 @@
 
 **Projektnamn: Crosstag**  
 
-[Officiella Crosstag-repot](https://github.com/lundstrj/crosstag)Där all våran kod ligger!  
+[Officiella Crosstag-repot](https://github.com/lundstrj/crosstag)<=== Koden ligger här!  
 [Vårt gemensamma kursrepo](https://github.com/ej222pj/1DV411_crossfitKalmar)  
 [Vår tidslogg](https://docs.google.com/spreadsheets/d/1eLg_zzfjnxw0spCltzhNCNHh47BlhOutaZyRoQCn_Q4/edit#gid=372339645)   
 [Temp Tidslogg för kursledning](https://docs.google.com/spreadsheets/d/1eLg_zzfjnxw0spCltzhNCNHh47BlhOutaZyRoQCn_Q4/edit?usp=sharing)
