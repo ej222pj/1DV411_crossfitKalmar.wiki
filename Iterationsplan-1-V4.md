@@ -17,7 +17,7 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Tid totalt i projektet| |56 h|  
 
 
-#### Planering Iteration 1 V4
+#### Planering Iteration 1
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|4 h|0 h|
