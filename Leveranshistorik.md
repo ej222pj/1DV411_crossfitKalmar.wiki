@@ -17,3 +17,4 @@ Leverade en uppdatering av taggsystemet till kunderna Johan Roth & Stefan  Håka
 ###### Feedback från kund  
 
 * Kund vill ha ett bättre skal till raspberryn och tagplattan.
+* Kund vill ha skuldsida för varje användare.
