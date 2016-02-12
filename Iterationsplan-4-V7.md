@@ -9,7 +9,7 @@
 |Leverans till kund|8 h|8 h| 
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|16 h|16 h|
 |Iterationsplan|4 h|4 h|
-|Tid totalt i denna iteration|160 h|0 h|
+|Tid totalt i denna iteration|160 h|204 h|
 
 #### Planering Iteration 4
 |Uppgift|Skattad Tid|Verklig tid|
