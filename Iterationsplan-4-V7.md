@@ -4,12 +4,12 @@
 |Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter|4 h|4 h|
 |Stand-up möte|20 h|20 h|
 |Påbörja arbete med medlemsbanken|44 h|24 h|
-|Påbörja arbeta med Fortnox API|44 h|80 h|  
-|Fortsatt jobb med att få PI:en att fungera|20 h|48 h|  
+|Påbörja arbeta med Fortnox API|44 h|50 h|  
+|Fortsatt jobb med att få PI:en att fungera|20 h|20 h|  
 |Leverans till kund|8 h|8 h| 
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|16 h|16 h|
 |Iterationsplan|4 h|4 h|
-|Tid totalt i denna iteration|160 h|204 h|
+|Tid totalt i denna iteration|160 h|146 h|
 |Tid totalt i projektet| |500+ h|
 
 #### Planering Iteration 4
