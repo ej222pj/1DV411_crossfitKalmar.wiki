@@ -1,6 +1,6 @@
 Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än så denna iterationen bygger bara på de kraven som är till vecka 14.
 
-#### Tidsrapport Iteration v3
+#### Planering & tidsrapport Iteration 0 V3
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Introduktionsföreläsning Tisdag 19/1 9:15-10:00, Ny105 och online|8 h|8 h|
@@ -17,7 +17,7 @@ Iteration 0 är den första iterationen, men jag har ingen kravspecifikation än
 |Tid totalt i projektet| |56 h|  
 
 
-#### Mål Iteration 1
+#### Planering Iteration 1 V4
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|4 h|0 h|
