@@ -31,6 +31,10 @@
 |T9 |K4.1 |... |...|
 ---  
 
+### Test av Ny medlem och tag
+|Testfall|Krav|Beskrivning|Förväntat utfall|
+|T10|K7.1|Vi testar så att man nu kan lägga in en ny tag för att sedan koppla den till en nyskapad medlem på admin sidan|Man ska vid registrering kunna välja den nya taggen i systemet|
+
 #### Låg prio
 ### Test av Övningsbank
 |Testfall|Krav|Beskrivning|Förväntat utfall|
