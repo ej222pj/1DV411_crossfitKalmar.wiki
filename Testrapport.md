@@ -17,3 +17,4 @@
 |Datum |Testfall |Status |Kommentar |
 |---|---|---|---|
 |2016-02-15 |[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox) |Pass |...|
+|2016-02-15 |[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox) |Pass |...|
