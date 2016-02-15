@@ -41,14 +41,14 @@
 ### Test av Övningsbank
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
-|T10 |K5.4 |... |...|
+|T11 |K5.4 |... |...|
 ---  
 
 ### Test av Blipp-tävling
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
-|T11 |K6.1 |... |...|
-|T12 |K6.2 |... |...|
+|T12 |K6.1 |... |...|
+|T13 |K6.2 |... |...|
 ---  
 
 ### Övriga tester
