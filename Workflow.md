@@ -1,11 +1,10 @@
-Setup (Endast första gången du drar ner repot): 
-1. git clone ​
-https://github.com/lundstrj/crosstag​
-.  
+Setup (Endast första gången du drar ner repot):  
+1. git clone ​ 
+https://github.com/lundstrj/crosstag​.  
 // Klona ner repot.  
- 
-2. Navigera till den nu nerklonade mappen. (Ex. cd crosstag) 
- 
+  
+2. Navigera till den nu nerklonade mappen. (Ex. cd crosstag)  
+  
 3. git branch <namn_på_branch>. (Ex. git branch Kim).  
 // Skapa en ny branch som du ska jobba i.  
  
