@@ -40,11 +40,10 @@ som andra, försök undvika detta.
 4. Nu kan vem som i repot confirma din merge genom att kolla i pull requests. 
 
 
-Commitstandard på nästa sida... Commitstandard​
-: typ:meddelande 
+####Commitstandard​, typ:meddelande 
 Meddelande skivs på engelska och i presens! Exempel: feat:adding new addfunction 
  
-Typ 
+######Typ 
 Enkel beskrivning av vad commiten handlar om 
 Kan va en av följande: 
 ● ​
