@@ -48,14 +48,20 @@ Enkel beskrivning av vad commiten handlar om.
 Kan va en av följande:  
 ● ​feat​: Ny funktionalitet som inte fanns förut, bör innehålla nya tester  
 ​
+  
 ● ​fix​: Löser en bugg eller annat problem, bör innehålla nya eller ändra befintliga tester så att de inte går igenom utan fixen.  
 
+  
 ● ​docs​: Ändringar endast i dokumentation, t.ex. kommentarer  
 ​
+  
 ● ​perf​: Ändringar i koden som höjer prestandan  
 ​
+  
 ● ​refactor​: Ändringar i koden som varken lägger till en ny funktionalitet eller fixar buggar  
 
+  
 ● ​test​: Lägger till tester som saknas  
 ​
+  
 ● design​: ​CSS ändringar eller andra som bara påverkar utseendet av sidan 
