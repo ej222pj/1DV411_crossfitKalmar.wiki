@@ -12,4 +12,8 @@
 |2016-02-05 |[T8](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-medlemsbank) |Pass |...|
 
 ---  
+### Iteration 4, Vecka 7  
 
+|Datum |Testfall |Status |Kommentar |
+|---|---|---|---|
+|2016-02-15 |[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox) |Pass |...|
