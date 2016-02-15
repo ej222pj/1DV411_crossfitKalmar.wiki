@@ -1,6 +1,5 @@
-Setup (Endast första gången du drar ner repot):  
-1. git clone ​ 
-https://github.com/lundstrj/crosstag​.  
+####Setup (Endast första gången du drar ner repot):  
+1. git clone https://github.com/lundstrj/crosstag​.  
 // Klona ner repot.  
   
 2. Navigera till den nu nerklonade mappen. (Ex. cd crosstag)  
@@ -11,7 +10,7 @@ https://github.com/lundstrj/crosstag​.
 4. git checkout <namn_på_branch>. (Ex. git checkout Kim).  
 // Byter till din branch. 
  
-Working (Daily flow): 
+####Working (Daily flow): 
 1. git checkout <namn_på_branch>. (Ex. git checkout Kim).  
 // Byter till din branch. 
  
@@ -34,17 +33,13 @@ som andra, försök undvika detta.
 7. git push origin <namn_på_branch>. (Ex. git push origin Kim).  
 // Pushar upp din branch till origin (Repot). 
  
-Merge: 
-1.
-2.
-3.
-4.
-Gå till ​
-https://github.com/lundstrj/crosstag 
-Ändra till din branch. 
-Tryck på “Pull request” (INTE “New pull request”). 
-Nu kan vem som i repot confirma din merge genom att kolla i pull requests. 
- 
+####Merge: 
+1. Gå till ​https://github.com/lundstrj/crosstag 
+2. Ändra till din branch. 
+3. Tryck på “Pull request” (INTE “New pull request”). 
+4. Nu kan vem som i repot confirma din merge genom att kolla i pull requests. 
+
+
 Commitstandard på nästa sida... Commitstandard​
 : typ:meddelande 
 Meddelande skivs på engelska och i presens! Exempel: feat:adding new addfunction 
