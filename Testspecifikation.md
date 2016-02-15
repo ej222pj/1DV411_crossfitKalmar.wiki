@@ -28,7 +28,7 @@
 ### Test av Fortnox
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
-|T9 |K4.1 |... |...|
+|T9 |K4.1 |Hämtning av kunder ifrån test-fortnoxdatabasen|24 stycken objekt i JSON-format ska hämtas och printas ut.|
 ---  
 
 ### Test av Ny medlem och tag
