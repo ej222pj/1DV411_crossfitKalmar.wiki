@@ -6,6 +6,7 @@
 [Vårt gemensamma kursrepo](https://github.com/ej222pj/1DV411_crossfitKalmar)  
 [Vår tidslogg](https://docs.google.com/spreadsheets/d/1eLg_zzfjnxw0spCltzhNCNHh47BlhOutaZyRoQCn_Q4/edit#gid=372339645)   
 [Temp Tidslogg för kursledning](https://docs.google.com/spreadsheets/d/1eLg_zzfjnxw0spCltzhNCNHh47BlhOutaZyRoQCn_Q4/edit?usp=sharing)
+[Workflow Github](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Workflow)
      
 1. [Risklista](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Risklista)
 2. [Iterationsplaner](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplaner)
