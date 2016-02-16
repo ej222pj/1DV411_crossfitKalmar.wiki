@@ -17,10 +17,9 @@
 |---|---|---|---|
 |Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.|4 h|0 h|
 |Stand-up möte|20 h| 0 h|
-|Lägga till medlemmar i databasen från fortnox|20 h|0 h|  
-|Skapa en ny medlem från adminsidan|10 h|0h|  
+|Lägga till medlemmar i databasen från fortnox|30 h|0 h|  
 |Uppdatera en medlem|10 h|0 h|
-|Ta bort en medlem|10 h|0 h|
+|Validering vid update|10 h|0 h|
 |Leverans till kund|8 h | 0 h| 
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|16 h|0 h|
 |Iterationsplan|4 h|0 h|
