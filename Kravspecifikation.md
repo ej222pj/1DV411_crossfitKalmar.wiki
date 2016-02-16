@@ -30,6 +30,10 @@
 |---|---|---|---|---|  
 |4.1|Hämtning av data ifrån Fortnox|R5|Klart|-|  
 |4.2|Skicka data till Fortnox|R5|Klart|-|  
+|4.3|Uppdatera medlem| R5| Ej påbörjat|-|  
+|4.4|Lägg till medelm|R5| Påbörjat|-|  
+|4.5|Lägg till i databasen från fortnox|R5| Ej påbörjat|-|  
+
 ### Ny medlem och tag K7
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
