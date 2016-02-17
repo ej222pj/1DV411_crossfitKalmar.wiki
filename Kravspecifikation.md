@@ -56,3 +56,17 @@
 |---|---|---|---|---|  
 |6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Ej påbörjat|-|  
 |6.2|Göra någon sorts tävling av bippandet|R10|Ej påbörjat|-|  
+
+
+### Byta skal till raspberryn K7  
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|7.1|Kunden vill ha ett annat skal till raspberryn|- | Ej påbörjat|-|  
+
+
+### Lägga till en "nota" för användarna K8   
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|8.1|Kunden vill ha en nota för medlemmar som sedan kan betalas vid ett senare tillfälle |- | Ej påbörjat|-|  
