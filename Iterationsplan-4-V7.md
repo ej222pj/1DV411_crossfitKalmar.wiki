@@ -22,7 +22,7 @@
 |Validering vid update|20 h|0 h|  
 |Lägga till statusfält|10h| 0h|  
 |Binda en tagg till en medlem|10h| 0h|  
-|Börja med eftersläntrarna|18h 0h|   
+|Börja med eftersläntrarna|18h| 0h|   
 |Leverans till kund|8 h | 0 h| 
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|16 h|0 h|
 |Iterationsplan|4 h|0 h|
