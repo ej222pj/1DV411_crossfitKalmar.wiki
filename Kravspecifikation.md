@@ -22,7 +22,7 @@
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
 |3.1|Skapa medlemsdatabas|R6|Klart|-|  
-|3.2|Lägga till medlemmar till databasen|R6|Ej påbörjat|-|  
+|3.2|Lägga till medlemmar till databasen|R6|Påbörjat|-|  
 
 ### Fortnox K4
 
@@ -30,14 +30,14 @@
 |---|---|---|---|---|  
 |4.1|Hämtning av data ifrån Fortnox|R5|Klart|-|  
 |4.2|Skicka data till Fortnox|R5|Klart|-|  
-|4.3|Uppdatera medlem| R5| Ej påbörjat|-|  
-|4.4|Lägg till medelm|R5| Påbörjat|-|  
-|4.5|Lägg till i databasen från fortnox|R5| Ej påbörjat|-|  
+|4.3|Uppdatera medlem| R5| Klart |-|  
+|4.4|Lägg till medelm|R5| Klart |-|  
+|4.5|Lägg till i databasen från fortnox|R5| Klart |-|  
 
 ### Ny medlem och tag K7
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Påbörjat|-| 
+|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Klart|-| 
 
 # Lägre prio
 
