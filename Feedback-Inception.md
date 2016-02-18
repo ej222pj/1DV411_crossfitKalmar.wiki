@@ -8,7 +8,7 @@
   
 * Krav ska ha nummer! "Lägra" krav?! Tycker det käns som ganska många och detaljerade baskrav. Tror att det kunde ha skrivits bättre.  
   
-~~* Kravspec        I kravspec finns id:n och kopplingar till risker. Dock är vissa krav mer "uppgifter" och inte funktioner som ska finnas i programmet. t.ex. så är krav 5.1 en uppgift inte en funktion som finns. Det är därför mycket oroande att inget krav enligt kravlistan är klart. ~~ 
+~~* Kravspec        I kravspec finns id:n och kopplingar till risker. Dock är vissa krav mer "uppgifter" och inte funktioner som ska finnas i programmet. t.ex. så är krav 5.1 en uppgift inte en funktion som finns. Det är därför mycket oroande att inget krav enligt kravlistan är klart.~~ 
   
 * Planering       Käns kaosigt i iterationsplaneringen. Inga id:n för spårbarhet, ingen uppföljning av vem som gjort vad. Inga tilldelade uppgifter. Väldigt stora uppgifter ibland. Luddiga uppgifter. Ingen uppföljning. Bra med en leveranshistorik kunde inkluderas i iterationsplanerna.  
   
