@@ -51,20 +51,20 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 * Samtliga har fått tillgång till ett dokument som beskriver hur det fungerar.
 * Ta hjälp av Johan Lundström.
 
-### R4 - Komma igång
+~~### R4 - Komma igång~~
 
-**Beskrivning**
+~~**Beskrivning**~~
 
-Skaparen av programmet visste inte att det hade blivit ett skolprojekt av detta. Kan gå åt lite extra tid att involvera honom på det sätt han önskar.
+~~Skaparen av programmet visste inte att det hade blivit ett skolprojekt av detta. Kan gå åt lite extra tid att involvera honom på det sätt han önskar.~~
 
-* Sannolikhet: 1
-* Konsekvens: 4
-* Prioritet: 4
+~~* Sannolikhet: 1~~
+~~* Konsekvens: 4~~
+~~* Prioritet: 4~~
 
-**Strategi**
+~~**Strategi**~~
 
-* Dialog på Discord om vad som behöver göras varje dag.
-* Personligt möte fredag 5/2.  
+~~* Dialog på Discord om vad som behöver göras varje dag.~~
+~~* Personligt möte fredag 5/2.~~  
 
 ### R5 - Fortnox API för autogiro  
   
