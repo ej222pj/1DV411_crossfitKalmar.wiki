@@ -5,7 +5,7 @@
 4. R10 - prioritet: 16  
 5. R9 - prioritet: 14 
 
-### R1 - Nytt språk
+~~### R1 - Nytt språk
 
 **Beskrivning**
 
@@ -35,7 +35,7 @@ Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur 
 
 * Samtliga får skapa en egen virtuell maskin med Ubuntu och utforska på egen hand.
 * Ta hjälp av övriga i gruppen.
-
+~~
 ### R3 - Branches
 
 **Beskrivning**
