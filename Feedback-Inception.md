@@ -2,7 +2,7 @@
 * Projektorganisationen är ganska krånglig i projektet, hade förtjänat en bättre förklaring kanske en bild.  
 * Ingen förklaring kring vad som avses med de olika ansvarsområdena. Hur delar ni upp ansvar när det är flera inblandade?  
    
-* Risker  Bra risker, dock verkar de inte uppdaterats (9 dagar sedan senaste ändringen vilket verkar ganska länge sen). Man kan alltså inte se vad som har hanterats genom att titta på risklistan. Vissa risker verkar kopplade till krav. Vore bra med ett eller flera krav-idn.  
+~~* Risker  Bra risker, dock verkar de inte uppdaterats (9 dagar sedan senaste ändringen vilket verkar ganska länge sen). Man kan alltså inte se vad som har hanterats genom att titta på risklistan. Vissa risker verkar kopplade till krav. Vore bra med ett eller flera krav-idn.~~
   
 * Vision  Ger en bra översikt till projektet men användargrupperna är inte särskilt välutvecklade. Liknande system nämns och att det finns erfarenhet, dock inte någon systematisk genomgång av dessa.   
   
