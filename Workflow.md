@@ -2,12 +2,15 @@
 
 ###Kanban  
 
+Vi använder oss av en whiteboard som ser ut som exemplet nedan och använder oss av postit-lappar där vi skriver upp vad som ska göras. Flyttar lapparna mellan de olika fälten.  
+Från: **Produktbackogg / krav** -- **TO-DO** -- **DOING** -- **DONE**  
+
 Exempel:  
   
 | Produktbacklogg / Krav|    TO-DO      | DOING   | DONE |
 | --------------------- |:-------------:| ------: | ---: |
-|          1            |     2         |  1      |      |
-|           2           |     1         |         |  2   |
+|          ~~1~~        |     2         |  1      |      |
+|           ~~2~~       |     1         |         |  2   |
 |            3          |               |         |      |
 
 #GitWorkflow
