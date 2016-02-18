@@ -97,7 +97,17 @@ Användning av Slack / Discord samt skype.
 
 #####Autistic 8  
 
-![Projektorganisation](http://i63.tinypic.com/148m9tz.png)
+Autistic 8 är en projektgrupp skapad ur Linnéuniversitetet för att hjälpa Crossfit Kalmar att skapa ett tagsystem till deras gym. Autistic 8 består av personer från programmen, Webbprogrammerare och Utvecklare av Digitala tjänster där alla medlemmar läser andra året.
+Dessa personer är:
+
+Kristoffer Svensson - Utvecklare av digitala tjänster  
+Kim Nilsson - Utvecklare av digitala tjänster  
+Eric Sjöström Jennerstrand - Webbprogrammerare  
+Linus Anderson - Utvecklare av digitala tjänster  
+Patrik Erlandsson - Webbprogrammerare  
+Adam Östlund - Utvecklare av digitala tjänster  
+Kevin Amilund Nilsson - Utvecklare av digitala tjänster  
+Filip Rydberg - Utvecklare av digitala tjänster  
 
 ---  
 
@@ -111,3 +121,5 @@ Användning av Slack / Discord samt skype.
 * Kim Nilsson (kn222gp): Tekniskt-ansvarig.  
 * Patrik Erlandsson (pe22dw): Kund/Krav-ansvarig.  
 * Adam Österlund (ao222qc): Git- och kaffeansvarig.
+
+![Projektorganisation](http://i63.tinypic.com/148m9tz.png)
