@@ -16,19 +16,21 @@
 ### Test av Eftersläntare
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
-|T7 |K2.1 |Byta datum på en medlems senaste taggning. |Ett mail ska skickas till bestämd mail, innehållandes medlemmens info.|
+|T7 |K2.1 |Byta datum på en medlems senaste taggning och gå in på "eftersläntrar" länken i admin interfacet|En tabell med "aktiva" medlemmar som inte tränat på 2 veckor ska visas|
 ---  
 
 ### Test av Medlemsbank
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
-|T8 |K3.2 |Lägga till en medlem i databasen, via adminsidan. |Den nya medlemmen finns i databasen.|
+|T8|K3.2|Lägga till en medlem i databasen, via adminsidan. |Den nya medlemmen finns i databasen.|
 ---  
 
 ### Test av Fortnox
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
-|T9 |K4.1 |Hämtning av kunder ifrån test-fortnoxdatabasen|24 stycken objekt i JSON-format ska hämtas och printas ut.|
+|T9|K4.1|Hämtning av kunder ifrån test-fortnoxdatabasen|Lika många objekt i JSON-format ska hämtas och printas ut som finns i fortnox.|
+|T14|K4.3|Uppdatera kunder i test-fortnoxdatabasen|Användaren som uppdateras lokalt ska också uppdateras i fortnox.|
+|T15|K4.5|Tryck på "sync database" länken i admin interfacet|Alla kunder som finns i fortnox ska finnas i den lokala databasen|
 ---  
 
 ### Test av Ny medlem och tag
