@@ -40,7 +40,7 @@ som andra, försök undvika detta.
 5. git add <fil_du_ändrat>. 
 // Lägger till dina ändringar. 
  
-6. git commit ­am ‘<kommentar_efter_commitstandard>.  
+6. git commit ­am 'kommentar_efter_commitstandard'.  
 // Commitar dina ändringar. 
  
 7. git push origin <namn_på_branch>. (Ex. git push origin Kim).  
