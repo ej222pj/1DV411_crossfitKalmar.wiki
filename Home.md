@@ -15,6 +15,5 @@
 5. [Vision](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Vision)
 6. [Testspecifikation](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation)  
 7. [Leveranshistorik](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Leveranshistorik)  
-8. [Systemdesign](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Systemdesign)  
-9. [Mjukvaruarkitektur](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Mjukvaruarkitektur)   
-10. [WorkFlow](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Workflow)  
+8. [Mjukvaruarkitektur](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Mjukvaruarkitektur)   
+9. [WorkFlow](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Workflow)  
