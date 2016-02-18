@@ -9,9 +9,10 @@ Exempel:
   
 | Produktbacklogg / Krav|    TO-DO      | DOING   | DONE |
 | --------------------- |:-------------:| ------: | ---: |
-|          ~~1~~        |     2         |  1      |      |
-|           ~~2~~       |     1         |         |  2   |
-|            3          |               |         |      |
+|          ~~1~~        |     ~~2~~     |  1      |      |
+|           ~~2~~       |     ~~1~~     |         |  2   |
+|            3          |      4        |         |      |
+|            ~~4~~      |               |         |      |
 
 #GitWorkflow
 ####Setup (Endast första gången du drar ner repot):  
