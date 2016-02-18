@@ -81,20 +81,20 @@ Medlemmar skall kunna välja autogiro för att betala månadsavgiften och detta 
 * Sätta oss in i hur API:et fungerar för att få en större förståelse.  
 * Kolla med Johan Lundström om tips.  
 
-### R6 - Medlemsbanken  
+~~### R6 - Medlemsbanken~~  
 
-**Beskrivning**  
+~~**Beskrivning**~~
 
-Lägga till alla medlemmar från excelfilen till den omgjorda databasen och se så att alla relationer fungerar och att ingenting kraschar. Då detta är en viktig del i projektet skall detta ses över direkt.  
+~~Lägga till alla medlemmar från excelfilen till den omgjorda databasen och se så att alla relationer fungerar och att ingenting kraschar. Då detta är en viktig del i projektet skall detta ses över direkt.~~  
 
-* Sannolikhet: 5  
-* Konsekvens: 5  
-* Prioritet: 25  
+~~* Sannolikhet: 5~~ 
+~~* Konsekvens: 5~~
+~~* Prioritet: 25~~
 
-**Strategi**  
+~~**Strategi**~~  
 
-* Pröva med en "test" excelfil först och se om det fungerar.  
-* Fungerar överstående fil kör vi in alla medlemmar i databasen och provar så att inte databasen kraschar.   
+~~* Pröva med en "test" excelfil först och se om det fungerar.~~  
+~~* Fungerar överstående fil kör vi in alla medlemmar i databasen och provar så att inte databasen kraschar.~~   
 
 ### R7 - Eftersläntrarna  
 
