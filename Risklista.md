@@ -5,44 +5,44 @@
 4. R10 - prioritet: 16  
 5. R9 - prioritet: 14 
 
-~~### R1 - Nytt språk
+~~### R1 - Nytt språk~~
 
-**Beskrivning**
+~~**Beskrivning**~~
 
-Python är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå programmet.
+~~Python är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå programmet.~~
 
-* Sannolikhet: 3
-* Konsekvens: 3
-* Prioritet: 9
+~~* Sannolikhet: 3~~
+~~* Konsekvens: 3~~
+~~* Prioritet: 9~~
 
-**Strategi**
+~~**Strategi**
 
-* Samtliga får prova på att arbeta med koden och göra ändringar.
-* Tutorials.
-* Ta hjälp av övriga i gruppen.
+~~* Samtliga får prova på att arbeta med koden och göra ändringar.~~
+~~* Tutorials.~~
+~~* Ta hjälp av övriga i gruppen.~~
 
-### R2 - Ny utvecklingsmiljö
+~~### R2 - Ny utvecklingsmiljö~~
 
-**Beskrivning**
+~~**Beskrivning**~~
 
-Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur allting fungerar.
+~~Linux är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå hur allting fungerar.~~
 
-* Sannolikhet: 3
-* Konsekvens: 3
-* Prioritet: 9
+~~* Sannolikhet: 3~~
+~~* Konsekvens: 3~~
+~~* Prioritet: 9~~
 
-**Strategi**
+~~**Strategi**~~
 
-* Samtliga får skapa en egen virtuell maskin med Ubuntu och utforska på egen hand.
-* Ta hjälp av övriga i gruppen.
-~~
+~~* Samtliga får skapa en egen virtuell maskin med Ubuntu och utforska på egen hand.~~
+~~* Ta hjälp av övriga i gruppen.~~
+
 ### R3 - Branches
 
 **Beskrivning**
 
 Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå arbetsflödet.
 
-* Sannolikhet: 4
+* Sannolikhet: ~~4~~ 2
 * Konsekvens: 3
 * Prioritet: 12
 
