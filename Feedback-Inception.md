@@ -14,5 +14,6 @@
   
 *  Tidsrapportering        Varför 2 tidsloggar? Hade varit bra med summeringar per iteration. Extremt svårt att spåra person, aktivitet, iteration uppgift. Kanske köra iterationsplanerna i docs-arket istället?   
   
-* Prototyper/Implementation       leveranshistoriken säger en del, första leveransen verkar dock mest vara en "pappersleverans". Svårt att se vilka krav som är levererade, vilken version av systemet
-~~Arbetsrutiner   Finns en rutin för GiT inget mer.~~
+* Prototyper/Implementation       leveranshistoriken säger en del, första leveransen verkar dock mest vara en "pappersleverans". Svårt att se vilka krav som är levererade, vilken version av systemet  
+
+~~* Arbetsrutiner   Finns en rutin för GiT inget mer.~~
