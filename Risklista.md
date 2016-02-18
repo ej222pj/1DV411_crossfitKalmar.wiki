@@ -15,7 +15,7 @@
 ~~* Konsekvens: 3~~
 ~~* Prioritet: 9~~
 
-~~**Strategi**
+~~**Strategi**~~
 
 ~~* Samtliga får prova på att arbeta med koden och göra ändringar.~~
 ~~* Tutorials.~~
