@@ -61,6 +61,8 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
  SQLAlchemy - Ett SQL toolkit för python  
  Pip - Paket hanterare för att installera programvara skriven i python  
  SQLite - Databashanterare med SQL  
+ Html-bootstrap  
+ Charts  
   
 * Utveckligsmiljö    
  Linux - Ubuntu  
@@ -73,7 +75,13 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
 * Tjänster / Api  
  Fortnox  
 
-[KvalitetsKrav](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Kvalitetskrav) 
+* [KvalitetsKrav](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Kvalitetskrav)   
+
+* Få igång utvecklingsmiljö  
+ Vi har laddat ner [VirutalBox](https://www.virtualbox.org/)  och  [Ubuntu](http://www.ubuntu.com/) och där inne installerat  [Pycharm](https://www.jetbrains.com/pycharm/)  
+
+* Lärande av tekniker    
+Vi har läst dokumentationen på det olika områdena och provat oss fram så det fungerar som det ska. Sett på någon enstaka tutorial  
 
 ---
 
