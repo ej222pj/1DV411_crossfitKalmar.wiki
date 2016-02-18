@@ -4,38 +4,38 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Visa antalet kvinnor och män som tränar på gymmet|R8|Påbörjat|[t1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)| 
-|1.2|Visa åldersgrupper på medlemmarna|R8|Påbörjat|-|  
-|1.3|Visa antal taggningar per kön| R8| Påbörjat|-|  
-|1.4|Antal taggningar per månad|R8|Påbörjat|-|  
-|1.5|Antal taggningar per dag/veckovis|R8|Ej Påbörjat|-|  
-|1.6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Ej påbörjat|-|   
+|1.1|Visa antalet kvinnor och män som tränar på gymmet|R8|Påbörjat|[T1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)| 
+|1.2|Visa åldersgrupper på medlemmarna|R8|Påbörjat|[T2](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
+|1.3|Visa antal taggningar per kön| R8| Påbörjat|[T3](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
+|1.4|Antal taggningar per månad|R8|Påbörjat|[T4](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
+|1.5|Antal taggningar per dag/veckovis|R8|Ej Påbörjat|[T5](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|
+|1.6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Ej påbörjat|[T6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|   
 
 ### Eftersläntrare  K2
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|2.1|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Ej påbörjat|-|  
+|2.1|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Ej påbörjat|[T7](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-eftersl%C3%A4ntare)|  
 
 ### Medlemsbank  K3
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
 |3.1|Skapa medlemsdatabas|R6|Klart|-|  
-|3.2|Lägga till medlemmar till databasen|R6|Påbörjat|-|  
+|3.2|Lägga till medlemmar till databasen|R6|Påbörjat|[T8](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-medlemsbank)|  
 
 ### Fortnox K4
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|4.1|Hämtning av data ifrån Fortnox|R5|Klart|-|  
-|4.3|Uppdatera medlem| R5| Klart |-|  
-|4.5|Lägg till i databasen från fortnox|R5| Klart |-|  
+|4.1|Hämtning av data ifrån Fortnox|R5|Klart|[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
+|4.3|Uppdatera medlem| R5| Klart |[T14](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
+|4.5|Lägg till i databasen från fortnox|R5| Klart |[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
 
 ### Ny medlem och tag K7
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Klart|-| 
+|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Klart|[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-ny-medlem-och-tag)| 
 
 # Lägre prio
 
