@@ -98,6 +98,8 @@ Medlemmar skall kunna välja autogiro för att betala månadsavgiften och detta 
 
 ### R7 - Eftersläntrarna  
 
+Krav - 2.1  
+
 **Beskrivning**  
 
 Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.  
