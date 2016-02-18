@@ -4,7 +4,9 @@
    
 * Risker  Bra risker, dock verkar de inte uppdaterats (9 dagar sedan senaste ändringen vilket verkar ganska länge sen). Man kan alltså inte se vad som har hanterats genom att titta på risklistan. Vissa risker verkar kopplade till krav. Vore bra med ett eller flera krav-idn.  
   
-* Vision  Ger en bra översikt till projektet men användargrupperna är inte särskilt välutvecklade. Liknande system nämns och att det finns erfarenhet, dock inte någon systematisk genomgång av dessa. Krav ska ha nummer! "Lägra" krav?! Tycker det käns som ganska många och detaljerade baskrav. Tror att det kunde ha skrivits bättre.  
+* Vision  Ger en bra översikt till projektet men användargrupperna är inte särskilt välutvecklade. Liknande system nämns och att det finns erfarenhet, dock inte någon systematisk genomgång av dessa.   
+  
+* Krav ska ha nummer! "Lägra" krav?! Tycker det käns som ganska många och detaljerade baskrav. Tror att det kunde ha skrivits bättre.  
   
 * Kravspec        I kravspec finns id:n och kopplingar till risker. Dock är vissa krav mer "uppgifter" och inte funktioner som ska finnas i programmet. t.ex. så är krav 5.1 en uppgift inte en funktion som finns. Det är därför mycket oroande att inget krav enligt kravlistan är klart.  
   
