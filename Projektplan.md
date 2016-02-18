@@ -97,7 +97,7 @@ Användning av Slack / Discord samt skype.
 
 #####Autistic 8  
 
-![Projektorganisation](https://drive.google.com/file/d/0ByVyR_u1UO95a1J1RjItQ25DR3c/view?usp=sharing)
+![Projektorganisation](http://i63.tinypic.com/148m9tz.png)
 
 ---  
 
