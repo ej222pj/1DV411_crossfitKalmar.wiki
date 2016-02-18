@@ -47,16 +47,29 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
 **Teknisk Dokumentation**  
 
 * Driftsättning
- Systemet kommer driftsättas på en raspberry pi på Crossfit Kalmar.  
+ Systemet driftsätts på en raspberry pi på Crossfit Kalmar.  
 
 * Versionshantering  
- Källkoden kommer hanteras på github.  
+ Källkoden hanteras på github.  
 
 * Dokumentation  
- Dokumentation kommer skrivas i wikin på github.  
+ Dokumentation skrivs in i wikin på github.  
 
 * Programmeringsspråk  
- Python 3
+ Python 3  
+ Flask(web framework)  
+ SQLAlchemy - Ett SQL toolkit för python  
+ Pip - Paket hanterare för att installera programvara skriven i python  
+ SQLite - Databashanterare med SQL  
+  
+* Utveckligsmiljö    
+ Linux - Ubuntu  
+
+ Pycharm  
+
+
+* Tjänster / Api  
+ Fortnox
 
 ---
 
