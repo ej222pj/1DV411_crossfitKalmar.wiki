@@ -152,18 +152,18 @@ Ge medlemmarna en "morot" för att verkligen tagga in sig vid träning. Den som 
 * Ge ägarna chansen att få reda på vem personen är som "vunnit"  
 
 
-### R11 - Leverans mot Rasberry Pi  
+~~### R11 - Leverans mot Rasberry Pi~~  
 
-**Beskrivning**  
+~~**Beskrivning**~~  
 
-Fredagen den 5/2 - 16, märkte  vi att Rasberry Pi:n hos Crossfit Kalmar var utdaterad. När vi då skulle göra vår leverans till kund så fungerade inte systemet och vi fick visa en lokal version. Jobbet nu blir att uppdatera Rasberry Pi:n till ny version och göra en ny publik leverans mot Rasberry Pi:n.
+~~Fredagen den 5/2 - 16, märkte  vi att Rasberry Pi:n hos Crossfit Kalmar var utdaterad. När vi då skulle göra vår leverans till kund så fungerade inte systemet och vi fick visa en lokal version. Jobbet nu blir att uppdatera Rasberry Pi:n till ny version och göra en ny publik leverans mot Rasberry Pi:n.~~  
 
-* Sannolikhet: 4  
-* Konsekvens: 4.5  
-* Prioritet: 18  
+~~* Sannolikhet: 4~~  
+~~* Konsekvens: 4.5~~  
+~~* Prioritet: 18~~  
 
-**Strategi**  
+~~**Strategi**~~  
 
-* Installera om python till en nyare version på Rasberry Pi:n.  
-* Ominstallera pip för att få ny version och därmed installera alla paket som behövs.  
-* Provköra systemet.  
+~~* Installera om python till en nyare version på Rasberry Pi:n.~~
+~~* Ominstallera pip för att få ny version och därmed installera alla paket som behövs.~~  
+~~* Provköra systemet.~~  
