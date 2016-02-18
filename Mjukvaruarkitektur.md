@@ -11,7 +11,10 @@ För installation av api:er och bibliotek, se [orginal-repots](https://github.co
     * Bibliotek: Charts, Flask, SQLAlchemy, Json
     * API:er: Fortnox (developer.fortnox.se)  
 
-### Arkitekturell modell  
+Som beskrivit i arkitektur modellen så renderar crosstag_server ut admin interfacet till admins. Kunden integrerar med servern genom olika inputs på sidan. Vid de olika inputsen av admins så visas olika information så som statistik och alla medlemmar.  
+När en medlem kommer till gymmet så taggar de in. Crosstag_reader får ett tageventet som skickas till servern där det lagras i databasen så att hantering kan ske senare. Crosstag_viewern läser av databasen efter nya tagevents med jämna mellanrum och vid en ny taggning renderas en vy ut i terminalen för medlemmen som sedan ser att de taggat in.  
+
+### Arkitektur modell  
 ![Arkitektur Model](http://i.imgur.com/btcNKvn.png)  
 
 ### Klass diagram  
