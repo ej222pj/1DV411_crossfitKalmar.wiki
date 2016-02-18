@@ -11,8 +11,18 @@ För installation av api:er och bibliotek, se [orginal-repots](https://github.co
     * Bibliotek: Charts, Flask, SQLAlchemy, Json
     * API:er: Fortnox (developer.fortnox.se)  
 
-Som beskrivit i arkitektur modellen så renderar crosstag_server ut admin interfacet till admins. Kunden integrerar med servern genom olika inputs på sidan. Vid de olika inputsen av admins så visas olika information så som statistik och alla medlemmar.  
-När en medlem kommer till gymmet så taggar de in. Crosstag_reader får ett tageventet som skickas till servern där det lagras i databasen så att hantering kan ske senare. Crosstag_viewern läser av databasen efter nya tagevents med jämna mellanrum och vid en ny taggning renderas en vy ut i terminalen för medlemmen som sedan ser att de taggat in.  
+Som beskrivit i arkitektur modellen så renderar crosstag_server ut admin interfacet till admins. Kunden integrerar med servern genom olika inputs på sidan. Vid de olika inputsen av admins så visas olika information så som statistik och alla medlemmar.    
+  
+När en medlem kommer till gymmet så taggar de in. Crosstag_reader får ett tageventet som skickas till servern där det lagras i databasen så att hantering kan ske senare. Crosstag_viewern läser av databasen efter nya tagevents med jämna mellanrum och vid en ny taggning renderas en vy ut i terminalen för medlemmen som sedan ser att de taggat in.   
+  
+Anropen mellan readern och viewern till servern sker genom GET/POST. Ett anrop sker mot en speciell URL, och i crosstag_server finns metoder som är kopplade till URLen genom AppRoute. AppRoute kommer med biblioteket Flask som tillhör databasen. Ett exempel kan vara:
+
+* Crosstag_reader:  
+res = requests.get("http://%s:%d/crosstag/v1.0/tagevent/%s" % (server, port, tag_nbr), timeout=3)  
+* Crosstag_server:  
+AppRoute("http://localhost:80/crosstag/v1.0/tagevent/<tag_id>")
+def exampel_method(tag_id)
+   Do something with tag_id
 
 ### Arkitektur modell  
 ![Arkitektur Model](http://i.imgur.com/btcNKvn.png)  
