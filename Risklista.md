@@ -42,7 +42,7 @@
 
 Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå arbetsflödet.
 
-* Sannolikhet: ~~4~~ 2
+* Sannolikhet: ~~4~~- 2
 * Konsekvens: 3
 * Prioritet: 12
 
