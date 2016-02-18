@@ -3,6 +3,7 @@
 ###Kanban  
 
 Exempel:  
+  
 | Produktbacklogg / Krav|    TO-DO      | DOING   | DONE |
 | --------------------- |:-------------:| ------: | ---: |
 |          1            |     2         |  1      |      |
