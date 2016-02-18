@@ -46,7 +46,7 @@ Utöver att leverera en produkt till kund så är även ett mål att lära oss k
 
 **Teknisk Dokumentation**  
 
-* Driftsättning
+* Driftsättning  
  Systemet driftsätts på en raspberry pi på Crossfit Kalmar.  
 
 * Versionshantering  
