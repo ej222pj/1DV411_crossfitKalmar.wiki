@@ -5,6 +5,8 @@
 4. R10 - prioritet: 16  
 5. R9 - prioritet: 14 
 
+---  
+
 ~~### R1 - Nytt språk~~
 
 ~~**Beskrivning**~~
@@ -21,6 +23,8 @@
 ~~* Tutorials.~~
 ~~* Ta hjälp av övriga i gruppen.~~
 
+---  
+
 ~~### R2 - Ny utvecklingsmiljö~~
 
 ~~**Beskrivning**~~
@@ -35,6 +39,8 @@
 
 ~~* Samtliga får skapa en egen virtuell maskin med Ubuntu och utforska på egen hand.~~
 ~~* Ta hjälp av övriga i gruppen.~~
+
+---  
 
 ### R3 - Branches
 
@@ -51,6 +57,8 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 * Samtliga har fått tillgång till ett dokument som beskriver hur det fungerar.
 * Ta hjälp av Johan Lundström.
 
+---  
+
 ~~### R4 - Komma igång~~
 
 ~~**Beskrivning**~~
@@ -66,7 +74,7 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 ~~* Dialog på Discord om vad som behöver göras varje dag.~~
 ~~* Personligt möte fredag 5/2.~~  
 
-
+---  
 
 ~~### R6 - Medlemsbanken~~  
 
@@ -82,6 +90,8 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 
 ~~* Pröva med en "test" excelfil först och se om det fungerar.~~  
 ~~* Fungerar överstående fil kör vi in alla medlemmar i databasen och provar så att inte databasen kraschar.~~   
+
+---  
 
 ### R7 - Eftersläntrarna  
 
@@ -100,6 +110,7 @@ Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte ha
 * Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.  
 * Välja ut i vilken form ägarna skall få notis, via mejl?  
 
+---  
 
 ### R8 - Statistik  
   
@@ -119,6 +130,7 @@ Visa statistik för ägarna om antal taggning och allmän information om medlemm
 * Databasen returnera strängar istället för dateobjekt vilket kan medföra problem.  
 * Undersöka tillsammans för att göra jobbet lättare.  
 
+---  
 
 ### R9 - Övningsbank  
 
@@ -136,6 +148,8 @@ Ge medlemmarna en extra boost i tränande då man kan ge dem chansen att spara s
 * Binda tabellerna med UserID.  
 * Prova att lägga till medlemmar och resultat och sedan hämta dem för att se att allt fungerar.  
 
+---  
+
 ### R10 - Blipp tävling  
 
 **Beskrivning**  
@@ -151,6 +165,7 @@ Ge medlemmarna en "morot" för att verkligen tagga in sig vid träning. Den som 
 * Hantera varje medlems tagevents och spara undan dem  
 * Ge ägarna chansen att få reda på vem personen är som "vunnit"  
 
+---  
 
 ~~### R11 - Leverans mot Rasberry Pi~~  
 
