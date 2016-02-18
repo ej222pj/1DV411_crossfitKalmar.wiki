@@ -95,7 +95,8 @@ Användning av Slack / Discord samt skype.
 
 **Projektorganisation**  
 
-Autistic 8, 8 balls and a pie  
+#####Autistic 8
+![](https://drive.google.com/file/d/0ByVyR_u1UO95a1J1RjItQ25DR3c/view?usp=sharing)
 
 ---  
 
