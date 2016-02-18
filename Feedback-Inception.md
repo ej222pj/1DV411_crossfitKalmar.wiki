@@ -1,6 +1,6 @@
 ~~Projektplan     Ok, svårt att veta att det är projektplanen man landar i. Den kommer lixom en bit ner. Kanske bättre att separera ut till ett eget dokument?~~   
-* Projektorganisationen är ganska krånglig i projektet, hade förtjänat en bättre förklaring kanske en bild.  
-* Ingen förklaring kring vad som avses med de olika ansvarsområdena. Hur delar ni upp ansvar när det är flera inblandade?  
+~~* Projektorganisationen är ganska krånglig i projektet, hade förtjänat en bättre förklaring kanske en bild.~~  
+~~* Ingen förklaring kring vad som avses med de olika ansvarsområdena. Hur delar ni upp ansvar när det är flera inblandade?~~  
    
 ~~* Risker  Bra risker, dock verkar de inte uppdaterats (9 dagar sedan senaste ändringen vilket verkar ganska länge sen). Man kan alltså inte se vad som har hanterats genom att titta på risklistan. Vissa risker verkar kopplade till krav. Vore bra med ett eller flera krav-idn.~~
   
