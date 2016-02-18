@@ -11,6 +11,8 @@ För installation av api:er och bibliotek, se [orginal-repots](https://github.co
 
 
 * Strukturens konsekvenser, vilka är strukturens fördelar, vilka är dess nackdelar.  
-## Konceptuell Modell
+### Arkitekturell modell  
 ![Arkitektur Model](http://i.imgur.com/btcNKvn.png)  
+
+### Klass diagram  
 ![class diagram](http://i.imgur.com/93YGRzP.png)
