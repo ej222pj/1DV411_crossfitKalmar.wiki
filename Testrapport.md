@@ -23,5 +23,7 @@
 |2016-02-18 |[T5](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)  |Pass |...|
 |2016-02-18 |[T6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)  |Pass |...|
 |2016-02-18 |[T8](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-medlemsbank) |Pass |...|
+|2016-02-19 |[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-ny-medlem-och-tag) |Kör 02/19|...|
 |2016-02-19 |[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox) |Kör 02/19 |...|
-|2016-02-19 |[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox) |Kör 02/19|...|
+|2016-02-19 |[T14](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox) |Kör 02/19|...|
+|2016-02-19 |[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox) |Kör 02/19|...|
