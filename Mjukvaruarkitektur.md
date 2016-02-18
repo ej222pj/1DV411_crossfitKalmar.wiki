@@ -22,7 +22,7 @@ Anropen mellan readern och viewern till servern sker genom GET/POST. Ett anrop s
 * Crosstag_reader:  
 res = requests.get("http://%s:%d/crosstag/v1.0/tagevent/%s" % (server, port, tag_nbr), timeout=3)  
 * Crosstag_server:  
-AppRoute("http://localhost:80/crosstag/v1.0/tagevent/<tag_id>")
+AppRoute("http://localhost:80/crosstag/v1.0/tagevent/<tag_id>")   
 def exampel_method(tag_id)
    Do something with tag_id  
 
