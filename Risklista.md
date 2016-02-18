@@ -85,7 +85,7 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 
 ### R7 - Eftersläntrarna  
 
-Krav - 2.1  
+Krav - 2.1    
 
 **Beskrivning**  
 
@@ -102,7 +102,9 @@ Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte ha
 
 
 ### R8 - Statistik  
-
+  
+Krav - 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6  
+  
 **Beskrivning**  
 
 Visa statistik för ägarna om antal taggning och allmän information om medlemmarna. För att underlätta så att ägarna kan se hur ofta och när medlemmar tränar men även ge medlemmarna chans att se hur ofta de tränar.  
