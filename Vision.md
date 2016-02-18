@@ -35,7 +35,7 @@ De flesta gym har någon form av taggningssystem. Allt från att kunna öppna d�
 * Fortnox autogiro  
  * Ägarna vill införa ett autogiro system och i detta fall använder de sig av fortnoxprogramvara.
 
-###### Lägra krav  
+###### Lägre krav  
 
 * Övningsbank  
  * Göra det tillgängligt för medlemmar att lägga till personbästa på övningar i databasen som sedan kan visas antingen genom ett userinterface på webben eller genom sidan som visas när medlemmen taggar in på gymmet.  
