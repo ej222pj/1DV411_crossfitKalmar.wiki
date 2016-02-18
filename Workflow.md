@@ -1,5 +1,11 @@
 #Workflow
 
+| Produktbacklogg / Krav|    TO-DO      | DOING   | DONE |
+| --------------------- |:-------------:| ------: | ---: |
+|          1            |     2         |  1      |      |
+|           2           |     1         |         |  2   |
+|            3          |               |         |      |
+
 #GitWorkflow
 ####Setup (Endast första gången du drar ner repot):  
 1. git clone https://github.com/lundstrj/crosstag​.  
