@@ -1,10 +1,11 @@
 #Dagliga rutiner
 
+* Handledarmöte måndagar 10.30   
 * Hela gruppen träffas klockan 11 varje dag i Crossfit lokalen.  
 * Standup kl 13:00 och går igenom vad var och en ska göra  
 * Diskussion efter standup  
 * Deploy innan hemgång vid 15:00 / 16:00  
-
+* Leverans till kund varje fredag      
 
 #Arbetssätt
 
