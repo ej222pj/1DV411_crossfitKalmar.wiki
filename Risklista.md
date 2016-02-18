@@ -66,20 +66,7 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 ~~* Dialog på Discord om vad som behöver göras varje dag.~~
 ~~* Personligt möte fredag 5/2.~~  
 
-### R5 - Fortnox API för autogiro  
-  
-**Beskrivning**  
 
-Medlemmar skall kunna välja autogiro för att betala månadsavgiften och detta skall dras automatiskt med fortnox api som är kopplat mot databasen med medlemmar. Känslig information om betalsätt och konton är en viktig aspekt att hålla koll på.  
-
-* Sannolikhet: 4.5  
-* Konsekvens: 5  
-* Prioritet: 22.5  
-
-**Strategi**  
-
-* Sätta oss in i hur API:et fungerar för att få en större förståelse.  
-* Kolla med Johan Lundström om tips.  
 
 ~~### R6 - Medlemsbanken~~  
 
