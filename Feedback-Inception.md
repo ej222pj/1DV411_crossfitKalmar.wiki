@@ -15,4 +15,4 @@
 * Prototyper/Implementation       leveranshistoriken säger en del, första leveransen verkar dock mest vara en "pappersleverans". Svårt att se vilka krav som är levererade, vilken version av systemet
 Arbetsrutiner   Finns en rutin för GiT inget mer.
 
-Arbetsrutin.. våran TO-DO : DOING : DONE ??
+Arbetsrutin: våran TO-DO : DOING : DONE ??
