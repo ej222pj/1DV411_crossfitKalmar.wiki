@@ -1,4 +1,12 @@
-#Workflow
+#Dagliga rutiner
+
+* Träffas klockan 11 varje dag i Crossfit lokalen.  
+* Standup kl 13:00 och går igenom vad var och en ska göra  
+* Diskussion efter standup  
+* Deploy innan hemgång vid 15:00 / 16:00  
+
+
+#Arbetssätt
 
 ###Kanban  
 
