@@ -17,7 +17,7 @@ Medlemmarna kommer taga in varje gång de kommer till gymmet och kan där med se
 
 De flesta gym har någon form av taggningssystem. Allt från att kunna öppna dörren när gymmet är obemannat men även för att hålla koll på när och hur ofta medlemmar tränar. En del av projektgruppen tränar på olika gym runt om i Kalmar och kan därför jämföra vårat system vi bygger med befintliga från de andra gymmen och få idéer men även göra förbättring gentemot dessa befintliga tag-system.
 
-Vi kan se en viss likhet till systemet som finns på gymmet Wellness, skillnaden är att vi kör ett crosstag system och dom använder sig utav en motsvarighet i form av kort, men principen är den samma, som medlem så kan man under öppettimmarna skriva in sig och få upp viss information om sig själv inom utvalda kategorier, namn, tränning osv. en annan skillnad är att Crossfit Kalmar inte vill ha ett system där en medlem har tillgång till gymmet efter stängningstider vilket Wellness system tillåter sina medlemar.
+Vi kan se en viss likhet till systemet som finns på gymmet Wellness här i Kalmar, skillnaden är att vi kör ett crosstag system och dom använder sig utav en motsvarighet i form av kort, men principen är den samma, som medlem så kan man under öppettimmarna skriva in sig och få upp viss information om sig själv inom utvalda kategorier, namn, tränning osv. en annan skillnad är att Crossfit Kalmar inte vill ha ett system där en medlem har tillgång till gymmet efter stängningstider vilket Wellness system tillåter sina medlemar.
 
 * En medlem taggar in vid ankomst
 * Medlemen får up info på en användarsida på skärmen vid ingången
