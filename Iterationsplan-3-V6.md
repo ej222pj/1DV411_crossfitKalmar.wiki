@@ -1,3 +1,11 @@
+[Iterationsplan 3, V6](https://docs.google.com/spreadsheets/d/1eLg_zzfjnxw0spCltzhNCNHh47BlhOutaZyRoQCn_Q4/edit#gid=667633296)
+
+####OBS
+#####Vi har valt att flytta ut våra iterationsplaner till seperata ark i vår tidslogg för att lättare kunna följa tiden. Följ länken ovan för att se den uppdaterade iterationsplanen för denna veckan.
+
+---  
+
+
 #### Planering & tidsrapport Iteration 2 V5
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
