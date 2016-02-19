@@ -2,6 +2,7 @@
 
 #####Vi har valt att flytta ut våra iterationsplaner till seperata ark i vår tidslogg för att lättare kunna följa tiden. Följ länken ovan för att se den uppdaterade iterationsplanen för denna veckan.
 
+---  
 
 #### Planering & tidsrapport Iteration 3 V6
 |Uppgift|Skattad Tid|Verklig tid|
