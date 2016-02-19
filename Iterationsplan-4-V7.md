@@ -1,7 +1,7 @@
 [Iterationsplan 4, V7](https://docs.google.com/spreadsheets/d/1eLg_zzfjnxw0spCltzhNCNHh47BlhOutaZyRoQCn_Q4/edit#gid=1875758304)
 
-#####OBS
-Vi har valt att flytta ut våra iterationsplaner till seperata ark i vår tidslogg för att lättare kunna följa tiden. Följ länken ovan för att se den uppdaterade iterationsplanen för denna veckan.
+####OBS
+#####Vi har valt att flytta ut våra iterationsplaner till seperata ark i vår tidslogg för att lättare kunna följa tiden. Följ länken ovan för att se den uppdaterade iterationsplanen för denna veckan.
 
 ---  
 
