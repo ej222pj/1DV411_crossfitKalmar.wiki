@@ -40,7 +40,7 @@
 
 ### Tag händelse K9  
 |ID|Beskrivning|Risk ID|Status|Testfall|  
-|---|---||---||---||---|  
+|---|---|---|---|---|  
 |9.1|Man skall kunna tagga in en aktiverad tag och en händelse skall visas|-|Ej påbörjat|-|  
 |9.2|En tag händelse skall loggas i databasen|-|Ej påbörjat|-|  
 
