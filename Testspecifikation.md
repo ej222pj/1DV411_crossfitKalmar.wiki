@@ -3,6 +3,16 @@
 ---  
 
 ### Test av statistik
+
+#####Testfall 1 (T1)
+ 
+* **Pre-requisite** -   
+* **Krav - K1.1** -   
+* **Utfall** -   
+
+
+
+
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
 |T1 |K1.1 |Registrera en ny medlem av vardera kön. |Antalet kvinnor och män ska öka med ett i diagrammet på adminsidan.|
