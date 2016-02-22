@@ -22,15 +22,16 @@
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
 |3.1|Skapa medlemsdatabas|R6|Klart|-|  
-|3.2|Lägga till medlemmar till databasen|R6|Klart|[T8](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-medlemsbank)|  
+|3.2|Lägg till i databasen med medlemmar hämtade från fortnox|R6| Klart |[T3](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
+|3.3|Uppdatera medlem i den lokala databasen|R6|Klart|[T4]
+(https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)| 
 
 ### Fortnox K4
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|4.1|Hämtning av data ifrån Fortnox|R5|Klart|[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
-|4.3|Uppdatera medlem| R5| Klart |[T14](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
-|4.5|Lägg till i databasen från fortnox|R5| Klart |[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
+|4.1|Hämtning av data ifrån Fortnox|R5|Klart|[T1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
+|4.2|Uppdatera medlem| R5| Klart |[T2](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
 
 ### Ny medlem och tag K7
 |ID|Beskrivning|Risk ID|Status|Testfall|  
