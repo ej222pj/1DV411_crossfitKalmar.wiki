@@ -1,9 +1,10 @@
 För att testa vårt projekt kommer vi utföra manuella tester för att testa den kod vi har skrivit och därmed se att funkionaliteten funkar som den är tänkt.  
+
 Vi kommer att köra gamla testfall varje vecka för att se att funktionaliteten inte har gått sönder när vi lagt till ny funktionalitet. Vi kommer ju självklart på dessa gamla testfall lägga till nya testfall varje iteration.  
 
 ---  
   
-Nedan följer mallar för testspecifikation(testfall) och testrapport.  
+##Nedan följer mallar för testspecifikation(testfall) och testrapport.  
 
 ###Testspecifikation (testfall)  
   
