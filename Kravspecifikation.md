@@ -4,18 +4,18 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Visa antalet kvinnor och män som tränar på gymmet|R8|Klart|[T1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)| 
-|1.2|Visa åldersgrupper på medlemmarna|R8|Klart|[T2](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
-|1.3|Visa antal taggningar per kön| R8| Klart|[T3](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
-|1.4|Antal taggningar per månad|R8|Klart|[T4](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
-|1.5|Antal taggningar per dag/veckovis|R8|Påbörjat|[T5](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|
-|1.6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Påbörjat|[T6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|   
+|1.1|Visa antalet kvinnor och män som tränar på gymmet|R8|Klart|-| 
+|1.2|Visa åldersgrupper på medlemmarna|R8|Klart|-|  
+|1.3|Visa antal taggningar per kön| R8| Klart|-|  
+|1.4|Antal taggningar per månad|R8|Klart|-|  
+|1.5|Antal taggningar per dag/veckovis|R8|Påbörjat|-|
+|1.6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Påbörjat|-|   
 
 ### Eftersläntrare  K2
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|2.1|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Påbörjat|[T7](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-eftersl%C3%A4ntare)|  
+|2.1|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Påbörjat||  
 
 ### Medlemsbank  K3
 
