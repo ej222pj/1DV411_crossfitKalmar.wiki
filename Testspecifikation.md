@@ -2,20 +2,28 @@
 
 ---  
 
-### Test av statistik
+### Test av Fortnox
 
-#####Testfall 1 (T1)
+#####Testfall 1 (T1) - Hämta medlemmar från fortnox.
  
-* **Pre-requisite** -   
-* **Krav - K1.1** -   
-* **Utfall** -   
+* **Pre-requisite** - Giltlig autentisering på fortnox.   
+* **Krav** - K4.1  
+* **Förväntat utfall** - Får tillbaka ett json objekt med alla medlemmar från fortnox databasen.
+* **Beskrivning** - Efter giltlig autentisering mot fortnox skall fortnox databasen hämtas med funktionen, "get_all_customers", i fortnox.py och returnera ett json objekt.  
 
+---  
 
+#####Testfall 2 (T2) - Uppdatera medlem.
+ 
+* **Pre-requisite** - T1.   
+* **Krav** - K4.2  
+* **Förväntat utfall** - En medlem uppdateras i den lokala databasen, samt i fortnox databasen.
+* **Beskrivning** - Efter hämtning av alla medlemmar skall specifika medlemmar gå att uppdatera lokalt på databasen och då samtidigt uppdateras hos fortnox, om man till exempel uppdaterar en adress.  
 
 
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
-|T1 |K1.1 |Registrera en ny medlem av vardera kön. |Antalet kvinnor och män ska öka med ett i diagrammet på adminsidan.|
+
 |T2 |K1.2 |Registrera en handfull nya medlemmar i olika åldersgrupper. |Staplarna i åldersdiagrammet på adminsidan ska ha ökat.|
 |T3 |K1.3 |Tagga en handfull medlemmar med olika kön. |Antalet i "Tags/Gender"-diagrammet ska öka.|
 |T4 |K1.4 |Tagga en handfull medlemmar. |Stapeln för nuvarande månad i "Tags per month"-diagrammet ska öka.|
