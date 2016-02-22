@@ -13,7 +13,7 @@
 
 ---  
 
-#####Testfall 2 (T2) - Uppdatera medlem.
+#####Testfall 2 (T2) - Uppdatera medlem i fortnox databasen.
  
 * **Pre-requisite** - T1.   
 * **Krav** - K4.2  
