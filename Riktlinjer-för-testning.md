@@ -22,9 +22,9 @@ Vi kommer att köra gamla testfall varje vecka för att se att funktionaliteten 
 ---  
 |Datum |Testfall |Status |Kommentar |
 |---|---|---|---|
-|2016-02-19 |[TX](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-1-t1---h%C3%A4mta-medlemmar-fr%C3%A5n-fortnox) |Pass ✓|...|
-|2016-02-19 |[TY](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-2-t2---uppdatera-medlem) |Pass ✓|...|
-|2016-02-19 |[TZ](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-3-t3---l%C3%A4gga-till-fortnox-data-i-lokala-databasen-vid-synkning-av-fortnox-databasen) |Fail ✗|Testkommentar (Beskriv vad som gick fel och åtgärd).|
+|2016-02-19 |[TX](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Riktlinjer-f%C3%B6r-testning) |Pass ✓|...|
+|2016-02-19 |[TY](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Riktlinjer-f%C3%B6r-testning) |Pass ✓|...|
+|2016-02-19 |[TZ](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Riktlinjer-f%C3%B6r-testning) |Fail ✗|Testkommentar (Beskriv vad som gick fel och åtgärd).|
 
 
 #####Iterationskommentar
