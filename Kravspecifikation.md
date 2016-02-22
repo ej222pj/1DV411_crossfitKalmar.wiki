@@ -23,8 +23,7 @@
 |---|---|---|---|---|  
 |3.1|Skapa medlemsdatabas|R6|Klart|-|  
 |3.2|Lägg till i databasen med medlemmar hämtade från fortnox|R6| Klart |[T3](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|  
-|3.3|Uppdatera medlem i den lokala databasen|R6|Klart|[T4](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox),
-[T2](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|   
+|3.3|Uppdatera medlem i den lokala databasen|R6|Klart|[T4](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox),[T2](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-fortnox)|   
 
 ### Fortnox K4
 
