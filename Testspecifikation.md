@@ -18,13 +18,41 @@
 * **Pre-requisite** - T1.   
 * **Krav** - K4.2  
 * **Förväntat utfall** - En medlem uppdateras i den lokala databasen, samt i fortnox databasen.
-* **Beskrivning** - Efter hämtning av alla medlemmar skall specifika medlemmar gå att uppdatera lokalt på databasen och då samtidigt uppdateras hos fortnox, om man till exempel uppdaterar en adress.  
+* **Beskrivning** - Efter hämtning av alla medlemmar skall specifika medlemmar gå att uppdatera lokalt på databasen och då samtidigt uppdateras hos fortnox, om man till exempel uppdaterar en adress. Detta sker med funktionen, "update_customer", i fortnox.py.   
+
+---  
+
+### Test av databas
+#####Testfall 3 (T3) - Lägga till fortnox-data i lokala databasen vid synkning av fortnox databasen.
+ 
+* **Pre-requisite** - T1, Att en lokal databas är skapad.   
+* **Krav** - K3.2.  
+* **Förväntat utfall** - Databasen fylls i med medlemmarna som är hämtade från fortnox.
+* **Beskrivning** - Efter hämtning av alla medlemmar och att en databas skapats lokalt skall det gå att lägga in datan från fortnox i den lokala databasen. Detta sker med funktionen, "add_user_to_local_db_from_fortnox", i crosstag_server.py.  
+
+---  
+
+#####Testfall 4 (T4) - Uppdatera medlem i lokal databas vid synkning av fortnox databasen.
+ 
+* **Pre-requisite** - T3.   
+* **Krav** - K3.3  
+* **Förväntat utfall** - En medlem uppdateras på den lokala databasen när en synkning av fortnox databasen.
+* **Beskrivning** - Uppdateringen skall ske när medlemmen redan existerar i den lokala databasen. Detta sker med funktionen, "update_user_in_local_db_from_fortnox", i crosstag_server.py.  
+
+---  
+
+#####Testfall 5 (T5) - .
+
+* **Pre-requisite** - .   
+* **Krav** -   
+* **Förväntat utfall** - .
+* **Beskrivning** - .
 
 
 |Testfall|Krav|Beskrivning|Förväntat utfall|
 |---|---|---|---|
 
-|T2 |K1.2 |Registrera en handfull nya medlemmar i olika åldersgrupper. |Staplarna i åldersdiagrammet på adminsidan ska ha ökat.|
+
 |T3 |K1.3 |Tagga en handfull medlemmar med olika kön. |Antalet i "Tags/Gender"-diagrammet ska öka.|
 |T4 |K1.4 |Tagga en handfull medlemmar. |Stapeln för nuvarande månad i "Tags per month"-diagrammet ska öka.|
 |T5 |K1.5 |Tagga en handfull medlemmar. |Stapeln för nuvarande dag i "Tags per week"-diagrammet ska öka.|
