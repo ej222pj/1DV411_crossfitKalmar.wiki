@@ -76,3 +76,11 @@
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
 |8.1|Kunden vill ha en nota för medlemmar som sedan kan betalas vid ett senare tillfälle |- | Ej påbörjat|-|  
+
+
+
+### Statisk sida vid taggning för användare K10  
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|10.1|Schysst feature för taggning istället för terminalfönster. Kunden vet det inte än, men dom vill ha det.|- | Ej påbörjat|-|  
