@@ -16,7 +16,7 @@
 
 |Datum |Testfall |Status |Kommentar |
 |---|---|---|---|
-|2016-02-12 |[T1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik) |Pass |...|
+|2016-02-12 |[T1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-1-t1---h%C3%A4mta-medlemmar-fr%C3%A5n-fortnox) |Pass |...|
 |2016-02-12 |[T2](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik) |Pass |...|
 |2016-02-12 |[T3](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik) |Pass |...|
 |2016-02-12 |[T4](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)  |Pass |...|
