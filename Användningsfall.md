@@ -94,3 +94,10 @@
 1.2.0 Administratören klickar på "Spara".   
 1.2.1 Fortnox har sparat kunden i företagets databas.
 
+
+### A4. Eftersläntare
+
+**Händelse:** Administratören ska vill se vilka som inte har taggat in på två veckor.    
+**Aktörer:** Administratör  
+**Preconditions:** Crosstag är upp. Det finns minst en medlem som är registrerad på en tag, som har ett event som är äldre än två veckor.   
+**Postconditions:** Medlemmar som inte har taggat på två veckor listas.   
