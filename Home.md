@@ -18,4 +18,4 @@
 8. [Leveranshistorik](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Leveranshistorik)  
 9. [Mjukvaruarkitektur](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Mjukvaruarkitektur)   
 10. [WorkFlow](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Workflow)  
-11. [Anvädningsfall](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall)
+11. [Användningsfall](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall)
