@@ -29,3 +29,43 @@
 2.2.2 Administratören antar att Fortnox är offline.  
 2.2.3 Administratören väntar tills Fortnox är online.  
 2.2.4 Fortsätter ifrån punkt 1.2 i det primära flödet. 
+
+<hr>
+
+### A2. Redigera medlem  
+
+
+**Händelse:** Administratören ska redigera telefonnummret på medlemen "Sven Svensson".    
+**Aktörer:** Administratör  
+**Preconditions:** Fortnox är uppe, Crosstag är uppe. Sven Svensson finns i Fortnox och i den lokala databasen.   
+**Postconditions:** Sven Svenssons telefonnummer är nu 0702375442.   
+
+
+
+##### 1. Primärt flöde
+1.1.1 Administratören är inne på Crosstags adminsida.  
+1.1.2 Administratören klickar på "Search User".  
+1.1.3 Administratören klickar på fältet "Namn".  
+1.1.4 Administratören skriver in "Sven Svensson".  
+1.1.5 Administratören klickar på "Search".  
+1.1.6 Crosstag visar att det finns en medlem med det namnet.  
+1.1.7 Administratören klickar på "Info".  
+1.1.8 Administratören klickar på "Edit User".
+1.1.9 Administratören klickar på fältet Phone.  
+1.2.0 Administratören byter ut "0709610537" mot "0702375442". 
+1.2.1 Administratören klickar på "Save".
+1.2.2 Crosstag redirectar till medlemsöverblick-sidan.  
+1.2.3 Crosstag uppdaterar det nya telefonnummret på Fortnox och den lokala databasen.
+##### 2. Alterativa Flöden
+**2.1 Om sidan i punkt 1.5 i det primära flödet printar ut "Couldn't Fetch Customers."**   
+2.1.1 Administratören loggar in på Fortnox.  
+2.1.2 Administratören klickar på "Register".  
+2.1.3 Administratören ser att det inte finns några kunder i databasen.  
+2.1.4 Administratören Lägger till en kund i databasen.  
+2.1.5 Fortsätter ifrån punkt 1.2 i det primära flödet.  
+<br>
+**2.2 Om sidan i punkt 1.5 i det primära flödet printar ut "Couldn't Access Fortnox."**   
+2.2.1 Administratören försöker gå in på https://www.fortnox.se/.  
+2.2.2 Administratören antar att Fortnox är offline.  
+2.2.3 Administratören väntar tills Fortnox är online.  
+2.2.4 Fortsätter ifrån punkt 1.2 i det primära flödet. 
