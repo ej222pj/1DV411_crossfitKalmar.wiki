@@ -94,10 +94,21 @@
 1.2.0 Administratören klickar på "Spara".   
 1.2.1 Fortnox har sparat kunden i företagets databas.
 
+<hr>
 
 ### A4. Eftersläntare
 
 **Händelse:** Administratören ska vill se vilka som inte har taggat in på två veckor.    
 **Aktörer:** Administratör  
-**Preconditions:** Crosstag är upp. Det finns minst en medlem som är registrerad på en tag, som har ett event som är äldre än två veckor.   
-**Postconditions:** Medlemmar som inte har taggat på två veckor listas.   
+**Preconditions:** Crosstag är uppe. Det finns minst en medlem som är registrerad på en tag, som har ett event som är äldre än två veckor.   
+**Postconditions:** Medlemmar som inte har taggat på två veckor listas.  
+
+##### 1. Primärt flöde
+1.1.1 Administratören är inne på Crosstag.  
+1.1.2 Administratören klickar på "Latecomers".  
+1.1.3 Crosstag listar tre medlemmar som inte har taggat på två veckor.  
+1.1.4 Crosstag visar "Namn", "Telefonnummer", "Email", "Address", "Senaste tag datum" och "Antal Dagar sedan tag".  
+
+##### 2. Alternativt Flöde 
+**2.1 Om sidan i punkt 1.1.2 inte listar några medlemmar."**  
+2.1.1 Flödet möter inte preconditions. 
