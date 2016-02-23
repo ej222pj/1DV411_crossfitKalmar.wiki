@@ -52,7 +52,7 @@
 1.1.7 Administratören klickar på "Info".  
 1.1.8 Administratören klickar på "Edit User".
 1.1.9 Administratören klickar på fältet Phone.  
-1.2.0 Administratören byter ut "0709610537" mot "0702375442". 
+1.2.0 Administratören byter ut "0709610537" mot "0702375442".   
 1.2.1 Administratören klickar på "Save".  
 1.2.2 Crosstag redirectar till medlemsöverblick-sidan.  
 1.2.3 Crosstag uppdaterar det nya telefonnummret på Fortnox och den lokala databasen.  
