@@ -50,7 +50,16 @@
 
 ---  
 
-#####Testfall 6 (T6) - .
+#####Testfall 6 (T6) - Tagga aktiverad tag och visa händelse.
+
+* **Pre-requisite** - T5.   
+* **Krav** - 9.1  
+* **Förväntat utfall** - En händelse ska visas på vår nuvarande viewer (Terminal just nu, 2016-02-23, statisk html-sida senare) när en taggning skett.
+* **Beskrivning** - En händelse skall visas på vår viewer när en aktiv tag, dvs en tag som är länkad till användare, har taggat in. Denna visning av händelse sker i funktionen "print_user", i crosstag_viewer.py. 
+
+---  
+
+#####Testfall  (T7) - .
 
 * **Pre-requisite** - .   
 * **Krav** -   
