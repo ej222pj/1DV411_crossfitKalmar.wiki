@@ -57,7 +57,7 @@
 1.2.2 Crosstag redirectar till medlemsöverblick-sidan.  
 1.2.3 Crosstag uppdaterar det nya telefonnummret på Fortnox och den lokala databasen.  
 ##### 2. Alterativa Flöden
-**2.1 Om sidan inte visar "Sven Svensson" i punkt 1.1.4 i det primära flödet.**   
+**2.1 Om sidan inte visar "Sven Svensson" i punkt 1.1.6 i det primära flödet.**   
 2.1.1 Administratören loggar in på Fortnox.  
 2.1.2 Administratören klickar på "Register".  
 2.1.3 Administratören ser att "Sven Svensson" inte finns i databasen.    
