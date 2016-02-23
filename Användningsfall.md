@@ -66,8 +66,8 @@
 2.1.6 Administratören gör Användningsfallet A1.  
 2.1.7 Administratören utför punkt 1.1.5 i det primära flödet.
 <br>
-**2.2 Om sidan i punkt 1.5 i det primära flödet printar ut "Couldn't Access Fortnox."**   
-2.2.1 Administratören försöker gå in på https://www.fortnox.se/.  
-2.2.2 Administratören antar att Fortnox är offline.  
-2.2.3 Administratören väntar tills Fortnox är online.  
-2.2.4 Fortsätter ifrån punkt 1.2 i det primära flödet. 
+**2.2 Om sidan i punkt 1.2.2 i det primära flödet printar ut "You need to enter all the required fields."**   
+2.2.1 Administratören ser att de fälten som slutar med * är ett krav att fylla i.  
+2.2.2 Administratören fyller i "2016-12-01" i expiry-date.  
+2.2.3 Administratören klickar på "Save".  
+2.2.4 Punkt 1.2.2 i det primära flödet sker. 
