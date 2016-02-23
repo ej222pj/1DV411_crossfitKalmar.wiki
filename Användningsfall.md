@@ -115,7 +115,7 @@
 
 <hr>
 
-### A4. Länka medlem till en tag
+### A5. Länka medlem till en tag
 
 **Händelse:** Administratören ska länka medlemmen Olle Jönsson till en tag.    
 **Aktörer:** Administratör  
@@ -129,15 +129,6 @@
 1.1.3 Administratören navigerar till Olle Jönsson till punkt 1.1.8 i det primära flödet i **A2**.  
 1.1.4 Administratören klickar på knappen "Link user to last system tagevent".  
 1.1.5 Administratören klickar på "Save".  
-1.1.6 Crosstag binder nu taggen: b'efs35Dwvdd2' till Olle Jönsson.   
-
-##### 2. Alterativa Flöden
-**2.1 Om sidan inte visar "Sven Svensson" i punkt 1.1.6 i det primära flödet.**   
-2.1.1 Administratören loggar in på Fortnox.  
-2.1.2 Administratören klickar på "Register".  
-2.1.3 Administratören ser att "Sven Svensson" inte finns i databasen.    
-2.1.4 Administratören klickar på "Lägg till Kund".  
-2.1.5 Administratören lägger till Sven Svensson.  
-2.1.6 Administratören gör Användningsfallet A1.  
-2.1.7 Administratören utför punkt 1.1.5 i det primära flödet.
+1.1.6 Crosstag binder nu taggen: b'efs35Dwvdd2' till Olle Jönsson. 
+1.1.7 Crosstag omdirigerar Administratören till en sida som meddelar att requesten har lyckats(OK).   
  
