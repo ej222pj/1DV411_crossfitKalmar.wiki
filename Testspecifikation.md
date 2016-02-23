@@ -36,7 +36,7 @@
  
 * **Pre-requisite** - T3.   
 * **Krav** - K3.3  
-* **Förväntat utfall** - En medlem uppdateras på den lokala databasen när en synkning av fortnox databasen.
+* **Förväntat utfall** - En medlem uppdateras på den lokala databasen när en synkning av fortnox databasen skett.
 * **Beskrivning** - Uppdateringen skall ske när medlemmen redan existerar i den lokala databasen. Detta sker med funktionen, "update_user_in_local_db_from_fortnox", i crosstag_server.py.  
 
 ---  
