@@ -71,4 +71,26 @@
 2.2.2 Administratören fyller i "2016-12-01" i expiry-date.  
 2.2.3 Administratören klickar på "Save".  
 2.2.4 Punkt 1.2.2 i det primära flödet sker.  
-<hr>
+<hr>  
+
+### A3. Lägga till Medlem 
+
+
+**Händelse:** Administratören ska lägga till medlemen "Kalle Karlsson".    
+**Aktörer:** Administratör  
+**Preconditions:** Fortnox är uppe.   
+**Postconditions:** Kalle Karlsson finns i Fortnox-databasen.   
+
+##### 1. Primärt flöde
+1.1.1 Administratören är inloggad på Fortnox.  
+1.1.2 Administratören klickar på "Register".  
+1.1.3 Administratören klickar på "Kunder".  
+1.1.4 Fortnox visar alla kunder som företaget har samt knappen "Lägg till ny kund".  
+1.1.5 Administratören klickar på "Lägg till ny kund".  
+1.1.6 Fortnox ber Administratören att skriva in kund-detaljer.  
+1.1.7 Administratören skriver in "Kalle Svensson" på namn.  
+1.1.8 Administratören skriver in "Gatvägen 23" på address.  
+1.1.9 Administratören skriver in "19900101-0716" på personnummret.  
+1.2.0 Administratören klickar på "Spara".   
+1.2.1 Fortnox har sparat kunden i företagets databas.
+
