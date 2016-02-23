@@ -129,6 +129,6 @@
 1.1.3 Administratören navigerar till Olle Jönsson till punkt 1.1.8 i det primära flödet i **A2**.  
 1.1.4 Administratören klickar på knappen "Link user to last system tagevent".  
 1.1.5 Administratören klickar på "Save".  
-1.1.6 Crosstag binder nu taggen: b'efs35Dwvdd2' till Olle Jönsson. 
+1.1.6 Crosstag binder nu taggen: b'efs35Dwvdd2' till Olle Jönsson.   
 1.1.7 Crosstag omdirigerar Administratören till en sida som meddelar att requesten har lyckats(OK).   
  
