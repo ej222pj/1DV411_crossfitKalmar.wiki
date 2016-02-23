@@ -48,7 +48,7 @@
 ### Databasanrop tidsgräns K11  
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|11.1|Ett databasanrop får inte överskrida 4 sekunder|[T8](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t8---stress-test-av-databas)|  
+|11.1|Ett databasanrop får inte överskrida 4 sekunder|-|Påbörjat|[T8](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t8---stress-test-av-databas)|  
 
 
 
