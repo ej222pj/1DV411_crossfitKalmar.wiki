@@ -40,6 +40,15 @@
 * **Beskrivning** - Uppdateringen skall ske när medlemmen redan existerar i den lokala databasen. Detta sker med funktionen, "update_user_in_local_db_from_fortnox", i crosstag_server.py.  
 
 ---  
+
+#####Testfall  (T8) - Stress test av databas.
+
+* **Pre-requisite** - T3.   
+* **Krav** - K11.1  
+* **Förväntat utfall** - Databasen blir seg på datorn/Raspberry Pi:n.
+* **Beskrivning** - Stress testning av databasen på en dator och på Raspberry Pi:n genom att hämta data från databasen i tusental åt gången för att se vart "bristningsgränsen" går.
+
+---  
 ### Test av taggningar
 #####Testfall 5 (T5) - Länka en medlem till senast använda tag.
 
@@ -68,7 +77,7 @@
 
 ---  
 
-#####Testfall  (T8) - .
+#####Testfall  (T9) - .
 
 * **Pre-requisite** - .   
 * **Krav** -   
