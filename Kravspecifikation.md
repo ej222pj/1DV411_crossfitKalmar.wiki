@@ -45,6 +45,13 @@
 |9.2|En tag händelse skall loggas i databasen|-|Klart|[T7](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t7---taggningh%C3%A4ndelse-till-databas)|  
 
 
+### Databasanrop tidsgräns K11  
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|11.1|Ett databasanrop får inte överskrida 4 sekunder|[T6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-6-t6---tagga-aktiverad-tag-och-visa-h%C3%A4ndelse)|  
+
+
+
 # Lägre prio
 
 ### Övningsbank  K5
