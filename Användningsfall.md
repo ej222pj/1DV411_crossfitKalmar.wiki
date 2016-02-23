@@ -70,4 +70,5 @@
 2.2.1 Administratören ser att de fälten som slutar med * är ett krav att fylla i.  
 2.2.2 Administratören fyller i "2016-12-01" i expiry-date.  
 2.2.3 Administratören klickar på "Save".  
-2.2.4 Punkt 1.2.2 i det primära flödet sker. 
+2.2.4 Punkt 1.2.2 i det primära flödet sker.  
+<hr>
