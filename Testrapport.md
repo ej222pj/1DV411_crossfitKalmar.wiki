@@ -34,6 +34,6 @@ Nästa vecka kommer vi testa vår statistik och taggningar.
 #####Iterationskommentar
  
 
-Nästa vecka kommer vi testa vår statistik och taggningar.
+Nästa vecka kommer vi testa ... .
 
 ---  
