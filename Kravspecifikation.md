@@ -35,14 +35,14 @@
 ### Ny medlem och tag K7
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Klart|T5| 
+|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Klart|[T5](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-5-t5---l%C3%A4nka-en-medlem-till-senast-anv%C3%A4nda-tag)| 
 
 
 ### Tag händelse K9  
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|9.1|Man skall kunna tagga in en aktiverad tag och en händelse skall visas|-|Påbörjat(under uppdateringsfas till statisk html-sida)|T6|  
-|9.2|En tag händelse skall loggas i databasen|-|Klart|T7|  
+|9.1|Man skall kunna tagga in en aktiverad tag och en händelse skall visas|-|Påbörjat(under uppdateringsfas till statisk html-sida)|[T6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-6-t6---tagga-aktiverad-tag-och-visa-h%C3%A4ndelse)|  
+|9.2|En tag händelse skall loggas i databasen|-|Klart|[T7](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t7---taggningh%C3%A4ndelse-till-databas)|  
 
 
 # Lägre prio
