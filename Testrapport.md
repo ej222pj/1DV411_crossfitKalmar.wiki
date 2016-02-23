@@ -31,6 +31,7 @@ Nästa vecka kommer vi testa vår statistik och taggningar.
 |2016-02-23 |[T4](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-4-t4---uppdatera-medlem-i-lokal-databas-vid-synkning-av-fortnox-databasen)  |Pass ✓|Test av databas|
 |2016-02-23 |[T5](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-5-t5---l%C3%A4nka-en-medlem-till-senast-anv%C3%A4nda-tag)  |Pass ✓|Test av taggningar|
 |2016-02-23 |[T6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-6-t6---tagga-aktiverad-tag-och-visa-h%C3%A4ndelse)  |Pass ✓|Test av taggningar|
+|2016-02-23 |[T7](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t7---taggningh%C3%A4ndelse-till-databas)  |Pass ✓|Test av taggningar|
 
 #####Iterationskommentar
  
