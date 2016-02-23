@@ -35,14 +35,14 @@
 ### Ny medlem och tag K7
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Klart|-| 
+|7.1|En ny tag ska enkelt kunna bindas till en ny medlem vid registrering|R11|Klart|T5| 
 
 
 ### Tag händelse K9  
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|9.1|Man skall kunna tagga in en aktiverad tag och en händelse skall visas|-|Ej påbörjat|-|  
-|9.2|En tag händelse skall loggas i databasen|-|Ej påbörjat|-|  
+|9.1|Man skall kunna tagga in en aktiverad tag och en händelse skall visas|-|Påbörjat|T6|  
+|9.2|En tag händelse skall loggas i databasen|-|Klart|T7|  
 
 
 # Lägre prio
