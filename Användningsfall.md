@@ -111,4 +111,39 @@
 
 ##### 2. Alternativt Flöde 
 **2.1 Om sidan i punkt 1.1.2 inte listar några medlemmar."**  
-2.1.1 Flödet möter inte preconditions. 
+2.1.1 Flödet möter inte preconditions.  
+
+<hr>
+
+### A4. Länka medlem till en tag
+
+**Händelse:** Administratören ska länka medlemmen Olle Jönsson till en tag.    
+**Aktörer:** Administratör  
+**Preconditions:** Crosstag är uppe. Olle Jönsson finns i den lokala Crosstag-databasen. En tag finns. tag-läsaren fungerar.   
+**Postconditions:** Olle Jönsson är länkad till taggen b'efs35Dwvdd2'. 
+
+
+##### 1. Primärt flöde
+1.1.1 Administratören är inne på Crosstags adminsida.  
+1.1.2 Administratören klickar på "Search User".  
+1.1.3 Administratören klickar på fältet "Namn".  
+1.1.4 Administratören skriver in "Sven Svensson".  
+1.1.5 Administratören klickar på "Search".  
+1.1.6 Crosstag visar att det finns en medlem med det namnet.  
+1.1.7 Administratören klickar på "Info".  
+1.1.8 Administratören klickar på "Edit User".  
+1.1.9 Administratören klickar på fältet Phone.  
+1.2.0 Administratören byter ut "0709610537" mot "0702375442".   
+1.2.1 Administratören klickar på "Save".  
+1.2.2 Crosstag redirectar till medlemsöverblick-sidan.  
+1.2.3 Crosstag uppdaterar det nya telefonnummret på Fortnox och den lokala databasen.  
+##### 2. Alterativa Flöden
+**2.1 Om sidan inte visar "Sven Svensson" i punkt 1.1.6 i det primära flödet.**   
+2.1.1 Administratören loggar in på Fortnox.  
+2.1.2 Administratören klickar på "Register".  
+2.1.3 Administratören ser att "Sven Svensson" inte finns i databasen.    
+2.1.4 Administratören klickar på "Lägg till Kund".  
+2.1.5 Administratören lägger till Sven Svensson.  
+2.1.6 Administratören gör Användningsfallet A1.  
+2.1.7 Administratören utför punkt 1.1.5 i det primära flödet.
+ 
