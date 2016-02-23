@@ -57,12 +57,14 @@
 1.2.2 Crosstag redirectar till medlemsöverblick-sidan.  
 1.2.3 Crosstag uppdaterar det nya telefonnummret på Fortnox och den lokala databasen.  
 ##### 2. Alterativa Flöden
-**2.1 Om sidan i punkt 1.5 i det primära flödet printar ut "Couldn't Fetch Customers."**   
+**2.1 Om sidan inte visar "Sven Svensson" i punkt 1.1.4 i det primära flödet.**   
 2.1.1 Administratören loggar in på Fortnox.  
 2.1.2 Administratören klickar på "Register".  
-2.1.3 Administratören ser att det inte finns några kunder i databasen.  
-2.1.4 Administratören Lägger till en kund i databasen.  
-2.1.5 Fortsätter ifrån punkt 1.2 i det primära flödet.  
+2.1.3 Administratören ser att "Sven Svensson" inte finns i databasen.    
+2.1.4 Administratören klickar på "Lägg till Kund".  
+2.1.5 Administratören lägger till Sven Svensson.  
+2.1.6 Administratören gör Användningsfallet A1.  
+2.1.7 Administratören utför punkt 1.1.5 i det primära flödet.
 <br>
 **2.2 Om sidan i punkt 1.5 i det primära flödet printar ut "Couldn't Access Fortnox."**   
 2.2.1 Administratören försöker gå in på https://www.fortnox.se/.  
