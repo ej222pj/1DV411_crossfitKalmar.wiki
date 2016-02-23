@@ -40,11 +40,20 @@
 * **Beskrivning** - Uppdateringen skall ske när medlemmen redan existerar i den lokala databasen. Detta sker med funktionen, "update_user_in_local_db_from_fortnox", i crosstag_server.py.  
 
 ---  
+### Test av taggningar
+#####Testfall 5 (T5) - Länka en medlem till senast använda tag.
 
-#####Testfall 5 (T5) - .
+* **Pre-requisite** - T3.   
+* **Krav** - 7.1  
+* **Förväntat utfall** - En vald medlem skall länkas till den senast använda taggen när knappen, "link user to latest tag" har tryckts.
+* **Beskrivning** - Länkning skall ske av en tagg och en vald medlem i databasen. Detta sker med funktionen, "link_user_to_last_tag", i crosstag_server.py.  
+
+---  
+
+#####Testfall 6 (T6) - .
 
 * **Pre-requisite** - .   
 * **Krav** -   
 * **Förväntat utfall** - .
-* **Beskrivning** - .
+* **Beskrivning** - . 
 
