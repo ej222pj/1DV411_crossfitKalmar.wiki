@@ -53,9 +53,9 @@
 1.1.8 Administratören klickar på "Edit User".
 1.1.9 Administratören klickar på fältet Phone.  
 1.2.0 Administratören byter ut "0709610537" mot "0702375442". 
-1.2.1 Administratören klickar på "Save".
+1.2.1 Administratören klickar på "Save".  
 1.2.2 Crosstag redirectar till medlemsöverblick-sidan.  
-1.2.3 Crosstag uppdaterar det nya telefonnummret på Fortnox och den lokala databasen.
+1.2.3 Crosstag uppdaterar det nya telefonnummret på Fortnox och den lokala databasen.  
 ##### 2. Alterativa Flöden
 **2.1 Om sidan i punkt 1.5 i det primära flödet printar ut "Couldn't Fetch Customers."**   
 2.1.1 Administratören loggar in på Fortnox.  
