@@ -50,7 +50,7 @@
 1.1.5 Administratören klickar på "Search".  
 1.1.6 Crosstag visar att det finns en medlem med det namnet.  
 1.1.7 Administratören klickar på "Info".  
-1.1.8 Administratören klickar på "Edit User".
+1.1.8 Administratören klickar på "Edit User".  
 1.1.9 Administratören klickar på fältet Phone.  
 1.2.0 Administratören byter ut "0709610537" mot "0702375442".   
 1.2.1 Administratören klickar på "Save".  
