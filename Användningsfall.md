@@ -5,6 +5,7 @@
 
 **Händelse:** Administratören ska synka kunderna i Fortnox med den lokala databasen.  
 **Aktörer:** Administratör  
-**Förkrav:** Fortnox är uppe, Crosstag är uppe. Det finns information i Fortnox.  
+**Preconditions:** Fortnox är uppe, Crosstag är uppe. Det finns information i Fortnox. 
+**Postconditions:** All information om kunder som finns i Fortnox är nu hämtade till den lokala databasen.   
 
 
