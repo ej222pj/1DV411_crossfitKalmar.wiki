@@ -59,10 +59,19 @@
 
 ---  
 
-#####Testfall  (T7) - .
+#####Testfall  (T7) - Taggninghändelse till databas.
+
+* **Pre-requisite** - T5.   
+* **Krav** - 9.2  
+* **Förväntat utfall** - Efter en taggning har skett skall en post på detta finnas i databasen.
+* **Beskrivning** - När en användare har taggat in med sin tag skall det komma en post om detta i databasen, innehålllandes medlemmens tagnummer, datum och användar id. Detta sker i funktionen "tagevent", i crosstag_server.py. 
+
+---  
+
+#####Testfall  (T8) - .
 
 * **Pre-requisite** - .   
 * **Krav** -   
 * **Förväntat utfall** - .
-* **Beskrivning** - . 
+* **Beskrivning** - .
 
