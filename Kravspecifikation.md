@@ -90,4 +90,4 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|10.1|Schysst feature för taggning istället för terminalfönster. Kunden vet det inte än, men dom vill ha det.|- | Ej påbörjat|-|  
+|10.1|Schysst feature för taggning istället för terminalfönster. Kunden vet det inte än, men dom vill ha det.|- | Påbörjat|-|  
