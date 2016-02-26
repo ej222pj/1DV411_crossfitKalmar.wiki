@@ -86,9 +86,9 @@
 
 ---
 ### Test av Statistik
-#####Testfall  (T9) - 
+#####Testfall  (T10) - Antalet kvinnor och män som tränar på gymmet ska visas
 
-* **Pre-requisite** -  
-* **Krav** - 
-* **Förväntat utfall** - 
-* **Beskrivning** - 
+* **Pre-requisite** - T3 
+* **Krav** - 1.1
+* **Förväntat utfall** - Ett diagram med antalet kvinnor och män som tränar på gymmet skall visas på sidan  /statistics  
+* **Beskrivning** - När det tillkommer nya medlemmar i databasen, kvinna/man, skall antalet medlemmar, kvinna/man, på statistik sidan öka.   
