@@ -77,10 +77,10 @@
 
 ---  
 
-#####Testfall  (T9) - .
+#####Testfall  (T9) - Testning av eftersläntare
 
-* **Pre-requisite** - .   
-* **Krav** -   
-* **Förväntat utfall** - .
-* **Beskrivning** - .
+* **Pre-requisite** - T5   
+* **Krav** - K2
+* **Förväntat utfall** - En sida med aktiva(betalande) medlemar ska visas på /inactive_check om det är över 2 veckor sedan senaste taggningen
+* **Beskrivning** - Om en medlem som betalar sin månadsavgift inte har taggat på över 2 veckor ska det visas i en egen sida för att ledningen ska kunna följa upp och se varför medlemen inte har tränat.
 
