@@ -122,7 +122,7 @@
 **Preconditions:** Crosstag är uppe. Olle Jönsson finns i den lokala Crosstag-databasen. En tag finns. tag-läsaren fungera, taggen är inte länkad innan.   
 **Postconditions:** Olle Jönsson är länkad till taggen b'efs35Dwvdd2'. 
 
-<hr>
+
 
 ##### 1. Primärt flöde
 1.1.1 Administratören tar en tag.  
