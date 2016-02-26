@@ -1,7 +1,12 @@
 ## Användningsfall
 
-[A1 - Synka Fortnox med lokal databas](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a1-synka-fortnox-med-lokal-databas)
-[A2 - Redigera medlem](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a2-redigera-medlem)
+[A1 - Synka Fortnox med lokal databas](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a1-synka-fortnox-med-lokal-databas)  
+[A2 - Redigera medlem](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a2-redigera-medlem)  
+[A3 - Lägg till medlem](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a3-l%C3%A4gga-till-medlem)  
+[A4 - Eftersläntare](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a4-eftersl%C3%A4ntare)  
+[A5 - Länka medlem till en tag](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a5-l%C3%A4nka-medlem-till-en-tag)  
+[A6 - Ta bort medlem](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a6-ta-bort-medlem)  
+[A7 - Medlem taggar](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a6-medlem-taggar)
 
 ### A1. Synka Fortnox med lokal databas
 
@@ -153,7 +158,7 @@
 
 <hr>
 
-### A6. Medlem taggar.
+### A7. Medlem taggar.
 
 **Händelse:** Medlemmen Kalle Karlsson ska tagga in.    
 **Aktörer:** Medlem, Administratör  
