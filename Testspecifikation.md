@@ -76,7 +76,7 @@
 * **Beskrivning** - När en användare har taggat in med sin tag skall det komma en post om detta i databasen, innehålllandes medlemmens tagnummer, datum och användar id. Detta sker i funktionen "tagevent", i crosstag_server.py. 
 
 ---  
-
+### Test av Eftersläntare
 #####Testfall  (T9) - Testning av eftersläntare
 
 * **Pre-requisite** - T5   
@@ -84,3 +84,11 @@
 * **Förväntat utfall** - En sida med aktiva(betalande) medlemar ska visas på /inactive_check om det är över 2 veckor sedan senaste taggningen
 * **Beskrivning** - Om en medlem som betalar sin månadsavgift inte har taggat på över 2 veckor ska det visas i en egen sida för att ledningen ska kunna följa upp och se varför medlemen inte har tränat.
 
+---
+### Test av Statistik
+#####Testfall  (T9) - 
+
+* **Pre-requisite** - T5   
+* **Krav** - K2
+* **Förväntat utfall** - En sida med aktiva(betalande) medlemar ska visas på /inactive_check om det är över 2 veckor sedan senaste taggningen
+* **Beskrivning** - Om en medlem som betalar sin månadsavgift inte har taggat på över 2 veckor ska det visas i en egen sida för att ledningen ska kunna följa upp och se varför medlemen inte har tränat.
