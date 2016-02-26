@@ -149,6 +149,8 @@
 1.1.3 Crosstag tar bort Olle Jönsson i den lokala databasen.   
 1.1.4 Crosstag omdirigerar Administratören till All users sidan.    
 
+<hr>
+
 ### A6. Medlem taggar.
 
 **Händelse:** Medlemmen Kalle Karlsson ska tagga in.    
