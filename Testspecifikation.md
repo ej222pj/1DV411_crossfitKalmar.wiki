@@ -92,3 +92,11 @@
 * **Krav** - 1.1
 * **Förväntat utfall** - Ett diagram med antalet kvinnor och män som tränar på gymmet skall visas på sidan  /statistics  
 * **Beskrivning** - När det tillkommer nya medlemmar i databasen, kvinna/man, skall antalet medlemmar, kvinna/man, på statistik sidan öka.   
+
+---
+#####Testfall  (T11) - Visa åldersgrupper på medlemmarna
+
+* **Pre-requisite** - T3 
+* **Krav** - 1.2
+* **Förväntat utfall** - Ett diagram med åldersgrupper på medlemmar som tränar på gymmet skall visas på sidan  /statistics  
+* **Beskrivning** - När det tillkommer en ny medlem i databasen, som är exempelvis 22 år, skall antalet medlemmar på stapeln åldersgrupp 15-25, i åldersgruppdiagrammet, öka med en på statistik sidan.  
