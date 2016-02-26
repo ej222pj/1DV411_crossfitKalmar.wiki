@@ -1,5 +1,7 @@
 ## Användningsfall
 
+[A1 - Synka Fortnox med lokal databas](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a1-synka-fortnox-med-lokal-databas)
+[A2 - Redigera medlem](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a2-redigera-medlem)
 
 ### A1. Synka Fortnox med lokal databas
 
