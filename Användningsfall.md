@@ -130,5 +130,18 @@
 1.1.4 Administratören klickar på knappen "Link user to last system tagevent".  
 1.1.5 Administratören klickar på "Save".  
 1.1.6 Crosstag binder nu taggen: b'efs35Dwvdd2' till Olle Jönsson.   
-1.1.7 Crosstag omdirigerar Administratören till Edit User sidan med Tag-ID:et ifyllt.   
- 
+1.1.7 Crosstag omdirigerar Administratören till Edit User sidan med Tag-ID:et ifyllt.  
+
+### A6. Ta bort medlem
+
+**Händelse:** Administratören ska ta bort medlemmen Olle Jönsson.    
+**Aktörer:** Administratör  
+**Preconditions:** Crosstag är uppe. Olle Jönsson finns i den lokala Crosstag-databasen.   
+**Postconditions:** Olle Jönsson är borttagen ifrån den lokala databasen'. 
+
+
+##### 1. Primärt flöde  
+1.1.1 Administratören navigerar till Olle Jönsson till punkt 1.1.8 i det primära flödet i **A2**.  
+1.1.2 Administratören klickar på knappen "Delete user locally (Not in Fortnox)".    
+1.1.3 Crosstag tar bort Olle Jönsson i den lokala databasen.   
+1.1.4 Crosstag omdirigerar Administratören till All users sidan.    
