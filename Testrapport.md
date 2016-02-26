@@ -35,11 +35,14 @@ Nästa vecka kommer vi testa vår statistik och taggningar.
 |2016-02-23 |[T7](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t7---taggningh%C3%A4ndelse-till-databas)  |Pass ✓|Test av taggningar|
 |2016-02-26 |[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-eftersl%C3%A4ntare) |Pass ✓|Test av Eftersläntare|
 |2016-02-26 |[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t10---antalet-kvinnor-och-m%C3%A4n-som-tr%C3%A4nar-p%C3%A5-gymmet-ska-visas) |Pass ✓| Test av statistik|
+|2016-02-26 |[T11](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t11---visa-%C3%A5ldersgrupper-p%C3%A5-medlemmarna) |Pass ✓| Test av statistik|
 
 #####Iterationskommentar
-"I denna iterationen testade jag gamla tester från föregående iteration. Dessa tester är fortfarande "gröna". Jag har också testat att länka användare/tag, tagga användare och skriva taghändelse till databasen. Dessa tester är nu också "gröna". Jag gjorde också ett stress test på databasen där jag testade att hämta ut alla medlemmar i databasen och loopade sedan dessa x antal gånger. Först 10 gånger, sen 100 gånger, sen 1000 gånger och sen stegade jag 1000 för varje gång för att se när det började bli för segt. Runt 3000 gånger(dvs 162000 anrop, 3000*54) tog det ca 4 sekunder vilket är max acceptabel tidsgräns." - Kim.  
-  
+I denna iterationen har vi testat lite mer än vi tänkte från förra iterationen. Vi har gjort tester för fortnox, test för databas, test för taggningar och test för statistik. Alla tester har gått igenom med väntat resultat och Kim gjorde även ett litet stresstest av databasen för att se om den blev slö efter en viss mängd data. Vi märkte att det inte kommer bli nåt besvär med databasen förens väldigt många år.
 
+"I denna iterationen testade jag gamla tester från föregående iteration. Dessa tester är fortfarande "gröna". Jag har också testat att länka användare/tag, tagga användare och skriva taghändelse till databasen. Dessa tester är nu också "gröna". Jag gjorde också ett stress test på databasen där jag testade att hämta ut alla medlemmar i databasen och loopade sedan dessa x antal gånger. Först 10 gånger, sen 100 gånger, sen 1000 gånger och sen stegade jag 1000 för varje gång för att se när det började bli för segt. Runt 3000 gånger(dvs 162000 anrop, 3000*54) tog det ca 4 sekunder vilket är max acceptabel tidsgräns." - Kim.  
+
+ 
 Nästa vecka kommer vi testa ... .
 
 ---  
