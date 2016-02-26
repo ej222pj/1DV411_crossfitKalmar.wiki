@@ -33,6 +33,7 @@ Nästa vecka kommer vi testa vår statistik och taggningar.
 |2016-02-23 |[T5](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-5-t5---l%C3%A4nka-en-medlem-till-senast-anv%C3%A4nda-tag)  |Pass ✓|Test av taggningar|
 |2016-02-23 |[T6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-6-t6---tagga-aktiverad-tag-och-visa-h%C3%A4ndelse)  |Pass ✓|Test av taggningar|
 |2016-02-23 |[T7](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t7---taggningh%C3%A4ndelse-till-databas)  |Pass ✓|Test av taggningar|
+|2016-02-25 |[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-eftersl%C3%A4ntare) |Pass ✓|Test av Eftersläntare|
 
 #####Iterationskommentar
 "I denna iterationen testade jag gamla tester från föregående iteration. Dessa tester är fortfarande "gröna". Jag har också testat att länka användare/tag, tagga användare och skriva taghändelse till databasen. Dessa tester är nu också "gröna". Jag gjorde också ett stress test på databasen där jag testade att hämta ut alla medlemmar i databasen och loopade sedan dessa x antal gånger. Först 10 gånger, sen 100 gånger, sen 1000 gånger och sen stegade jag 1000 för varje gång för att se när det började bli för segt. Runt 3000 gånger(dvs 162000 anrop, 3000*54) tog det ca 4 sekunder vilket är max acceptabel tidsgräns." - Kim.  
