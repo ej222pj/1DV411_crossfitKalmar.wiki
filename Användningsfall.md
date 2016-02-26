@@ -157,20 +157,20 @@ Kalle Karlsson har en tag bunden till sig i den lokala databasen. Kalle Karlsson
 
 ##### 1. Primärt flöde  
 1.1.1 Medlemmen sätter sin fysiska tagg emot RFID-läsaren.  
-1.1.2 Crosstags Statiska tagin sida (/static_tagin_user) hämtar Kalle Karlssons information".      
+1.1.2 Crosstags Statiska tagin sida (/static_tagin_user) hämtar Kalle Karlssons information.      
 1.1.3 Crosstags Statiska sida visar Karlssons information i 10 sekunder.     
 1.1.4 Crosstag har nu skapat ett tag-event i den lokala databasen.  
 
 ##### 2. Alternativt Flöde 
-**2.1 Om sidan i punkt 1.1.3 inte visar Kalle Karlssons information."**  
+**2.1 Om sidan i punkt 1.1.3 inte visar Kalle Karlssons information.**  
 2.1.1 Kalle Karlsson gör om det primära-flödet ifrån punkt 1.1.1.  
 
-**2.2 Om problemet i punkt 2.1 kvarstår."**  
+**2.2 Om problemet i punkt 2.1 kvarstår.**  
 2.2.1 Kalle Karlsson kontaktar en Administratör om en ny tag.  
 2.2.2 Kalle Karlsson gör om det primära-flödet ifrån punkt 1.1.1 med den nya taggen.  
 
 
-**2.3 Om problemet i punkt 2.2 kvarstår efter ny tag."**  
+**2.3 Om problemet i punkt 2.2 kvarstår efter ny tag.**  
 2.3.1 Kalle Karlsson kontaktar en Administratör om att starta om Crosstag.  
 2.3.2 Kalle Karlsson gör om det primära-flödet ifrån punkt 1.1.1.  
 
