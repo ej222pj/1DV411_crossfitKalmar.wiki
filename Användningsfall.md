@@ -6,7 +6,7 @@
 [A4 - Eftersläntare](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a4-eftersl%C3%A4ntare)  
 [A5 - Länka medlem till en tag](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a5-l%C3%A4nka-medlem-till-en-tag)  
 [A6 - Ta bort medlem](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a6-ta-bort-medlem)  
-[A7 - Medlem taggar](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a6-medlem-taggar)
+[A7 - Medlem taggar](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a7-medlem-taggar)
 
 ### A1. Synka Fortnox med lokal databas
 
