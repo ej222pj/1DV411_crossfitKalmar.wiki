@@ -21,7 +21,10 @@
 
 ~~* Samtliga får prova på att arbeta med koden och göra ändringar.~~
 ~~* Tutorials.~~
-~~* Ta hjälp av övriga i gruppen.~~
+~~* Ta hjälp av övriga i gruppen.~~  
+
+**Kommentar**  
+Vi la de två första veckor med att kolla tutorials och provkoda i python för att få en grund och förståelse för hur syntaxen är i python. Efter det började vi leka med den grund vi fått av crosstag och allt eftersom har vi blivit mer och mer bekväma med python.
 
 ---  
 
@@ -40,6 +43,8 @@
 ~~* Samtliga får skapa en egen virtuell maskin med Ubuntu och utforska på egen hand.~~
 ~~* Ta hjälp av övriga i gruppen.~~
 
+**Kommentar**  
+Vi lade första veckan för att få igång allas utvecklingsmiljö. Vissa i gruppen använder sig av dualboot av ubuntu och vissa använder sig av en virtuell maskin av ubuntu men alla i gruppen sitter och kodar i ubuntu med Pycharm som IDE.  
 ---  
 
 ### R3 - Branches
