@@ -66,7 +66,7 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 
 **Kommentar**  
 
-Har fortfarande problem ibland med merge conflicts när vi skall dra ner den nyaste versionen och är nog mest problem då vi alla är nya med att jobba i så stor grupp med github.
+Har fortfarande problem ibland med merge conflicts när vi skall dra ner den nyaste versionen och är nog mest problem då vi alla är nya med att jobba i så stor grupp med github.  
   
 ---  
 
