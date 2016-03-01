@@ -28,3 +28,13 @@ Idag levererade vi en ny release av Crosstag till Johan Roth. Vi visade interakt
 * Kund vill kunna ha en utskriftsvänlig form av statistik. Visa siffror utan att hovra på stapeln t.ex.  
 * Statistik historik, ett år vs flera år tillbaka?  
 * Vill börja testa själva med taggningar. Skall hämta hem den riktiga databasen och låta kunden men även vi testa taggningarna varje dag.  
+
+## Tisdag 1/3-16  
+
+Idag levererade vi en ny release av Crosstag till Johan Roth. Vi visade den statiska sidan och vad som händer med den när en medlem taggar in, förbättrad statistik, eftersläntare och skulder. 
+
+###### Feedback från kund   
+
+* Mail om eftersläntare till sig själva
+* Medlemmar ska kunna skriva in sin skuld själva på tex Ipaden
+* Skuld kopplad till riktiga användare
