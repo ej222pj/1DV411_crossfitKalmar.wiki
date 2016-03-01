@@ -23,7 +23,7 @@
 ~~* Tutorials.~~
 ~~* Ta hjälp av övriga i gruppen.~~  
 
-**Kommentar**  
+###Kommentar  
 Vi la de två första veckor med att kolla tutorials och provkoda i python för att få en grund och förståelse för hur syntaxen är i python. Efter det började vi leka med den grund vi fått av crosstag och allt eftersom har vi blivit mer och mer bekväma med python.
 
 ---  
