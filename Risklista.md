@@ -88,6 +88,7 @@ Har fortfarande problem ibland med merge conflicts när vi skall dra ner den nya
 **Kommentar**  
 
 Vi kom igång bra efter de 2 första veckornas provande av Python3 och vi har haft en bra dialog med våran produktägare angående hela projektet.  
+
 ---  
 
 ~~### R6 - Medlemsbanken~~  
