@@ -43,8 +43,10 @@ Vi la de två första veckor med att kolla tutorials och provkoda i python för 
 ~~* Samtliga får skapa en egen virtuell maskin med Ubuntu och utforska på egen hand.~~
 ~~* Ta hjälp av övriga i gruppen.~~
 
-**Kommentar**  
-Vi lade första veckan för att få igång allas utvecklingsmiljö. Vissa i gruppen använder sig av dualboot av ubuntu och vissa använder sig av en virtuell maskin av ubuntu men alla i gruppen sitter och kodar i ubuntu med Pycharm som IDE.  
+**Kommentar**   
+
+Vi lade första veckan för att få igång allas utvecklingsmiljö. Vissa i gruppen använder sig av dualboot av ubuntu och vissa använder sig av en virtuell maskin av ubuntu men alla i gruppen sitter och kodar i ubuntu med Pycharm som IDE.    
+
 ---  
 
 ### R3 - Branches
