@@ -64,6 +64,10 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 * Samtliga har fått tillgång till ett dokument som beskriver hur det fungerar.
 * Ta hjälp av Johan Lundström.
 
+**Kommentar**  
+
+Har fortfarande problem ibland med merge conflicts när vi skall dra ner den nyaste versionen och är nog mest problem då vi alla är nya med att jobba i så stor grupp med github.
+  
 ---  
 
 ~~### R4 - Komma igång~~
@@ -81,6 +85,9 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 ~~* Dialog på Discord om vad som behöver göras varje dag.~~
 ~~* Personligt möte fredag 5/2.~~  
 
+**Kommentar**  
+
+Vi kom igång bra efter de 2 första veckornas provande av Python3 och vi har haft en bra dialog med våran produktägare angående hela projektet.  
 ---  
 
 ~~### R6 - Medlemsbanken~~  
