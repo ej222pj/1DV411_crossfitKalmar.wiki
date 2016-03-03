@@ -15,7 +15,8 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|2.1|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Klart|[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-eftersl%C3%A4ntare)|  
+|2.1|Hålla koll när en medlem inte tränat på ett par veckor. Gymägarna skall få en notis via mejl eller dylikt ifall detta skulle hända|R7|Klart|[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-eftersl%C3%A4ntare)|
+|2.2|Maila kunden en gång i veckan med de medlemmar som inte har taggat på 2 veckor|R7|Påbörjat|[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-eftersl%C3%A4ntare)|   
 
 ### Medlemsbank  K3
 
