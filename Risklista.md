@@ -57,7 +57,7 @@ Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå a
 
 * Sannolikhet: ~~4~~- 2
 * Konsekvens: 3
-* Prioritet: 12
+* Prioritet: 9
 
 **Strategi**
 
@@ -89,8 +89,26 @@ Har fortfarande problem ibland med merge conflicts när vi skall dra ner den nya
 
 Vi kom igång bra efter de 2 första veckornas provande av Python3 och vi har haft en bra dialog med våran produktägare angående hela projektet.  
 
----  
+---
+~~### R5 - Fortnox API~~    
 
+~~Hämta medlemmarna från kundens fortnox databas och föra in dem i den lokaladatabasen.~~  
+
+~~* Sannolikhet: 4.5~~  
+~~* Konsekvens: 5~~  
+~~* Prioritet: 22.5~~  
+
+~~**Strategi**~~  
+
+~~* Läsa på om deras API~~  
+~~* Kolla med Lundström om tips~~  
+~~* Prova oss fram med vårat testkonto~~ 
+
+###Kommentar  
+
+Vi har fått ordning på fortnox APIet och förstår det mer och mer. Har även integrerat med kunden fortnox och fått ner databasen och lagt in allt på den lokala databasen.  
+  
+---
 ~~### R6 - Medlemsbanken~~  
 
 ~~**Beskrivning**~~
