@@ -92,6 +92,7 @@ Vi kom igång bra efter de 2 första veckornas provande av Python3 och vi har ha
 ---
 ~~### R5 - Fortnox API~~    
 
+~~**Beskrivning**~~  
 ~~Hämta medlemmarna från kundens fortnox databas och föra in dem i den lokaladatabasen.~~  
 
 ~~* Sannolikhet: 4.5~~  
