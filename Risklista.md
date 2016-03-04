@@ -179,22 +179,25 @@ Statistiksidan är klar. Visar 6 olika grafer, allt från antal taggningar till 
 
 ---  
 
-### R9 - Övningsbank  
+~~### R9 - Övningsbank~~  
 
-**Beskrivning**  
+~~**Beskrivning**~~  
 
-Ge medlemmarna en extra boost i tränande då man kan ge dem chansen att spara sina personbästa och visa dem vid en taggning.  
+~~Ge medlemmarna en extra boost i tränande då man kan ge dem chansen att spara sina personbästa och visa dem vid en taggning.~~  
 
-* Sannolikhet: 4  
-* Konsekvens: 3.5  
-* Prioritet: 14  
+~~* Sannolikhet: 4  ~~
+~~* Konsekvens: 3.5  ~~
+~~* Prioritet: 14  ~~
 
-**Strategi**  
+~~**Strategi**  ~~
 
-* Skapa tabeller för resultat och övningar.  
-* Binda tabellerna med UserID.  
-* Prova att lägga till medlemmar och resultat och sedan hämta dem för att se att allt fungerar.  
+~~* Skapa tabeller för resultat och övningar.  ~~
+~~* Binda tabellerna med UserID.  ~~
+~~* Prova att lägga till medlemmar och resultat och sedan hämta dem för att se att allt fungerar.    ~~
 
+###Kommentar  
+
+Övningsbanken har vi lagt på is då detta är en lågprio för kunden i nuläget. Databasen för övningar och resultat finns men inget interface för det.  
 ---  
 
 ### R10 - Blipp tävling  
