@@ -170,7 +170,12 @@ Visa statistik för ägarna om antal taggning och allmän information om medlemm
 
 * Hantera tabellen i databasen för tagevents baserade på datum och tid.  
 * Databasen returnera strängar istället för dateobjekt vilket kan medföra problem.  
-* Undersöka tillsammans för att göra jobbet lättare.  
+* Undersöka tillsammans för att göra jobbet lättare.    
+
+###Kommentar  
+
+Statistiksidan är klar. Visar 6 olika grafer, allt från antal taggningar till kön på alla medlemmar. Haft problem fram och tillbaka men Charts.js har hjälp oss avsevärt när det kom till clientsidan.  
+
 
 ---  
 
