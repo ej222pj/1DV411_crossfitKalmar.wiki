@@ -123,7 +123,11 @@ Vi har fått ordning på fortnox APIet och förstår det mer och mer. Har även 
 ~~**Strategi**~~  
 
 ~~* Pröva med en "test" excelfil först och se om det fungerar.~~  
-~~* Fungerar överstående fil kör vi in alla medlemmar i databasen och provar så att inte databasen kraschar.~~   
+~~* Fungerar överstående fil kör vi in alla medlemmar i databasen och provar så att inte databasen kraschar.~~  
+
+###Kommentar  
+
+Vi har fått bygga om medlemsbanken allt eftersom vi fått feedback från kund eller att vi insett att något inte kommer fungera. I nuläget har vi en fungerande medlemsbank med inga hemliga uppgifter. Alla kunder som ligger i den lokala databasen är hämtade från fortnox.   
 
 ---  
 
@@ -143,6 +147,10 @@ Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte ha
 
 * Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.  
 * Välja ut i vilken form ägarna skall få notis, via mejl?  
+
+###Kommentar  
+
+Att visa alla eftersläntrare har gått relativt smärtfritt. Vi hämtar ut alla "aktiva" medlemmar som inte har taggat på 2 veckor eller mer och visar dem i en lista på admin sidan. Nästa steg som vi håller på med är att skicka ett mejl med eftersläntrarna till kunderna.  
 
 ---  
 
