@@ -240,22 +240,26 @@ Blipptävlingen har vi tagit upp på tapeten nu i slutet när de flesta baskrave
 
 ###Kommentar  
 
-Haft flera leveranser mot våran Raspberry Pie och de flesta har varit smärtfria. Fick en lektion av lundström om hur vi skulle ansluta till den via terminalen och sidan föra över filer.  
+Haft flera leveranser mot våran Raspberry Pie och de flesta har varit smärtfria. Fick en lektion av lundström om hur vi skulle ansluta till den via terminalen och sidan föra över filer och vi fick ominstallera den till Jessie.  
 
 ---  
 
-### R11 - Leverans mot Rasberry Pi  
+### R12 - "Brand" i RFID-läsare  
 
 **Beskrivning**  
 
-Fredagen den 5/2 - 16, märkte  vi att Rasberry Pi:n hos Crossfit Kalmar var utdaterad. När vi då skulle göra vår leverans till kund så fungerade inte systemet och vi fick visa en lokal version. Jobbet nu blir att uppdatera Rasberry Pi:n till ny version och göra en ny publik leverans mot Rasberry Pi:n.  
-
-* Sannolikhet: 4  
+Tisdagen 1/3-16 skulle vi byta sladd till RFID-läsaren då en nuvarande glappade. Köpte en ny sladd på Net on net och när vi kopplade in den så började läsaren att ryka, den brann alltså upp. Ingen aning varför, men vi fick först byta sladd på Net on net och sedan få en ny läsare skickad till oss och hoppas att en fungerar med den nya sladden.  
+  
+* Sannolikhet: 5  
 * Konsekvens: 4.5  
-* Prioritet: 18  
+* Prioritet: 22.5  
 
 **Strategi**  
 
-* Installera om python till en nyare version på Rasberry Pi:n.  
-* Ominstallera pip för att få ny version och därmed installera alla paket som behövs.  
-* Provköra systemet.  
+* Byta sladd till en ny och hålla tummarna.  
+* Test köra med den nya läsaren.  
+* Brinner den nya läsaren upp så får vi beställa en ny lite kvickt för att få igång applikationen.  
+
+###Kommentar  
+
+04/03-16, vi väntar spänt på den nya läsaren för att kunna provköra den. Vi håller tummarna för att den inte brinner upp också.    
