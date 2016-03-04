@@ -185,19 +185,20 @@ Statistiksidan är klar. Visar 6 olika grafer, allt från antal taggningar till 
 
 ~~Ge medlemmarna en extra boost i tränande då man kan ge dem chansen att spara sina personbästa och visa dem vid en taggning.~~  
 
-~~* Sannolikhet: 4  ~~
-~~* Konsekvens: 3.5  ~~
-~~* Prioritet: 14  ~~
+~~* Sannolikhet: 4~~
+~~* Konsekvens: 3.5~~
+~~* Prioritet: 14~~
 
-~~**Strategi**  ~~
+~~**Strategi**~~
 
-~~* Skapa tabeller för resultat och övningar.  ~~
-~~* Binda tabellerna med UserID.  ~~
-~~* Prova att lägga till medlemmar och resultat och sedan hämta dem för att se att allt fungerar.    ~~
-
+~~* Skapa tabeller för resultat och övningar.~~
+~~* Binda tabellerna med UserID.~~
+~~* Prova att lägga till medlemmar och resultat och sedan hämta dem för att se att allt fungerar.~~
+  
 ###Kommentar  
 
 Övningsbanken har vi lagt på is då detta är en lågprio för kunden i nuläget. Databasen för övningar och resultat finns men inget interface för det.  
+  
 ---  
 
 ### R10 - Blipp tävling  
@@ -215,6 +216,10 @@ Ge medlemmarna en "morot" för att verkligen tagga in sig vid träning. Den som 
 * Hantera varje medlems tagevents och spara undan dem  
 * Ge ägarna chansen att få reda på vem personen är som "vunnit"  
 
+##Kommentar  
+
+Blipptävlingen har vi tagit upp på tapeten nu i slutet när de flesta baskraven börjar bli klara. Vi har tänkt att visa en top 5 lista på den statiska sidan så att när medlemmar kommer och skall tagga in ser de vilka som har tränat mest just den veckan eller månaden. Sen får ägarna bästa om de skall vara en tävling eller bara en morot att träna mer.  
+  
 ---  
 
 ~~### R11 - Leverans mot Rasberry Pi~~  
@@ -232,3 +237,25 @@ Ge medlemmarna en "morot" för att verkligen tagga in sig vid träning. Den som 
 ~~* Installera om python till en nyare version på Rasberry Pi:n.~~
 ~~* Ominstallera pip för att få ny version och därmed installera alla paket som behövs.~~  
 ~~* Provköra systemet.~~  
+
+###Kommentar  
+
+Haft flera leveranser mot våran Raspberry Pie och de flesta har varit smärtfria. Fick en lektion av lundström om hur vi skulle ansluta till den via terminalen och sidan föra över filer.  
+
+---  
+
+### R11 - Leverans mot Rasberry Pi  
+
+**Beskrivning**  
+
+Fredagen den 5/2 - 16, märkte  vi att Rasberry Pi:n hos Crossfit Kalmar var utdaterad. När vi då skulle göra vår leverans till kund så fungerade inte systemet och vi fick visa en lokal version. Jobbet nu blir att uppdatera Rasberry Pi:n till ny version och göra en ny publik leverans mot Rasberry Pi:n.  
+
+* Sannolikhet: 4  
+* Konsekvens: 4.5  
+* Prioritet: 18  
+
+**Strategi**  
+
+* Installera om python till en nyare version på Rasberry Pi:n.  
+* Ominstallera pip för att få ny version och därmed installera alla paket som behövs.  
+* Provköra systemet.  
