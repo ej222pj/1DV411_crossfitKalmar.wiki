@@ -68,8 +68,8 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Ej påbörjat|-|  
-|6.2|Göra någon sorts tävling av bippandet|R10|Ej påbörjat|-|  
+|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Påbörjat|-|  
+|6.2|Göra någon sorts tävling av bippandet|R10|Påbörjat|-|  
 
 
 ### Byta skal till raspberryn K7  
