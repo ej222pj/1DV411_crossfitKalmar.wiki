@@ -130,22 +130,22 @@ Vi har fått bygga om medlemsbanken allt eftersom vi fått feedback från kund e
 
 ---  
 
-~~### R7 - Eftersläntrarna~~  
+### R7 - Eftersläntrarna  
 
-~~Krav - 2.1~~    
+Krav - 2.1    
 
-~~**Beskrivning**~~  
+**Beskrivning**  
 
-~~Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.~~  
+Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.  
 
-~~* Sannolikhet: 4~~
-~~* Konsekvens: 5~~  
-~~* Prioritet: 20~~   
+* Sannolikhet: 4
+* Konsekvens: 5  
+* Prioritet: 20   
 
-~~**Strategi**~~   
+**Strategi**   
 
-~~* Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.~~  
-~~* Välja ut i vilken form ägarna skall få notis, via mejl?~~  
+* Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.  
+* Välja ut i vilken form ägarna skall få notis, via mejl?  
 
 ###Kommentar  
 
@@ -153,23 +153,23 @@ Att visa alla eftersläntrare har gått relativt smärtfritt. Vi hämtar ut alla
 
 ---  
 
-### R8 - Statistik  
+~~### R8 - Statistik~~  
   
-Krav - 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6  
+~~Krav - 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6~~  
   
-**Beskrivning**  
+~~**Beskrivning**~~  
 
-Visa statistik för ägarna om antal taggning och allmän information om medlemmarna. För att underlätta så att ägarna kan se hur ofta och när medlemmar tränar men även ge medlemmarna chans att se hur ofta de tränar.  
+~~Visa statistik för ägarna om antal taggning och allmän information om medlemmarna. För att underlätta så att ägarna kan se hur ofta och när medlemmar tränar men även ge medlemmarna chans att se hur ofta de tränar.~~  
 
-* Sannolikhet: 4 
-* Konsekvens: 4.5  
-* Prioritet: 18  
+~~* Sannolikhet: 4~~ 
+~~* Konsekvens: 4.5~~  
+~~* Prioritet: 18~~  
 
-**Strategi**  
+~~**Strategi**~~  
 
-* Hantera tabellen i databasen för tagevents baserade på datum och tid.  
-* Databasen returnera strängar istället för dateobjekt vilket kan medföra problem.  
-* Undersöka tillsammans för att göra jobbet lättare.    
+~~* Hantera tabellen i databasen för tagevents baserade på datum och tid.~~  
+~~* Databasen returnera strängar istället för dateobjekt vilket kan medföra problem.~~  
+~~* Undersöka tillsammans för att göra jobbet lättare.~~    
 
 ###Kommentar  
 
