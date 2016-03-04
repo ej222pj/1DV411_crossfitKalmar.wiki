@@ -1,9 +1,8 @@
 ##Top 5 risker  
-1. R6 - prioritet: 25   
-2. R5 - prioritet: 22.5    
-3. R7 - prioritet: 20  
+1. R12 - prioritet: 22.5      
+2. R7 - prioritet: 20  
 4. R10 - prioritet: 16  
-5. R9 - prioritet: 14 
+5. R3 - prioritet: 9 
 
 ---  
 
@@ -131,22 +130,22 @@ Vi har fått bygga om medlemsbanken allt eftersom vi fått feedback från kund e
 
 ---  
 
-### R7 - Eftersläntrarna  
+~~### R7 - Eftersläntrarna~~  
 
-Krav - 2.1    
+~~Krav - 2.1~~    
 
-**Beskrivning**  
+~~**Beskrivning**~~  
 
-Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.  
+~~Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.~~  
 
-* Sannolikhet: 4
-* Konsekvens: 5  
-* Prioritet: 20   
+~~* Sannolikhet: 4~~
+~~* Konsekvens: 5~~  
+~~* Prioritet: 20~~   
 
-**Strategi**   
+~~**Strategi**~~   
 
-* Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.  
-* Välja ut i vilken form ägarna skall få notis, via mejl?  
+~~* Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.~~  
+~~* Välja ut i vilken form ägarna skall få notis, via mejl?~~  
 
 ###Kommentar  
 
