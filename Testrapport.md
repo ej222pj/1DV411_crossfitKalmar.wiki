@@ -45,9 +45,10 @@ I denna iterationen har vi testat lite mer än vi tänkte från förra iteration
  
 Nästa vecka kommer vi testa ... .
 
----  
+---
 
+#### Iteration 7, Vecka 10  
+---
 |Datum |Testfall |Status |Kommentar |
 |---|---|---|---|
-|2016-02-23 |[T1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-1-t1---h%C3%A4mta-medlemmar-fr%C3%A5n-fortnox) |Pass ✓|Test av Fortnox|
-|2016-02-23 |[T2](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-2-t2---uppdatera-medlem-i-fortnox-databasen) |Pass ✓|Test av Fortnox|
+|2016-03-07 |[T1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-1-t1---h%C3%A4mta-medlemmar-fr%C3%A5n-fortnox) |Pass ✓|Test av Fortnox|
