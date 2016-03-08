@@ -107,4 +107,4 @@
 * **Pre-requisite** - T2 
 * **Krav** - 8.1
 * **Förväntat utfall** - En Produkt med en summa listas på användarens sida.  
-* **Beskrivning** - Jag lägger till en Celsius som kostar 20kr på en testmedlem.  
+* **Beskrivning** - Om man lägger till en ny "Debt" på en medlems "User_page" så ska skulden listas på han/hons sida.  
