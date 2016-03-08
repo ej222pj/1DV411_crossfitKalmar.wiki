@@ -122,8 +122,18 @@
 
 ### Test av Intaggningssida
 
+---
+
 #####Testfall  (T14) - Medlem taggar in.  
 * **Pre-requisite** - Medlem är kopplad till tagg 
 * **Krav** - 10.1.1
 * **Förväntat utfall** - Medlemmens information (Namn,Status,Utgångsdatum,Epost och taggningar denna månaden) renderas ut på sidan.  
 * **Beskrivning** - Test-medlemmen sätter sin bunda tag mot RFID-läsaren.  
+
+---
+
+#####Testfall  (T15) - Top-5 taggningar.  
+* **Pre-requisite** - De finns fem taggningar de senaste sju dagarna. 
+* **Krav** - 10.1.2 & 6.1
+* **Förväntat utfall** - Ett diagram visas på Intaggningssidan med de fem som har taggat mest de senaste sju dagarna.  
+* **Beskrivning** - Vi taggar in fem olika medlemmar på "Live-systemet" (Raspberryn). 
