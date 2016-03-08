@@ -51,4 +51,5 @@ Nästa vecka kommer vi testa ... .
 ---
 |Datum |Testfall |Status |Kommentar |
 |---|---|---|---|
-|2016-03-07 |[T1](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-1-t1---h%C3%A4mta-medlemmar-fr%C3%A5n-fortnox) |Pass ✓|Test av Fortnox|
+|2016-03-07 |[T12](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t12---l%C3%A4gga-till-en-nota) |Pass ✓|Lägga till nota|  
+|2016-03-08 |[T13](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t13---ta-bort-en-nota |Pass ✓|Ta bort en nota|
