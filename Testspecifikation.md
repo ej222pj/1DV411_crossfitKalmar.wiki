@@ -102,9 +102,20 @@
 * **Beskrivning** - När det tillkommer en ny medlem i databasen, som är exempelvis 22 år, skall antalet medlemmar på stapeln åldersgrupp 15-25, i åldersgruppdiagrammet, öka med en på statistik sidan.  
 
 ---  
+### Test av Nota
 
 #####Testfall  (T12) - Lägga till en nota.  
 * **Pre-requisite** - T2 
 * **Krav** - 8.1
 * **Förväntat utfall** - En Produkt med en summa listas på användarens sida.  
 * **Beskrivning** - Om man lägger till en ny "Debt" på en medlems "User_page" så ska skulden listas på han/hons sida.  
+
+---
+
+#####Testfall  (T13) - Ta bort en nota.  
+* **Pre-requisite** - T12 
+* **Krav** - 8.1
+* **Förväntat utfall** - En skuld tas bort ifrån en medlem.  
+* **Beskrivning** - Om en medlem har en eller flera skulder så kan de tas bort när som helst, genom att klicka på knappen "Delete Debt" på medlemens "User_page".  
+
+    
