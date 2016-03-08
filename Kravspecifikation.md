@@ -68,7 +68,7 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Påbörjat|-|  
+|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Klart|[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar)|  
 |6.2|Göra någon sorts tävling av bippandet|R10|Påbörjat|-|  
 
 
@@ -92,5 +92,5 @@
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
 |10.1|Schysst feature för taggning istället för terminalfönster. Kunden vet det inte än, men dom vill ha det.|- | Påbörjat|-|  
-|10.1.1|När en taggning sker så ska sidan visa medlemmen som är bunden till taggen(Namn, Epost, Utgångsdatum och Status|- | Klart|-|  
-|10.1.2|Om det finns mer än fem taggningar så ska sidan visa upp de som har taggat mest de senaste sju dagarna.|- | Klart|-|  
+|10.1.1|När en taggning sker så ska sidan visa medlemmen som är bunden till taggen(Namn, Epost, Utgångsdatum och Status|- | Klart|[T14](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t14---medlem-taggar-in)|  
+|10.1.2|Om det finns mer än fem taggningar så ska sidan visa upp de som har taggat mest de senaste sju dagarna.|- | Klart|[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar)|  
