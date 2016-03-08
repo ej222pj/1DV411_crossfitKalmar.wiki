@@ -7,6 +7,10 @@
 [A5 - Länka medlem till en tag](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a5-l%C3%A4nka-medlem-till-en-tag)  
 [A6 - Ta bort medlem](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a6-ta-bort-medlem)  
 [A7 - Medlem taggar](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a7-medlem-taggar)
+[A8 - Lägg till debt(skuld)](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a8-medlem-taggar)
+[A9 - Ta bort debt(skuld)](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall#a9-medlem-taggar)
+
+
 
 ### A1. Synka Fortnox med lokal databas
 
@@ -206,7 +210,6 @@ Kalle Karlsson har en tag bunden till sig i den lokala databasen. Kalle Karlsson
 
 ##### 1. Primärt flöde  
 1.1.1 Administratör söker på medlemmen Per Persson på Search User eller letar upp användaren i All Users på Administratörs sidan och klickar på info.  
-   
 1.1.2 Administratör klickar på Create new debt.      
 1.1.3 Ny sida visas med ett formulär som innehåller fälten: Product och Amount.     
 1.1.4 Administratör skriver in produkten och priset och trycker på Create.  
@@ -230,10 +233,8 @@ Kalle Karlsson har en tag bunden till sig i den lokala databasen. Kalle Karlsson
 
 ##### 1. Primärt flöde  
 1.1.1 Administratör söker på medlemmen Per Persson på Search User eller letar upp användaren i All Users på Administratörs sidan och klickar på info.  
-   
 1.1.2 Administratör väljer den skulden som ska ta bort och klickar på Delete Debt.      
 1.1.3 Ny sida visas med information om skulden och en Confirm Delete knapp och frågar Administratören om han/hon verkligen vill ta bort skulden.     
-  
 1.1.4 Administratör trycker på Confirm Delete.  
 1.1.5 Crosstag redirectar tillbaka till Per Perssons användarsida och meddelande visas som berättar att skulden tagits bort.   
   
