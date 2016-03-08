@@ -59,10 +59,10 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|5.1|Skapa databas för övningar|R9|Klart|-|  
-|5.2|Skapa databas för resultat|R9|Klart|-|  
-|5.3|Skapa Interace för medlemmar|R9|Ej påbörjat|-|  
-|5.4|Visa resultat för en medlem|R9|Ej påbörjar|-|  
+|5.1|Skapa databas för övningar|R9|Klart/Lagt på is|-|  
+|5.2|Skapa databas för resultat|R9|Klart/Lagt på is|-|  
+|5.3|Skapa Interace för medlemmar|R9|Avbrutet|-|  
+|5.4|Visa resultat för en medlem|R9|Avbrutet|-|  
 
 ### Blip Tävling  K6
 
