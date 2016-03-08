@@ -192,3 +192,49 @@ Kalle Karlsson har en tag bunden till sig i den lokala databasen. Kalle Karlsson
 3.1.1 Administratör byter ut RFID-läsaren och kopplar in en ny.
 3.1.2 Administratör startar om Crosstag.  
 3.1.3 Kalle Karlsson gör om det primära-flödet ifrån punkt 1.1.1.  
+
+
+<hr>
+
+### A8. Lägga till Debt (Skuld).  
+
+**Händelse:** Administratören ska lägga till en skuld "Per Persson".    
+**Aktörer:** Administratör  
+**Preconditions:** Crosstag är uppe. Per Persson finns i den lokala Crosstag-databasen.  
+**Postconditions:** En skuld finns på Per Persson i den lokala databasen, kan hitta skulden på administratör sidan och möjlighet att ta bort skulden.  
+
+
+##### 1. Primärt flöde  
+1.1.1 Administratör söker på medlemmen Per Persson på Search User eller letar upp användaren i All Users på Administratörs sidan och klickar på info.  
+1.1.2 Administratör klickar på Create new debt.      
+1.1.3 Ny sida visas med ett formulär som innehåller fälten: Product och Amount.     
+1.1.4 Administratör skriver in produkten och priset och trycker på Create.  
+1.1.5 Crosstag redirectar tillbaka till Per Perssons användarsida, meddelande visas att skulden lagts till och den nya skulden har lagts till i en tabell.   
+  
+
+##### 2. Alternativt Flöde 
+**2.1 Om formuläret från punkt 1.1.3 har tomma fält eller fel information när Administratören tycker på Create.**  
+2.1.1 Crosstag visar felmedelanden för de fält som är fel och samma sida visas.  
+
+
+<hr>
+
+### A9. Ta bort Debt (Skuld).  
+
+**Händelse:** Administratören ska ta bort en skuld från "Per Persson".    
+**Aktörer:** Administratör  
+**Preconditions:** Crosstag är uppe. Per Persson finns i den lokala Crosstag-databasen, Per Persson har en skuld.  
+**Postconditions:** Den valda skulden från Per Persson är borttagen.  
+
+
+##### 1. Primärt flöde  
+1.1.1 Administratör söker på medlemmen Per Persson på Search User eller letar upp användaren i All Users på Administratörs sidan och klickar på info.  
+1.1.2 Administratör väljer den skulden som ska ta bort och klickar på Delete Debt.      
+1.1.3 Ny sida visas med information om skulden och en Confirm Delete knapp och frågar Administratören om han/hon verkligen vill ta bort skulden.     
+1.1.4 Administratör trycker på Confirm Delete.  
+1.1.5 Crosstag redirectar tillbaka till Per Perssons användarsida och meddelande visas som berättar att skulden tagits bort.   
+  
+
+##### 2. Alternativt Flöde 
+**2.1 Från punkten 1.1.3.**  
+2.1.1 Administratören trycker på länken Per Persson för att komma tillbaka till Per Perssons användarsida.  
