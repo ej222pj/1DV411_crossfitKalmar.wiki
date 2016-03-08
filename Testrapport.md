@@ -55,3 +55,4 @@ Nästa vecka kommer vi testa bland annat den nya skuld-featuren samt Top-5 stati
 |2016-03-08 |[T13](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t13---ta-bort-en-nota) |Pass ✓|Ta bort en nota|  
 |2016-03-08 |[T14](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t13---ta-bort-en-nota) |Pass ✓|Intaggning av medlem|  
 |2016-03-08 |[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t13---ta-bort-en-nota) |Fail ✗|Fungerade felfritt på vanliga Laptops, Inte på Raspberryn. Vi tror det är fel på en query som gör att den är slö.|  
+|2016-03-08 |[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t13---ta-bort-en-nota) |Pass ✓|Efter en ändring i queryn ifrån Fortnox så funkar det nu på Raspberryn.|  
