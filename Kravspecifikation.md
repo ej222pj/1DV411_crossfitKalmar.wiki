@@ -83,7 +83,7 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|8.1|Kunden vill ha en nota för medlemmar som sedan kan betalas vid ett senare tillfälle |- | Påbörjat|-|  
+|8.1|Kunden vill ha en nota för medlemmar som sedan kan betalas vid ett senare tillfälle |- | Klart|-|  
 
 
 
