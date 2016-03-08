@@ -100,3 +100,11 @@
 * **Krav** - 1.2
 * **Förväntat utfall** - Ett diagram med åldersgrupper på medlemmar som tränar på gymmet skall visas på sidan  /statistics  
 * **Beskrivning** - När det tillkommer en ny medlem i databasen, som är exempelvis 22 år, skall antalet medlemmar på stapeln åldersgrupp 15-25, i åldersgruppdiagrammet, öka med en på statistik sidan.  
+
+---  
+
+#####Testfall  (T12) - Lägga till en nota.  
+* **Pre-requisite** - T2 
+* **Krav** - 8.1
+* **Förväntat utfall** - En Produkt med en summa listas på användarens sida.  
+* **Beskrivning** - Jag lägger till en Celsius som kostar 20kr på en testmedlem.  
