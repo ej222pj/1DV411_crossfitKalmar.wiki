@@ -118,4 +118,12 @@
 * **Förväntat utfall** - En skuld tas bort ifrån en medlem.  
 * **Beskrivning** - Om en medlem har en eller flera skulder så kan de tas bort när som helst, genom att klicka på knappen "Delete Debt" på medlemens "User_page".  
 
-    
+---
+
+### Test av Intaggningssida
+
+#####Testfall  (T14) - Medlem taggar in.  
+* **Pre-requisite** - Medlem är kopplad till tagg 
+* **Krav** - 10.1.1
+* **Förväntat utfall** - Medlemmens information (Namn,Status,Utgångsdatum,Epost och taggningar denna månaden) renderas ut på sidan.  
+* **Beskrivning** - Om en medlem har en eller flera skulder så kan de tas bort när som helst, genom att klicka på knappen "Delete Debt" på medlemens "User_page".  
