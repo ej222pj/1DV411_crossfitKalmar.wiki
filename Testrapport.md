@@ -56,3 +56,4 @@ Nästa vecka kommer vi testa bland annat den nya skuld-featuren samt Top-5 stati
 |2016-03-08 |[T14](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t14---medlem-taggar-in) |Pass ✓|Intaggning av medlem|  
 |2016-03-08 |[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar) |Fail ✗|Fungerade felfritt på vanliga Laptops, Inte på Raspberryn. Vi tror det är fel på en query som gör att den är slö.|  
 |2016-03-08 |[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar) |Pass ✓|Efter en ändring i queryn ifrån den Lokala DB:n så funkar det nu på Raspberryn.|  
+ 
