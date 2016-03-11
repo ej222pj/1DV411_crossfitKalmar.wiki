@@ -37,4 +37,8 @@ Idag levererade vi en ny release av Crosstag till Johan Roth. Vi visade den stat
 
 * Mail om eftersläntare till sig själva
 * Medlemmar ska kunna skriva in sin skuld själva på tex Ipaden
-* Skuld kopplad till riktiga användare
+* Skuld kopplad till riktiga användare  
+
+# Slutleverans  
+## Vecka 11  
+######Kommer mer info efter slutleverans med kund vecka 11
