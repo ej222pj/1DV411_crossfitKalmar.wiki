@@ -42,3 +42,4 @@ Idag levererade vi en ny release av Crosstag till Johan Roth. Vi visade den stat
 # Slutleverans  
 ## Vecka 11  
 ######Kommer mer info efter slutleverans med kund vecka 11
+######En leverans på måndag för att de skall testa och sedan en riktig slutleverans i slutet av vecka 11 med lathund etc.
