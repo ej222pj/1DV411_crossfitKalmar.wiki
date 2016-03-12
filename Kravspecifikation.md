@@ -93,5 +93,5 @@
 |---|---|---|---|---|  
 |10.1|Schysst feature för taggning istället för terminalfönster. Kunden vet det inte än, men dom vill ha det.|- | Påbörjat|-|  
 |10.1.1|När en taggning sker så ska sidan visa medlemmen som är bunden till taggen(Namn, Epost, Utgångsdatum och Status|- | Klart|[T14](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t14---medlem-taggar-in)|  
-|10.1.2|<strike>Om det finns mer än fem taggningar så ska sidan visa upp de som har taggat mest de senaste sju dagarna.</strike>|- | Klart|[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar)|  
+|10.1.2|<strike>Om det finns mer än fem taggningar så ska sidan visa upp de som har taggat mest de senaste sju dagarna.</strike>|- | Avbrutet|[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar)|  
 |10.1.3|Om det finns mer än fem taggningar så ska sidan visa upp de som har taggat mest den senaste månaden.|- | Klart|[T16](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t16---top-5-taggningar)|  
