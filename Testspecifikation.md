@@ -107,8 +107,8 @@
 #####Testfall  (T12) - Lägga till en nota.  
 * **Pre-requisite** - T2 
 * **Krav** - 8.1
-* **Förväntat utfall** - En Produkt med en summa listas på användarens sida.  
-* **Beskrivning** - Om man lägger till en ny "Debt" på en medlems "User_page" så ska skulden listas på han/hennes sida.  
+* **Förväntat utfall** - En Produkt med en summa listas på användarens sida samt under debts-fliken där alla skapade skulder syns.  
+* **Beskrivning** - Om man lägger till en ny "Debt" på en medlems "User_page" så ska skulden listas på han/hennes sida och under debts-fliken.  
 
 ---
 
@@ -116,7 +116,7 @@
 * **Pre-requisite** - T12 
 * **Krav** - 8.1
 * **Förväntat utfall** - En skuld tas bort ifrån en medlem.  
-* **Beskrivning** - Om en medlem har en eller flera skulder så kan de tas bort när som helst, genom att klicka på knappen "Delete Debt" på medlemens "User_page".  
+* **Beskrivning** - Om en medlem har en eller flera skulder så kan de tas bort när som helst genom att klicka på knappen "Delete Debt" på medlemens "User_page" eller under debts-fliken.  
 
 ---
 
