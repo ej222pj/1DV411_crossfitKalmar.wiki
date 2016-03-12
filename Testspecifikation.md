@@ -136,4 +136,10 @@
 * **Pre-requisite** - De finns fem taggningar de senaste sju dagarna. 
 * **Krav** - 10.1.2 & 6.1
 * **Förväntat utfall** - Ett diagram visas på Intaggningssidan med de fem som har taggat mest de senaste sju dagarna.  
+* **Beskrivning** - Vi taggar in fem olika medlemmar på "Live-systemet" (Raspberryn).  
+
+#####Testfall  (T16) - Top-5 taggningar.  
+* **Pre-requisite** - De finns fem taggningar den senaste månaden. 
+* **Krav** - 10.1.2 & 6.1
+* **Förväntat utfall** - Ett diagram visas på Intaggningssidan med de fem som har taggat mest den senaste månaden.  
 * **Beskrivning** - Vi taggar in fem olika medlemmar på "Live-systemet" (Raspberryn). 
