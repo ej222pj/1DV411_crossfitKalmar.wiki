@@ -68,7 +68,7 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Klart|[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar)|  
+|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Klart|[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar)[T16](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t16---top-5-taggningar)|  
 |6.2|Göra någon sorts tävling av bippandet|R10|Påbörjat|-|  
 
 
