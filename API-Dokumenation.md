@@ -35,32 +35,35 @@ Description : This function creates an array containing objects containing a nam
 
 ---
 
-Request : /crosstag/v1.0/last_tagin
-Method : GET
-Params : None
-Return : Tagevent in JSON format
-Description : This function fetches the last Tagevent from the database, creates an object and returns in JSON format.
+Request : /crosstag/v1.0/last_tagin  
+Method : GET  
+Params : None  
+Return : Tagevent in JSON format  
+Description : This function fetches the last Tagevent from the database, creates an object and returns in JSON format.  
 
 
 ---
 
-Request : /crosstag/v1.0/get_user_data_tag/<tag_id>
-Method : GET
-Params : tag_id string
-Return : User in JSON format
-Description : This function fetches a User with specified tag_id and returns it in a JSON format.
+Request : /crosstag/v1.0/get_user_data_tag/<tag_id>  
+Method : GET  
+Params : tag_id string  
+Return : User in JSON format  
+Description : This function fetches a User with specified tag_id and returns it in a JSON format.  
 
-Request : /all_tagevents
-Method : GET
-Params : None
-Return : HTML page containing array of Tagevents
-Description : Template engine renders an HTML page listing all Tagevents from newest to oldest.
+---
 
-Request : /all_users/<filter>
-Method : GET
-Params : filter, STRING
-return : HTML page containing array of Tagevents
-Description : Template engine renders an HTML page listing all Tagevents from newest to oldest filtered.
+Request : /all_tagevents  
+Method : GET  
+Params : None  
+Return : HTML page containing array of Tagevents  
+Description : Template engine renders an HTML page listing all Tagevents from newest to oldest.  
+---
+
+Request : /all_users/<filter>  
+Method : GET  
+Params : filter, STRING  
+return : HTML page containing array of Tagevents  
+Description : Template engine renders an HTML page listing all Tagevents from newest to oldest filtered.  
 
 ---
 
