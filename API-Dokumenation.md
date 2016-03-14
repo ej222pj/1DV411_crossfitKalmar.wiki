@@ -56,7 +56,8 @@ Request : /all_tagevents
 Method : GET  
 Params : None  
 Return : HTML page containing array of Tagevents  
-Description : Template engine renders an HTML page listing all Tagevents from newest to oldest.  
+Description : Template engine renders an HTML page listing all Tagevents from newest to oldest. 
+ 
 ---
 
 Request : /all_users/<filter>  
