@@ -68,7 +68,8 @@ Description : Template engine renders an HTML page listing all Tagevents from ne
 
 ---
 
-Request : /crosstag/v1.0/get_user_data_tag_dict/<tag_id>
-Method : GET
-Params : tag_id, STRING
-Return : 
+Request : /crosstag/v1.0/get_user_data_tag_dict/<tag_id>  
+Method : GET  
+Params : tag_id, STRING  
+Return : User, OBJECT
+Description : Returns a user based on tag_id, in form of a dictionary
