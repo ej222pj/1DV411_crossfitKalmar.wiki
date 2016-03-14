@@ -62,7 +62,7 @@ Description : Template engine renders an HTML page listing all Tagevents from ne
 Request : /all_users/<filter>  
 Method : GET  
 Params : filter, STRING  
-return : HTML page containing array of Tagevents  
+Return : HTML page containing array of Tagevents  
 Description : Template engine renders an HTML page listing all Tagevents from newest to oldest filtered.  
 
 ---
@@ -70,4 +70,4 @@ Description : Template engine renders an HTML page listing all Tagevents from ne
 Request : /crosstag/v1.0/get_user_data_tag_dict/<tag_id>
 Method : GET
 Params : tag_id, STRING
-return : 
+Return : 
