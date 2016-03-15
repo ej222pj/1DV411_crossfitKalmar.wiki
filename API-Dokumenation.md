@@ -84,14 +84,6 @@ Description : Renders an html page listning the last tagevents stored in the db.
 
 ---  
 
-Request : /last_tagins  
-Method : GET  
-Params : None  
-Return : HTML page containing last 10 Tagevents.  
-Description : Renders an html page listning the last tagevents stored in the db.  
-
----  
-
 Request : /crosstag/v1.0/remove_user/<index>  
 Method : POST 
 Params : index INTEGER  
@@ -121,6 +113,30 @@ Method : POST
 Params : index INTEGER  
 Return : Redirects to html page listing users.  
 Description : Deletes the specified User locally (not on fortnox).  
+
+---  
+
+Request : /tagin_user
+Method : POST/GET
+Params : None
+Return : Renders html page for with form for tagging in user (manually for testing) 
+Description : Reads the form posted on tagin_user.html (if posted) and stores statistics in the normal way. This page is for manually testing tagging in.  
+
+---  
+
+Request : /search_user
+Method : GET/POST
+Params : None
+Return : Renders html page with form to search for users.
+Description : Renders html page, if form is posted it will also list Users by the filter you've searched for.
+
+---  
+
+Request : /crosstag/v1.0/remove_user/<index>  
+Method : POST 
+Params : index INTEGER  
+Return : Redirects to html page listing users.  
+Description : Deletes the specified User locally (not on fortnox).   
 
 
  
