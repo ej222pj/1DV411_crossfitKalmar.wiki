@@ -82,4 +82,37 @@ Params : None
 Return : HTML page containing last 10 Tagevents.
 Description : Renders an html page listning the last tagevents stored in the db.
 
+---  
+
+Request : /last_tagins  
+Method : GET  
+Params : None
+Return : HTML page containing last 10 Tagevents.
+Description : Renders an html page listning the last tagevents stored in the db.
+
+---  
+
+Request : /crosstag/v1.0/remove_user/<index>
+Method : POST 
+Params : index INTEGER
+Return : Redirects to html page listing users.
+Description : Deletes the specified User locally (not on fortnox).
+
+---  
+
+Request : /tagevent
+Method : GET
+Params : None
+Return : Returns html page listing Tagevents
+Description : Returns html page listing Tagevents
+
+---  
+
+Request : /tagevent
+Method : GET
+Params : None
+Return : Returns html page listing Tagevents
+Description : Returns html page listing Tagevents
+
+
  
