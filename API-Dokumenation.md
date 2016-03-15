@@ -76,4 +76,10 @@ Description : Returns a user based on tag_id, in form of a dictionary
 
 ---  
 
-Request :    
+Request : /last_tagins  
+Method : GET  
+Params : None
+Return : HTML page containing last 10 Tagevents.
+Description : Renders an html page listning the last tagevents stored in the db.
+
+ 
