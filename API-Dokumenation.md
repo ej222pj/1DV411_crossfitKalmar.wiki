@@ -177,4 +177,68 @@ Method : POST
 Params : id INTEGER  
 Return : Redirects user to user_page  
 Description : Deletes a debt with the provided debt id, redirects user to the user_page.  
+
+---  
+
+Request : /debt_check  
+Method : GET  
+Params : None 
+Return : Renders html page listing users that have debts and their currents debts  
+Description :Renders html page listing users that have debts and their currents debts    
  
+---  
+  
+Request : /debt_create/<id_test>  
+Method : GET/POST  
+Params : id_test INTEGER  
+Return : Renders html page listing User with specified ID or renders html page for creating debts, depending on method.   
+Description :  Renders html page listing User with specified ID or renders html page for creating debts, depending on method.    
+
+---  
+
+Request : /statistics  
+Method : GET  
+Params : None  
+Return : Renders html page statistics.html  
+Description : Generates statistics and saves to array, renders html page listing the different statistics collected.  
+
+---  
+
+Request : /<_month>/_day>/<_year> 
+Method : GET  
+Params : _month, STRING, _day STRING, year STRING  
+Return : Renders html page with statistics from provided date 
+Description : Generates statistics and renders html page with statistics from provided date 
+
+---  
+
+Request : /crosstag/v1.0/fortnox  
+Method : GET  
+Params : None  
+Return : Redirects to index page  
+Description : Calls a function that syncs the database with the user data from fortnox, then redirects you to index page.  
+
+---  
+
+Request : /fortnox/<fortnox_id>
+Method : GET  
+Params : fortnox_id INTEGER  
+Return : Renders html page listing user with specified fortnox id.  
+Description : Renders html page listing user with specified fortnox id.   
+
+---  
+
+Request : /user_page/<user_index>  
+Method : GET/POST    
+Params : user_index INTEGER (optional parameter, default None)  
+Return : Renders html page listing user with specified user_index.   
+Description : Renders html page listing user with specified user_index. User data as dictionary.    
+
+---  
+
+Request : /crosstag/v1.0/clear_tagcounter
+Method : GET
+Params : user_index INTEGER (optional parameter, default None)  
+Return : Renders html page listing user with specified user_index.   
+Description : Renders html page listing user with specified user_index. User data as dictionary.    
+
