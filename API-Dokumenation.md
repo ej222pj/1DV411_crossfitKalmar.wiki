@@ -116,27 +116,65 @@ Description : Deletes the specified User locally (not on fortnox).
 
 ---  
 
-Request : /tagin_user
-Method : POST/GET
-Params : None
-Return : Renders html page for with form for tagging in user (manually for testing) 
-Description : Reads the form posted on tagin_user.html (if posted) and stores statistics in the normal way. This page is for manually testing tagging in.  
+Request : /tagin_user  
+Method : POST/GET  
+Params : None  
+Return : Renders html page for with form for tagging in user (manually for testing)   
+Description : Reads the form posted on tagin_user.html (if posted) and stores statistics in the normal way. This page is for manually testing tagging in.   
 
 ---  
 
-Request : /search_user
-Method : GET/POST
-Params : None
-Return : Renders html page with form to search for users.
-Description : Renders html page, if form is posted it will also list Users by the filter you've searched for.
+Request : /search_user  
+Method : GET/POST  
+Params : None  
+Return : Renders html page with form to search for users.  
+Description : Renders html page, if form is posted it will also list Users by the filter you've searched for.  
 
 ---  
 
-Request : /crosstag/v1.0/remove_user/<index>  
-Method : POST 
-Params : index INTEGER  
-Return : Redirects to html page listing users.  
-Description : Deletes the specified User locally (not on fortnox).   
+Request : /crosstag/v1.0/link_user_to-Last_tag/<user_id>  
+Method : POST/GET  
+Params : user_id INTEGER 
+Return : Redirects you to the /edit_user for the User id you've provided.  
+Description : Fetches the last tagevent from the database and links the tag's ID to the User with the provided user_id.  
 
+---  
 
+Request : /crosstag/v1.0/get_tag/<user_index>  
+Method : GET  
+Params : user_index INTEGER  
+Return : tag_id STRING  
+Description : Gets the tag_id of the provided user and returns the tag_id as a string.  
+
+---  
+
+Request : /crosstag/v1.0/get_tagevents_user_dict/<user_index>
+Method : GET
+Params : user_index INTEGER  
+Return : array of  20 Tagevents  
+Description : Gets the 20 last tagevents by the provided User. Returns array of dictionaries containing the information.
+
+---  
+
+Request : /inactive_check  
+Method : GET  
+Params : None    
+Return : Renders html page containing list of inactive members.  
+Description : Renders html page containing list of inactive members.  
+
+---  
+
+Request : /debt_delete_confirm/<id>
+Method : GET
+Params : id INTEGER  
+Return : Redirects user to debt_delete_confirm for confirmation  
+Description :Redirects user to debt_delete_confirm for confirmation    
+
+---  
+
+Request : /debt_delete_confirm/debt_delete/<id>
+Method : POST  
+Params : id INTEGER
+Return : Redirects user to user_page
+Description : Deletes a debt with the provided debt id, redirects user to the user_page.
  
