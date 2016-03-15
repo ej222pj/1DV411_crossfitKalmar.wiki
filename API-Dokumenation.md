@@ -60,7 +60,7 @@ Description : Template engine renders an HTML page listing all Tagevents from ne
  
 ---
 
-Request : /all_users/<filter>  
+Request : /all_users/<filter>    
 Method : GET  
 Params : filter, STRING  
 Return : HTML page containing array of Tagevents  
@@ -71,48 +71,56 @@ Description : Template engine renders an HTML page listing all Tagevents from ne
 Request : /crosstag/v1.0/get_user_data_tag_dict/<tag_id>  
 Method : GET  
 Params : tag_id, STRING  
-Return : User, OBJECT
-Description : Returns a user based on tag_id, in form of a dictionary
+Return : User, OBJECT  
+Description : Returns a user based on tag_id, in form of a dictionary  
 
 ---  
 
 Request : /last_tagins  
 Method : GET  
-Params : None
-Return : HTML page containing last 10 Tagevents.
-Description : Renders an html page listning the last tagevents stored in the db.
+Params : None  
+Return : HTML page containing last 10 Tagevents.  
+Description : Renders an html page listning the last tagevents stored in the db.  
 
 ---  
 
 Request : /last_tagins  
 Method : GET  
-Params : None
-Return : HTML page containing last 10 Tagevents.
-Description : Renders an html page listning the last tagevents stored in the db.
+Params : None  
+Return : HTML page containing last 10 Tagevents.  
+Description : Renders an html page listning the last tagevents stored in the db.  
 
 ---  
 
-Request : /crosstag/v1.0/remove_user/<index>
+Request : /crosstag/v1.0/remove_user/<index>  
 Method : POST 
-Params : index INTEGER
-Return : Redirects to html page listing users.
-Description : Deletes the specified User locally (not on fortnox).
+Params : index INTEGER  
+Return : Redirects to html page listing users.  
+Description : Deletes the specified User locally (not on fortnox).  
 
 ---  
 
-Request : /tagevent
-Method : GET
-Params : None
-Return : Returns html page listing Tagevents
-Description : Returns html page listing Tagevents
+Request : /tagevent  
+Method : GET  
+Params : None  
+Return : Returns html page listing Tagevents  
+Description : Returns html page listing Tagevents  
 
 ---  
 
-Request : /tagevent
-Method : GET
-Params : None
-Return : Returns html page listing Tagevents
-Description : Returns html page listing Tagevents
+Request : /tagevent  
+Method : GET  
+Params : None  
+Return : Returns html page listing Tagevents  
+Description : Returns html page listing Tagevents  
+
+---  
+
+Request : /crosstag/v1.0/remove_user/<index>  
+Method : POST 
+Params : index INTEGER  
+Return : Redirects to html page listing users.  
+Description : Deletes the specified User locally (not on fortnox).  
 
 
  
