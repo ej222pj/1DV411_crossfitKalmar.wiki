@@ -164,17 +164,17 @@ Description : Renders html page containing list of inactive members.
 
 ---  
 
-Request : /debt_delete_confirm/<id>
-Method : GET
+Request : /debt_delete_confirm/<id>  
+Method : GET  
 Params : id INTEGER  
 Return : Redirects user to debt_delete_confirm for confirmation  
-Description :Redirects user to debt_delete_confirm for confirmation    
+Description :Redirects user to debt_delete_confirm for confirmation      
 
 ---  
 
-Request : /debt_delete_confirm/debt_delete/<id>
-Method : POST  
-Params : id INTEGER
-Return : Redirects user to user_page
-Description : Deletes a debt with the provided debt id, redirects user to the user_page.
+Request : /debt_delete_confirm/debt_delete/<id>  
+Method : POST   
+Params : id INTEGER  
+Return : Redirects user to user_page  
+Description : Deletes a debt with the provided debt id, redirects user to the user_page.  
  
