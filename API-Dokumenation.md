@@ -73,3 +73,7 @@ Method : GET
 Params : tag_id, STRING  
 Return : User, OBJECT
 Description : Returns a user based on tag_id, in form of a dictionary
+
+---  
+
+Request :    
