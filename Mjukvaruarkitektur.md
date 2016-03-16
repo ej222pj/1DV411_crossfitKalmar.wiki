@@ -26,7 +26,7 @@ AppRoute("http://localhost:80/crosstag/v1.0/tagevent/<tag_id>")
 def exampel_method(tag_id)
    Do something with tag_id  
 
-I exemplet ovan skickar readern ett tagevent med ett id till en URL. I crosstag servern får man anropet och tar emot ID:et som sedan hanteras, till exempel lagra det i databasen.  
+I exemplet ovan skickar readern ett tagevent med ett id till en URL. I crosstag servern får man anropet och tar emot ID:et som sedan hanteras, till exempel lagra det i databasen.    
 ---
 ### Arkitektur modell  
 ![Arkitektur Model](http://i.imgur.com/btcNKvn.png)  
