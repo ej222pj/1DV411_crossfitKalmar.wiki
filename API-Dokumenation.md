@@ -236,9 +236,34 @@ Description : Renders html page listing user with specified user_index. User dat
 
 ---  
 
-Request : /crosstag/v1.0/clear_tagcounter
-Method : GET
+Request : /crosstag/v1.0/clear_tagcounter  
+Method : GET  
 Params : user_index INTEGER (optional parameter, default None)  
 Return : Renders html page listing user with specified user_index.   
 Description : Renders html page listing user with specified user_index. User data as dictionary.    
+
+---  
+
+Request : /crosstag/v1.0/send_latecomers_email   
+Method : GET  
+Params : None 
+Return : None  
+Description : Activated through CRON, every monday at 10 it sends an email to the recipients containing active users that have not tagged in for two weeks.  
+
+---  
+
+Request : /edit_user/<user_index>  
+Method : GET/POST  
+Params : user_index INTEGER  
+Return : If method GET it renders edit_user html page, if form is posted it will return user_page listing the user with specified index    
+Description : If method GET it renders edit_user html page, if form is posted it will return user_page listing the user with specified index   
+
+---  
+
+Request : /edit_user/<user_index>  
+Method : GET/POST  
+Params : user_index INTEGER  
+Return : If method GET it renders edit_user html page, if form is posted it will return user_page listing the user with specified index    
+Description : If method GET it renders edit_user html page, if form is posted it will return user_page listing the user with specified index   
+
 
