@@ -33,3 +33,6 @@ I exemplet ovan skickar readern ett tagevent med ett id till en URL. I crosstag 
 
 ### Klass diagram  
 ![class diagram](http://i.imgur.com/93YGRzP.png)
+
+### Databas Diagram
+![databas diagram](http://i.imgur.com/L4eqWG7.png?1)
