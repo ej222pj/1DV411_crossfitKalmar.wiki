@@ -39,9 +39,6 @@ Vi kan se en viss likhet till systemet som finns på gymmet Wellness här i Kalm
 * Medlemsbank
  * Medlemsregister skall finnas i en databas istället för en excelfil för att lättare kunna hantera all information om medlemmar men även kunna lägga till nya medlemmar eller uppdatera befintliga.  
 
-* Fortnox autogiro  
- * Ägarna vill införa ett autogiro system och i detta fall använder de sig av fortnoxprogramvara.
-
 ###### Lägre krav  
 
 * Övningsbank  
