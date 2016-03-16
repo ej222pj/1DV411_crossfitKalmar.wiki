@@ -90,7 +90,8 @@ Vi har läst dokumentationen på det olika områdena och provat oss fram så det
 180 timmar per person fördelat på 9 veckor.
 Rapporteras i ett gemensamt dokument.
 
-###### Arbetsrutiner  
+###### Arbetsrutiner
+* Träffas i boxen 11-15(minst) varje vardag.  
 * Handledarmöte måndagar 10.30   
 * Daglig Standup 13.00 i gruppen med Produktägaren Johan Lundström  
 * Skapa en branch i början av dagen och merga till masterbranch i slutet av dagen  
