@@ -20,3 +20,4 @@
 10. [Mjukvaruarkitektur](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Mjukvaruarkitektur)   
 11. [WorkFlow](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Workflow)  
 12. [Användningsfall](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Anv%C3%A4ndningsfall)
+13. [API-Dokumentation](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/API-Dokumenation)
