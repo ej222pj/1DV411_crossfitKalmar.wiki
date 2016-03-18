@@ -23,6 +23,14 @@
 * **Krav** - K4.2  
 * **Förväntat utfall** - En medlem uppdateras i den lokala databasen, samt i fortnox databasen.
 * **Beskrivning** - Efter hämtning av alla medlemmar skall specifika medlemmar gå att uppdatera lokalt på databasen och då samtidigt uppdateras hos fortnox, om man till exempel uppdaterar en adress. Detta sker med funktionen, "update_customer", i fortnox.py.   
+* **Utförande**  
+  * På admin sidan går man in på en enskild användare.  
+  * Tryck på "Edit user".  
+  * Ändra fältet som skall ändras och tryck save.  
+  * När användare trycker save kommer den "användare" som har uppdaterats först..   
+  * ..uppdateras på den lokala databasen för att..  
+  * ..sedan skicka en put request till https://api.fortnox.se/3/customers/ + user.id..  
+  * ..och uppdateras på fortnox
 
 ---  
 
