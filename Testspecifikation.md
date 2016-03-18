@@ -41,6 +41,8 @@
 * **Krav** - K3.2.  
 * **Förväntat utfall** - Databasen fylls i med medlemmarna som är hämtade från fortnox.
 * **Beskrivning** - Efter hämtning av alla medlemmar och att en databas skapats lokalt skall det gå att lägga in datan från fortnox i den lokala databasen. Detta sker med funktionen, "add_user_to_local_db_from_fortnox", i crosstag_server.py.  
+* **Utförande**  
+  * fortsätta här..
 
 ---  
 
