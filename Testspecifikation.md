@@ -42,7 +42,10 @@
 * **Förväntat utfall** - Databasen fylls i med medlemmarna som är hämtade från fortnox.
 * **Beskrivning** - Efter hämtning av alla medlemmar och att en databas skapats lokalt skall det gå att lägga in datan från fortnox i den lokala databasen. Detta sker med funktionen, "add_user_to_local_db_from_fortnox", i crosstag_server.py.  
 * **Utförande**  
-  * fortsätta här..
+  * Utförande precis som i T1 för att få ett JSON object med kunderna.  
+  * När väl JSON objectet är hämtat så sker en koll på om en användare i JSON objectet redan finns i den lokala databasen.  
+  * Finns användaren inte så kallas add_user_to_local_db_from_fortnox automatiskt.  
+  * add_user_to_local_db_from_fortnox lägger in användaren i databasen.   
 
 ---  
 
