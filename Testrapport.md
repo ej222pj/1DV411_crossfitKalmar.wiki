@@ -59,6 +59,6 @@ Nästa vecka kommer vi testa bland annat den nya skuld-featuren samt Top-5 stati
  
 ---
 
-#### Iteration 8, Vecka 11  
+#### Iteration 7, Vecka 10  
 ######Transitionveckan. Kommer leverera en sista gång till kunden och kommer därmed testa applikationen varje dag och stressa testa på olika sätt som kommer dokumenteras här.    
 ---
