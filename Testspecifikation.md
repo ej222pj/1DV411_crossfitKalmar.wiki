@@ -8,11 +8,12 @@
  
 * **Pre-requisite** - Giltlig autentisering på fortnox.   
 * **Krav** - K4.1  
-* **Förväntat utfall** - Får tillbaka ett json objekt med alla medlemmar från fortnox databasen.
+* **Förväntat utfall** - Får tillbaka ett json objekt med alla medlemmar från fortnox databasen.  
 * **Beskrivning** - Efter giltlig autentisering mot fortnox skall fortnox databasen hämtas med funktionen, "get_all_customers", i fortnox.py och returnera ett json objekt.     
-
 * **Uförande**    
-
+  * Giltig autentisering sker via fortnox guide för att få en access-token.  
+  * Med access-token anropas https://api.fortnox.se/3/customers via en get.  
+  * Är access-token riktig och giltig vill APIet skicka tillbaka ett JSON object med alla kunder.  
 
 ---  
 
