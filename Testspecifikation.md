@@ -11,7 +11,9 @@
 * **Förväntat utfall** - Får tillbaka ett json objekt med alla medlemmar från fortnox databasen.
 * **Beskrivning** - Efter giltlig autentisering mot fortnox skall fortnox databasen hämtas med funktionen, "get_all_customers", i fortnox.py och returnera ett json objekt.     
 
-* **Uförande**   
+* **Uförande**    
+
+
 ---  
 
 #####Testfall 2 (T2) - Uppdatera medlem i fortnox databasen.
