@@ -58,9 +58,9 @@ Nästa vecka kommer vi testa bland annat den nya skuld-featuren samt Top-5 stati
 |2016-03-08 |[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar) |Pass ✓|Efter en ändring i queryn ifrån den Lokala DB:n så funkar det nu på Raspberryn.|  
  
 ---
-
-#### Iteration 7, Vecka 10  
-######Transitionveckan. Kommer leverera en sista gång till kunden och kommer därmed testa applikationen varje dag och stressa testa på olika sätt som kommer dokumenteras här.    
+ 
+######Sluttester  
+Under lördagen (12/3) hade vi en sista deploy mot pajen och utförde flera manuella tester för att säkerställa att allt fungerade.     
 
 |Datum |Testfall |Status |Kommentar |
 |---|---|---|---|
