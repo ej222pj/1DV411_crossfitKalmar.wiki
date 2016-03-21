@@ -5,7 +5,7 @@
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
 |1.1|Visa antalet kvinnor och män som tränar på gymmet|R8|Klart|[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)| 
-|1.2|Visa åldersgrupper på medlemmarna|R8|Klart|T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
+|1.2|Visa åldersgrupper på medlemmarna|R8|Klart|[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
 |1.3|Visa antal taggningar per kön| R8| Klart|-|  
 |1.4|Antal taggningar per månad|R8|Klart|-|  
 |1.5|Antal taggningar per dag/veckovis|R8|Klart|-|
