@@ -243,22 +243,24 @@ Haft flera leveranser mot våran Raspberry Pie och de flesta har varit smärtfri
 
 ---  
 
-### R12 - "Brand" i RFID-läsare  
+~~### R12 - "Brand" i RFID-läsare~~
 
-**Beskrivning**  
+~~**Beskrivning**~~  
 
-Tisdagen 1/3-16 skulle vi byta sladd till RFID-läsaren då en nuvarande glappade. Köpte en ny sladd på Net on net och när vi kopplade in den så började läsaren att ryka, den brann alltså upp. Ingen aning varför, men vi fick först byta sladd på Net on net och sedan få en ny läsare skickad till oss och hoppas att en fungerar med den nya sladden.  
+~~Tisdagen 1/3-16 skulle vi byta sladd till RFID-läsaren då en nuvarande glappade. Köpte en ny sladd på Net on net och när vi kopplade in den så började läsaren att ryka, den brann alltså upp. Ingen aning varför, men vi fick först byta sladd på Net on net och sedan få en ny läsare skickad till oss och hoppas att en fungerar med den nya sladden.~~
   
-* Sannolikhet: 5  
-* Konsekvens: 4.5  
-* Prioritet: 22.5  
+~~* Sannolikhet: 5~~
+~~* Konsekvens: 4.5~~
+~~* Prioritet: 22.5~~
 
-**Strategi**  
+~~**Strategi**~~
 
-* Byta sladd till en ny och hålla tummarna.  
-* Test köra med den nya läsaren.  
-* Brinner den nya läsaren upp så får vi beställa en ny lite kvickt för att få igång applikationen.  
+~~* Byta sladd till en ny och hålla tummarna.~~  
+~~* Test köra med den nya läsaren.~~  
+~~* Brinner den nya läsaren upp så får vi beställa en ny lite kvickt för att få igång applikationen.~~
 
 ###Kommentar  
 
-04/03-16, vi väntar spänt på den nya läsaren för att kunna provköra den. Vi håller tummarna för att den inte brinner upp också.    
+~~04/03-16, vi väntar spänt på den nya läsaren för att kunna provköra den. Vi håller tummarna för att den inte brinner upp också.~~
+
+Vi lärde oss att det finns två olika typer av mini-usb sladdar (A och B). Med rätt sladd så fungerade läsaren klockrent.
