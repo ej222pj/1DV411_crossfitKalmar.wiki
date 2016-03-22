@@ -253,3 +253,68 @@
   * Navigera till statistiksidan och notera siffrorna för timme, dag och månad.  
   * En person taggar in mot RFID-läsaren.  
   * Uppdatera statistiksidan och notera att siffrorna för timme, dag och månad hör ökat med 1.  
+ 
+---
+
+### Test av CRON
+  
+---
+
+#####Testfall  (T18) - Syncning med fortnox
+
+* **Pre-requisite** - T1, T3, T4
+* **Krav** - 
+* **Förväntat utfall** - Varje morgon klockan 06:00 körs syncning av databasen.
+* **Beskrivning** - CRON kör syncning automatiskt klockan 06:00 varje morgon för att uppdatera den lokala databasen med ändringar gjorde på fortnox.  
+* **Utförande**  
+  * Ställ in tiden och vilket script som skall köras av CRON.
+  * Vänta till utsatt tid.  
+  * Scriptet körs och antingen lägger till eller uppdaterar en medlem i den lokala databasen.  
+
+---  
+
+#####Testfall  (T19) - Skicka mejl med eftersläntrare
+
+* **Pre-requisite** - T9
+* **Krav** - 2.2
+* **Förväntat utfall** - Måndagar klockan 10:00.
+* **Beskrivning** - CRON skickar ett mejl till den/de specificerade personerna som skall mottaga mejlet om eftersläntrare ifall det finns någon eftersläntrare. Detta sker varje måndag klockan 10:00.   
+* **Utförande**  
+  * Ställ in tiden och vilket script som skall köras av CRON.
+  * Vänta till utsatt tid.  
+  * Scriptet körs och finns det någon eftersläntrare (och som inte är inaktiva) så skickas det ett mejl till vald mailaddress.  
+
+---  
+
+#####Testfall  (T19) - Radera tag counter i medlemsdatabasen
+
+* **Pre-requisite** - T5, T6, T7, T14
+* **Krav** - 
+* **Förväntat utfall** - Den första dagen varje månad rensas kolumnen "tagcounter" på varje medlem.  
+* **Beskrivning** - CRON kallar på scriptet clear_tagcounter som rensar kolumnen tagcounter på varje medlem. Denna kolumn existerar för att minimera responstiden det tar att hämta top 5 statistiken. Den första dagen varje månad rensas denna kolumn för att top 5 statistiken skall börja om.    
+* **Utförande**  
+  * Ställ in tiden och vilket script som skall köras av CRON.
+  * Vänta till utsatt tid.  
+  * Scriptet körs och rensar tagcounter kolumnen på varje medlem.  
+  * Top 5 statistiken visar inte någon person då det inte finns någon som har taggat in. 
+
+--- 
+
+### Test av Hårdvara
+
+---
+
+#####Testfall  (T19) - Radera tag counter i medlemsdatabasen
+
+* **Pre-requisite** - 
+* **Krav** - 9.1 - 9.2
+* **Förväntat utfall** - RFID-läsaren läser av en tagg och via readern skickar ett tagevent till servern.    
+* **Beskrivning** - RFID-läsaren läser av en tagg som taggas. Taggen innehåller ett tagnummer som via readern skickas till databasen och läggs till i den lokala databasen.  
+* **Utförande**  
+  * Lägg tagg mot RFID-läsaren
+  * Readern får tagnummret av RFID-läsaren
+  * Readern skickar med en GET metod tagnummret till servern.  
+  * Servern lägger in taggen in den lokala databasen.  
+
+ 
+
