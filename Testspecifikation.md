@@ -211,6 +211,11 @@
 * **Krav** - 10.1.1
 * **Förväntat utfall** - Medlemmens information (Namn,Status,Utgångsdatum,Epost och taggningar denna månaden) renderas ut på sidan.  
 * **Beskrivning** - Test-medlemmen sätter sin bunda tag mot RFID-läsaren.  
+* **Utförande** 
+  * Användaren taggar in mot RFID-läsaren.  
+  * Server scriptet skickar ett JSON objekt till clienten.  
+  * EventSource i javascriptet på clientet tar emot JSON objektet.  
+  * Javascriptet tar ut informationen och renderar det på den statiska sidan som visas för användaren.  
 
 ---
 
@@ -218,7 +223,11 @@
 * **Pre-requisite** - De finns fem taggningar de senaste sju dagarna. 
 * **Krav** - 10.1.2 & 6.1
 * **Förväntat utfall** - Ett diagram visas på Intaggningssidan med de fem som har taggat mest de senaste sju dagarna.  
-* **Beskrivning** - Vi taggar in fem olika medlemmar på "Live-systemet" (Raspberryn).  
+* **Beskrivning** - Vi taggar in fem olika medlemmar på "Live-systemet" (Raspberryn).   
+* **Utförande**  
+  * Fem personer taggar mot RFID-läsaren med sina tags.  
+  * När femte personen taggat in så renderas en top 5 statistik ut på den statiska sidan.  
+  * Top 5 statistiken visar de fem personerna som taggat in flest gånger de senaste sju dagarna.
 
 ---
 
@@ -227,6 +236,10 @@
 * **Krav** - 10.1.2 & 6.1
 * **Förväntat utfall** - Ett diagram visas på Intaggningssidan med de fem som har taggat mest den senaste månaden.  
 * **Beskrivning** - Vi taggar in fem olika medlemmar på "Live-systemet" (Raspberryn). 
+* **Utförande**  
+  * Fem personer taggar mot RFID-läsaren med sina tags.  
+  * När femte personen taggat in så renderas en top 5 statistik ut på den statiska sidan.  
+  * Top 5 statistiken visar de fem personerna som taggat in flest gånger de senaste sju dagarna.
 
 ---
 
@@ -237,3 +250,7 @@
 * **Krav** - 1.3-1.6
 * **Förväntat utfall** - Samtliga diagram som visar tagins på sidan  /statistics ska uppdateras med ytterligare en tag.
 * **Beskrivning** - När en ny taggning görs så ska det synas i diagrammen på statistiksidan.
+* **Utförande**  
+  * Navigera till statistiksidan och notera siffrorna för timme, dag och månad.  
+  * En person taggar in mot RFID-läsaren.  
+  * Uppdatera statistiksidan och notera att siffrorna för timme, dag och månad hör ökat med 1.  
