@@ -6,10 +6,10 @@
 |---|---|---|---|---|  
 |1.1|Visa antalet kvinnor och män som tränar på gymmet|R8|Klart|[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)| 
 |1.2|Visa åldersgrupper på medlemmarna|R8|Klart|[T11](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik)|  
-|1.3|Visa antal taggningar per kön| R8| Klart|-|  
-|1.4|Antal taggningar per månad|R8|Klart|-|  
-|1.5|Antal taggningar per dag/veckovis|R8|Klart|-|
-|1.6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Klart|-|   
+|1.3|Visa antal taggningar per kön| R8| Klart|[T17](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-ytterligare-statistik)|  
+|1.4|Antal taggningar per månad|R8|Klart|[T17](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-ytterligare-statistik)|  
+|1.5|Antal taggningar per dag/veckovis|R8|Klart|[T17](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-ytterligare-statistik)|
+|1.6|När tränar medlemmar oftast på dygnet, Taggning vid tidpunkt|R8|Klart|[T17](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-ytterligare-statistik)|   
 
 ### Eftersläntrare  K2
 
