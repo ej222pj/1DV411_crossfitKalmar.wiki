@@ -189,7 +189,16 @@
 * **Utförande 1**  
   * Navigera till "Debt" sidan.  
   * Tryck på "Delete debt" på en vald person.  
-  * Sidan uppdateras 
+  * Sidan uppdateras och skulden är borta.  
+  * Navigera till personens sida.  
+  * Skulden skall vara bort här med.  
+
+* **Utförande 2**   
+  * Navigera till en användares sida.  
+  * Ta bort skulden.  
+  * Sidan uppdateras och skulden är borta.  
+  * Navigera till "Debt" sidan.  
+  * Skulden är borta även här.  
 
 ---
 
