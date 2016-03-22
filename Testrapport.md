@@ -80,4 +80,8 @@ Under lördagen (12/3) hade vi en sista deploy mot pajen och utförde flera manu
 |2016-03-12 |[T14](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t14---medlem-taggar-in) |Pass ✓|En medlem taggar in och får sin information visad|
 |2016-03-12 |[T16](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t16---top-5-taggningar) |Pass ✓|En medlem taggar in och top 5 statistik visas|
 |2016-03-12 |[T17](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t17---en-taggning-ska-synas-i-statistiken) |Pass ✓|Test av statistik - Taggning ändrar statistik för timme, dag och månad|
+|2016-03-12 |[T18](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t17---en-taggning-ska-synas-i-statistiken) |Pass ✓|Test av CRON - Syncning med fortnox|
+|2016-03-12 |[T19](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t17---en-taggning-ska-synas-i-statistiken) |Pass ✓|Test av CRON - Skicka mejl med eftersläntrare|
+|2016-03-12 |[T20](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t17---en-taggning-ska-synas-i-statistiken) |Pass ✓|Test av CRON- Radera tag counter i medlemsdatabasen|
+|2016-03-12 |[T21](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t17---en-taggning-ska-synas-i-statistiken) |Pass ✓|Testning av RFID-läsaren|
 ---
