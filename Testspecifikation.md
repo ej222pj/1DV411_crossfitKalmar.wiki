@@ -157,7 +157,13 @@
 * **Krav** - 1.2
 * **Förväntat utfall** - Ett diagram med åldersgrupper på medlemmar som tränar på gymmet skall visas på sidan  /statistics  
 * **Beskrivning** - När det tillkommer en ny medlem i databasen, som är exempelvis 22 år, skall antalet medlemmar på stapeln åldersgrupp 15-25, i åldersgruppdiagrammet, öka med en på statistik sidan.  
-
+* **Utförande** 
+  * Navigera till statistiksidan.  
+  * Scrolla längst ner och notera siffrorna i stapeldiagrammet för åldersgrupperna (t.ex. åldersgrupp 15-25). 
+  * Lägg till en ny person i den lokala databasen som är 22 år gammal.  
+  * Uppdatera statistiksidan.  
+  * Scrolla längst ner och notera att siffran för åldersgrupp 15-25 har ökat med 1.  
+  
 ---  
 ### Test av Nota
 
