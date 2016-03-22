@@ -21,7 +21,7 @@ Vi la de två första veckor med att kolla tutorials och provkoda i python för 
 
 ---  
 
-~~### R2 - Ny utvecklingsmiljö~~
+### R2 - Ny utvecklingsmiljö
 
 ~~**Beskrivning**~~
 
@@ -42,7 +42,7 @@ Vi lade första veckan för att få igång allas utvecklingsmiljö. Vissa i grup
 
 ---  
 
-~~### R3 - Branches~~
+### R3 - Branches
 
 ~~**Beskrivning**~~
 
@@ -63,7 +63,7 @@ Har fortfarande problem ibland med merge conflicts när vi skall dra ner den nya
   
 ---  
 
-~~### R4 - Komma igång~~
+### R4 - Komma igång
 
 ~~**Beskrivning**~~
 
@@ -83,7 +83,7 @@ Har fortfarande problem ibland med merge conflicts när vi skall dra ner den nya
 Vi kom igång bra efter de 2 första veckornas provande av Python3 och vi har haft en bra dialog med våran produktägare angående hela projektet.  
 
 ---
-~~### R5 - Fortnox API~~    
+### R5 - Fortnox API    
 
 ~~**Beskrivning**~~  
 ~~Hämta medlemmarna från kundens fortnox databas och föra in dem i den lokaladatabasen.~~  
@@ -103,7 +103,7 @@ Vi kom igång bra efter de 2 första veckornas provande av Python3 och vi har ha
 Vi har fått ordning på fortnox APIet och förstår det mer och mer. Har även integrerat med kunden fortnox och fått ner databasen och lagt in allt på den lokala databasen.  
   
 ---
-~~### R6 - Medlemsbanken~~  
+### R6 - Medlemsbanken  
 
 ~~**Beskrivning**~~
 
@@ -124,7 +124,7 @@ Vi har fått bygga om medlemsbanken allt eftersom vi fått feedback från kund e
 
 ---  
 
-~~### R7 - Eftersläntrarna~~  
+### R7 - Eftersläntrarna   
 
 ~~Krav - 2.1~~    
 
@@ -147,7 +147,7 @@ Att visa alla eftersläntrare har gått relativt smärtfritt. Vi hämtar ut alla
 
 ---  
 
-~~### R8 - Statistik~~  
+### R8 - Statistik  
   
 ~~Krav - 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6~~  
   
@@ -172,7 +172,7 @@ Statistiksidan är klar. Visar 6 olika grafer, allt från antal taggningar till 
 
 ---  
 
-~~### R9 - Övningsbank~~  
+### R9 - Övningsbank  
 
 ~~**Beskrivning**~~  
 
@@ -194,7 +194,7 @@ Statistiksidan är klar. Visar 6 olika grafer, allt från antal taggningar till 
   
 ---  
 
-~~### R10 - Blipp tävling~~  
+### R10 - Blipp tävling  
 
 ~~**Beskrivning**~~  
 
@@ -215,7 +215,7 @@ Blipptävlingen har vi tagit upp på tapeten nu i slutet när de flesta baskrave
   
 ---  
 
-~~### R11 - Leverans mot Rasberry Pi~~  
+### R11 - Leverans mot Rasberry Pi  
 
 ~~**Beskrivning**~~  
 
@@ -237,7 +237,7 @@ Haft flera leveranser mot våran Raspberry Pie och de flesta har varit smärtfri
 
 ---  
 
-~~### R12 - "Brand" i RFID-läsare~~
+### R12 - "Brand" i RFID-läsare
 
 ~~**Beskrivning**~~  
 
