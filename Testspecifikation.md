@@ -286,7 +286,7 @@
 
 ---  
 
-#####Testfall  (T19) - Radera tag counter i medlemsdatabasen
+#####Testfall  (T20) - Radera tag counter i medlemsdatabasen
 
 * **Pre-requisite** - T5, T6, T7, T14
 * **Krav** - 
@@ -304,7 +304,7 @@
 
 ---
 
-#####Testfall  (T19) - Radera tag counter i medlemsdatabasen
+#####Testfall  (T21) - Radera tag counter i medlemsdatabasen
 
 * **Pre-requisite** - 
 * **Krav** - 9.1 - 9.2
