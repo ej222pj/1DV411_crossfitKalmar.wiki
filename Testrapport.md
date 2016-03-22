@@ -56,7 +56,7 @@ Nästa vecka kommer vi testa bland annat den nya skuld-featuren samt Top-5 stati
 |2016-03-03 |[T12](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t12---l%C3%A4gga-till-en-nota) |Pass ✓|Lägga till nota|  
 |2016-03-03 |[T13](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t13---ta-bort-en-nota) |Pass ✓|Ta bort en nota|  
 #####Iterationskommentar
-Denna veckan uppdaterade vi statistiksidan så vi säkerhetsställa att den funkade ordentligt, därför fick vi testa om den. Samt har vi gjort testerna för "debt-sidan" som fungerar som den ska. 
+Denna veckan uppdaterade vi statistiksidan så vi ville säkerhetsställa att den funkade ordentligt, därför fick vi testa om den. Samt har vi gjort testerna för "debt-sidan" som fungerar som den ska. 
 
 ---
 
