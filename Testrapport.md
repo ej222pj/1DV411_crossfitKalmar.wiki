@@ -84,6 +84,6 @@ Under lördagen (12/3) hade vi en sista deploy mot pajen och utförde flera manu
 |2016-03-12 |[T19](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t19---skicka-mejl-med-eftersl%C3%A4ntrare) |Pass ✓|Test av CRON - Skicka mejl med eftersläntrare|
 |2016-03-12 |[T20](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t20---radera-tag-counter-i-medlemsdatabasen) |Pass ✓|Test av CRON - Radera tag counter i medlemsdatabasen|
 |2016-03-12 |[T21](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t21---radera-tag-counter-i-medlemsdatabasen) |Pass ✓|Testning av RFID-läsaren|
-|2016-03-12 |[T22](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t21---radera-tag-counter-i-medlemsdatabasen) |Fail ✗|Testning av RFID-läsaren. Försökte tagga fler än 1 tagg i sekunden men det loggas bara ett tagevent i databasen. Detta beror på att RFID-läsaren inte klarar av att läsa flera taggar i sekunden|
+|2016-03-12 |[T21](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t21---radera-tag-counter-i-medlemsdatabasen) |Fail ✗|Testning av RFID-läsaren. Försökte tagga fler än 1 tagg i sekunden men det loggas bara ett tagevent i databasen. Detta beror på att RFID-läsaren inte klarar av att läsa flera taggar i sekunden|
 
 ---
