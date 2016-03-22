@@ -72,7 +72,7 @@ Under lördagen (12/3) hade vi en sista deploy mot pajen och utförde flera manu
 |2016-03-12 |[T6](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall-6-t6---tagga-aktiverad-tag-och-visa-h%C3%A4ndelse) |Pass ✓| Tagga med en tag och en händelse skall visas |  
 |2016-03-12 |[T7](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t7---taggningh%C3%A4ndelse-till-databas) |Pass ✓|Tagga en tag och händelsen skall läggas till i den lokala databasen|  
 |2016-03-12 |[T8](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t8---stress-test-av-databas) |Pass ✓|Stress testa databasen för att se hur långsamt man hämtar X antal taggningar|  
-|2016-03-12 |[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-eftersl%C3%A4ntare) |Pass ✓|Testning av eftersläntrare|  
+|2016-03-12 |[T9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t9---testning-av-eftersl%C3%A4ntare) |Pass ✓|Testning av eftersläntrare|  
 |2016-03-12 |[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#test-av-statistik) |Pass ✓|Test av statistik - Antal kvinnor/män som tränar|  
 |2016-03-12 |[T11](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t11---visa-%C3%A5ldersgrupper-p%C3%A5-medlemmarna) |Pass ✓|Test av statistik - Åldersgrupper på medlemmar|
 |2016-03-12 |[T12](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t12---l%C3%A4gga-till-en-nota) |Pass ✓|Lägga till en skuld på en person|
