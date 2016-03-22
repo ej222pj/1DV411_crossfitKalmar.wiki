@@ -1,6 +1,6 @@
 ---  
 
-~~### R1 - Nytt språk~~
+### R1 - Nytt språk
 
 ~~**Beskrivning**~~
 
