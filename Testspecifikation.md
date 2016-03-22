@@ -192,7 +192,6 @@
   * Sidan uppdateras och skulden är borta.  
   * Navigera till personens sida.  
   * Skulden skall vara bort här med.  
-
 * **Utförande 2**   
   * Navigera till en användares sida.  
   * Ta bort skulden.  
