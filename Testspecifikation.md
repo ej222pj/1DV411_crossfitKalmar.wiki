@@ -196,3 +196,13 @@
 * **Krav** - 10.1.2 & 6.1
 * **Förväntat utfall** - Ett diagram visas på Intaggningssidan med de fem som har taggat mest den senaste månaden.  
 * **Beskrivning** - Vi taggar in fem olika medlemmar på "Live-systemet" (Raspberryn). 
+
+---
+
+### Test av ytterligare statistik
+#####Testfall  (T17) - En taggning ska synas i statistiken.
+
+* **Pre-requisite** - T14
+* **Krav** - 1.3-1.6
+* **Förväntat utfall** - Samtliga diagram som visar tagins på sidan  /statistics ska uppdateras med ytterligare en tag.
+* **Beskrivning** - När en ny taggning görs så ska det synas i diagrammen på statistiksidan.
