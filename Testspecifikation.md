@@ -24,7 +24,7 @@
 * **Förväntat utfall** - En medlem uppdateras i den lokala databasen, samt i fortnox databasen.
 * **Beskrivning** - Efter hämtning av alla medlemmar skall specifika medlemmar gå att uppdatera lokalt på databasen och då samtidigt uppdateras hos fortnox, om man till exempel uppdaterar en adress. Detta sker med funktionen, "update_customer", i fortnox.py.   
 * **Utförande**  
-  * På admin sidan går man in på en enskild användare.  
+  * På adminsidan går man in på en enskild användare.  
   * Tryck på "Edit user".  
   * Ändra fältet som skall ändras och tryck save.  
   * När användare trycker save kommer den "användare" som har uppdaterats först..   
@@ -42,8 +42,8 @@
 * **Förväntat utfall** - Databasen fylls i med medlemmarna som är hämtade från fortnox.
 * **Beskrivning** - Efter hämtning av alla medlemmar och att en databas skapats lokalt skall det gå att lägga in datan från fortnox i den lokala databasen. Detta sker med funktionen, "add_user_to_local_db_from_fortnox", i crosstag_server.py.  
 * **Utförande**  
-  * Utförande precis som i T1 för att få ett JSON object med kunderna.  
-  * När väl JSON objectet är hämtat så sker en koll på om en användare i JSON objectet redan finns i den lokala databasen.  
+  * Utförande precis som i T1 för att få ett JSON objekt med kunderna.  
+  * När väl JSON objektet är hämtat så sker en koll på om en användare i JSON objektet redan finns i den lokala databasen.  
   * Finns användaren inte så kallas add_user_to_local_db_from_fortnox automatiskt.  
   * add_user_to_local_db_from_fortnox lägger in användaren i databasen.   
 
@@ -57,7 +57,7 @@
 * **Beskrivning** - Uppdateringen skall ske när medlemmen redan existerar i den lokala databasen. Detta sker med funktionen, "update_user_in_local_db_from_fortnox", i crosstag_server.py.   
 * **Utförande**  
   * Utförande precis som i T1 vid hämtning av kunder från fortnox.  
-  * När väl JSON objectet är hämtat så sker en koll på om en användare i JSON objectet redan finns i den lokala databasen.  
+  * När väl JSON objektet är hämtat så sker en koll på om en användare i JSON objektet redan finns i den lokala databasen.  
   * Finns användaren så kallas update_user_in_local_db_from_fortnox automatiskt.  
   * update_user_in_local_db_from_fortnox uppdaterar användaren i den lokala databasen.   
 
@@ -71,9 +71,9 @@
 * **Beskrivning** - Stress testning av databasen på en dator och på Raspberry Pi:n genom att hämta data från databasen i tusental åt gången för att se vart "bristningsgränsen" går.  
 * **Utförande**  
   * Lägga in data i form av t.ex. taggningar i Tagevents tabellen.  
-  * Navigera till Statistik sidan.  
+  * Navigera till statistiksidan.  
   * Ta tiden för att se hur lång tid det tar att ladda allt.  
-  * Går det fort, läggs fler taggningar in i databasen.  
+  * Går det fort, läggs fler taggningar in i databasen och testet görs om.  
   * Går det sakta så har vi hittat bristningsgränsen och får optimera.  
 
 ---  
@@ -85,7 +85,7 @@
 * **Förväntat utfall** - En vald medlem skall länkas till den senast använda taggen när knappen, "link user to latest tag" har tryckts.
 * **Beskrivning** - Länkning skall ske av en tagg och en vald medlem i databasen. Detta sker med funktionen, "link_user_to_last_tag", i crosstag_server.py.  
 * **Utförande**  
-  * Navigera till vald användare på admin sidan.  
+  * Navigera till vald användare på adminsidan.  
   * Tryck "Edit user".  
   * Tagga en tagg mot RFID-läsaren.  
   * Tryck på "Link user to last tag" på användare sidan.  
@@ -103,8 +103,8 @@
   * En användare taggar mot RFID-läsaren.  
   * Javascriptet på den statiska sidan använder sig av EventSource för att göra en request mot "Stream" på servern.  
   * Finns det ett nytt tagevent (Det senaste index i db får inte vara det som var senast visat) så skickas..  
-  * .. den användaren som är länkad till taggen från servern upp till javascriptet som ett JSON object.  
-  * Javascriptet på den statiska sidan tar ut informationen och visar det för användare i HTML i cirka 10 sekunder.  
+  * .. den användaren som är länkad till taggen från servern upp till javascriptet som ett JSON objekt.  
+  * Javascriptet på den statiskasidan tar ut informationen och visar det för användare i HTML i cirka 10 sekunder.  
 
 
 ---  
@@ -118,7 +118,7 @@
 * **Utförande**  
   * En användare taggar mot RFID-läsaren.  
   * Tageventet sparas i databasen.  
-  * För att kolla upp det senaste tageventet navigerar man till "Last tagins" på admin sidan.  
+  * För att kolla upp det senaste tageventet navigerar man till "Last tagins" på adminsidan.  
   * "Last tagin" visar de 10 senaste taggningar, även den nyaste som precis taggats.  
 
 ---  
@@ -130,7 +130,7 @@
 * **Förväntat utfall** - En sida med aktiva(betalande) medlemmar ska visas på /inactive_check om det är över 2 veckor sedan senaste taggningen på specifika medlemmar.
 * **Beskrivning** - Om en medlem som betalar sin månadsavgift inte har taggat på över 2 veckor ska det visas i en egen sida för att ledningen ska kunna följa upp och se varför medlemmen inte har tränat.  
 * **Utförande**  
-  * Navigera till "Latecomers" på admin sidan.  
+  * Navigera till "Latecomers" på adminsidan.  
   * Ifall sidan är tom så finns det inga eftersläntrare.  
   * Visas en användare så har personen inte taggat in på 2 veckor av någon anledning.  
   * Sidan med latecomers visar information om användare för att man snabbt skall kunna ta kontakt med personen.  
