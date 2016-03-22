@@ -143,6 +143,12 @@
 * **Krav** - 1.1
 * **Förväntat utfall** - Ett diagram med antalet kvinnor och män som tränar på gymmet skall visas på sidan  /statistics  
 * **Beskrivning** - När det tillkommer nya medlemmar i databasen, kvinna/man, skall antalet medlemmar, kvinna/man, på statistik sidan öka.   
+* **Utförande** 
+  * Navigera till statistiksidan.  
+  * Scrolla längts ner och notera antalet kvinnor/män i pajdiagrammet.  
+  * Lägg till en ny man/kvinna i den lokala databasen.  
+  * Uppdatera statistiksidan.  
+  * Nu skall pajdiagrammet visas och siffrorna har ändrats.  
 
 ---
 #####Testfall  (T11) - Visa åldersgrupper på medlemmarna
