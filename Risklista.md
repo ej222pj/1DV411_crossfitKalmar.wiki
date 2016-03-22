@@ -1,9 +1,3 @@
-##Top 5 risker  
-1. R12 - prioritet: 22.5      
-2. R7 - prioritet: 20  
-4. R10 - prioritet: 16  
-5. R3 - prioritet: 9 
-
 ---  
 
 ~~### R1 - Nytt språk~~
@@ -48,20 +42,20 @@ Vi lade första veckan för att få igång allas utvecklingsmiljö. Vissa i grup
 
 ---  
 
-### R3 - Branches
+~~### R3 - Branches~~
 
-**Beskrivning**
+~~**Beskrivning**~~
 
-Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå arbetsflödet.
+~~Branches är nytt för samtliga i gruppen. Kan gå åt mycket tid att förstå arbetsflödet.~~
 
-* Sannolikhet: ~~4~~- 2
-* Konsekvens: 3
-* Prioritet: 9
+~~* Sannolikhet: ~~4~~- 2~~
+~~* Konsekvens: 3~~
+~~* Prioritet: 9~~
 
-**Strategi**
+~~**Strategi**~~
 
-* Samtliga har fått tillgång till ett dokument som beskriver hur det fungerar.
-* Ta hjälp av Johan Lundström.
+~~* Samtliga har fått tillgång till ett dokument som beskriver hur det fungerar.~~
+~~* Ta hjälp av Johan Lundström.~~
 
 ###Kommentar  
 
@@ -130,22 +124,22 @@ Vi har fått bygga om medlemsbanken allt eftersom vi fått feedback från kund e
 
 ---  
 
-### R7 - Eftersläntrarna  
+~~### R7 - Eftersläntrarna~~  
 
-Krav - 2.1    
+~~Krav - 2.1~~    
 
-**Beskrivning**  
+~~**Beskrivning**~~  
 
-Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.  
+~~Hantera medlemmar som inte varit och tränat på länge eller rent ut av inte har taggat. Har de inte tränat på länge vill gymägarna ha en notis om vilken person det är så att de kan kontakta dem.~~  
 
-* Sannolikhet: 4
-* Konsekvens: 5  
-* Prioritet: 20   
+~~* Sannolikhet: 4~~
+~~* Konsekvens: 5~~  
+~~* Prioritet: 20~~   
 
-**Strategi**   
+~~**Strategi**~~   
 
-* Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.  
-* Välja ut i vilken form ägarna skall få notis, via mejl?  
+~~* Hantera alla tagevents och sortera dem efter datum för att kunna se vem som inte tränat på länge.~~  
+~~* Välja ut i vilken form ägarna skall få notis, via mejl?~~  
 
 ###Kommentar  
 
@@ -200,20 +194,20 @@ Statistiksidan är klar. Visar 6 olika grafer, allt från antal taggningar till 
   
 ---  
 
-### R10 - Blipp tävling  
+~~### R10 - Blipp tävling~~  
 
-**Beskrivning**  
+~~**Beskrivning**~~  
 
-Ge medlemmarna en "morot" för att verkligen tagga in sig vid träning. Den som tränar mest vinner något. Måste ha koll på alla medlemmars tagevents.  
+~~Ge medlemmarna en "morot" för att verkligen tagga in sig vid träning. Den som tränar mest vinner något. Måste ha koll på alla medlemmars tagevents.~~  
 
-* Sannolikhet: 4  
-* Konsekvens: 4  
-* Prioritet: 16  
+~~* Sannolikhet: 4~~  
+~~* Konsekvens: 4~~  
+~~* Prioritet: 16~~  
 
-**Strategi** 
+~~**Strategi**~~ 
 
-* Hantera varje medlems tagevents och spara undan dem  
-* Ge ägarna chansen att få reda på vem personen är som "vunnit"  
+~~* Hantera varje medlems tagevents och spara undan dem~~  
+~~* Ge ägarna chansen att få reda på vem personen är som "vunnit"~~  
 
 ##Kommentar  
 
