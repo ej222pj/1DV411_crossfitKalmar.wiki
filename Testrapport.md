@@ -51,8 +51,8 @@ Nästa vecka kommer vi testa bland annat den nya skuld-featuren samt Top-5 stati
 
 |Datum |Testfall |Status |Kommentar |
 |---|---|---|---|
-|2016-03-07 |[T12](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t12---l%C3%A4gga-till-en-nota) |Pass ✓|Lägga till nota|  
-
+|2016-03-02 |[T10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t10---antalet-kvinnor-och-m%C3%A4n-som-tr%C3%A4nar-p%C3%A5-gymmet-ska-visas) |Pass ✓| Test av statistik|
+|2016-03-02 |[T11](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t11---visa-%C3%A5ldersgrupper-p%C3%A5-medlemmarna) |Pass ✓|Test av statistik|
 ---
 
 #### Iteration 7, Vecka 10  
