@@ -47,6 +47,14 @@ Nästa vecka kommer vi testa bland annat den nya skuld-featuren samt Top-5 stati
 
 ---
 
+#### Iteration 6, Vecka 9
+
+|Datum |Testfall |Status |Kommentar |
+|---|---|---|---|
+|2016-03-07 |[T12](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t12---l%C3%A4gga-till-en-nota) |Pass ✓|Lägga till nota|  
+
+---
+
 #### Iteration 7, Vecka 10  
 ---
 |Datum |Testfall |Status |Kommentar |
