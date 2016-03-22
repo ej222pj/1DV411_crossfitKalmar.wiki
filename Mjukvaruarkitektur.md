@@ -29,12 +29,12 @@ def exampel_method(tag_id)
 I exemplet ovan skickar readern ett tagevent med ett id till en URL. I crosstag servern får man anropet och tar emot ID:et som sedan hanteras, till exempel lagra det i databasen.  
     
 ---
-### Arkitektur modell  
+### Arkitekturmodell  
 ![Arkitektur Model](http://i.imgur.com/btcNKvn.png)  
 ---
 ### Klasser  
 ![class diagram](http://i.imgur.com/93YGRzP.png)
 ---
-### Databas Diagram
+### Databasdiagram
 ![databas diagram](http://i.imgur.com/L4eqWG7.png?1)
 ---
