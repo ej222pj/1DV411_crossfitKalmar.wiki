@@ -54,7 +54,12 @@
 * **Pre-requisite** - T3.   
 * **Krav** - K3.3  
 * **Förväntat utfall** - En medlem uppdateras på den lokala databasen när en synkning av fortnox databasen skett.
-* **Beskrivning** - Uppdateringen skall ske när medlemmen redan existerar i den lokala databasen. Detta sker med funktionen, "update_user_in_local_db_from_fortnox", i crosstag_server.py.  
+* **Beskrivning** - Uppdateringen skall ske när medlemmen redan existerar i den lokala databasen. Detta sker med funktionen, "update_user_in_local_db_from_fortnox", i crosstag_server.py.   
+* **Utförande**  
+  * Utförande precis som i T1 vid hämtning av kunder från fortnox.  
+  * När väl JSON objectet är hämtat så sker en koll på om en användare i JSON objectet redan finns i den lokala databasen.  
+  * Finns användaren så kallas update_user_in_local_db_from_fortnox automatiskt.  
+  * update_user_in_local_db_from_fortnox uppdaterar användaren i den lokala databasen.   
 
 ---  
 
@@ -63,7 +68,13 @@
 * **Pre-requisite** - T3.   
 * **Krav** - K11.1  
 * **Förväntat utfall** - Databasen blir seg på datorn/Raspberry Pi:n.
-* **Beskrivning** - Stress testning av databasen på en dator och på Raspberry Pi:n genom att hämta data från databasen i tusental åt gången för att se vart "bristningsgränsen" går.
+* **Beskrivning** - Stress testning av databasen på en dator och på Raspberry Pi:n genom att hämta data från databasen i tusental åt gången för att se vart "bristningsgränsen" går.  
+* **Utförande**  
+  * Lägga in data i form av t.ex. taggningar i Tagevents tabellen.  
+  * Navigera till Statistik sidan.  
+  * Ta tiden för att se hur lång tid det tar att ladda allt.  
+  * Går det fort, läggs fler taggningar in i databasen.  
+  * Går det sakta så har vi hittat bristningsgränsen och får optimera.  
 
 ---  
 ### Test av taggningar
@@ -73,6 +84,12 @@
 * **Krav** - 7.1  
 * **Förväntat utfall** - En vald medlem skall länkas till den senast använda taggen när knappen, "link user to latest tag" har tryckts.
 * **Beskrivning** - Länkning skall ske av en tagg och en vald medlem i databasen. Detta sker med funktionen, "link_user_to_last_tag", i crosstag_server.py.  
+* **Utförande**  
+  * Navigera till vald användare på admin sidan.  
+  * Tryck "Edit user".  
+  * Tagga en tagg mot RFID-läsaren.  
+  * Tryck på "Link user to last tag" på användare sidan.  
+  * Sidan laddas om och användaren har tilldelats en tagg.  
 
 ---  
 
@@ -80,8 +97,15 @@
 
 * **Pre-requisite** - T5.   
 * **Krav** - 9.1  
-* **Förväntat utfall** - En händelse ska visas på vår nuvarande viewer (Terminal just nu, 2016-02-23, statisk html-sida senare) när en taggning skett.
-* **Beskrivning** - En händelse skall visas på vår viewer när en aktiv tag, dvs en tag som är länkad till användare, har taggat in. Denna visning av händelse sker i funktionen "print_user", i crosstag_viewer.py. 
+* **Förväntat utfall** - En händelse ska visas på vår statisk html-sida när en taggning skett.
+* **Beskrivning** - En händelse skall visas på vår statiska sida när en aktiv tag, dvs en tag som är länkad till användare, har taggat in. Den statiska sidan använder sig av EventSource (javascript) för att leta nya tagevents och detta ger genom requests mot funktionen "stream" i servern.    
+* **Utförande** 
+  * En användare taggar mot RFID-läsaren.  
+  * Javascriptet på den statiska sidan använder sig av EventSource för att göra en request mot "Stream" på servern.  
+  * Finns det ett nytt tagevent (Det senaste index i db får inte vara det som var senast visat) så skickas..  
+  * .. den användaren som är länkad till taggen från servern upp till javascriptet som ett JSON object.  
+  * Javascriptet på den statiska sidan tar ut informationen och visar det för användare i HTML i cirka 10 sekunder.  
+
 
 ---  
 
@@ -90,7 +114,12 @@
 * **Pre-requisite** - T5.   
 * **Krav** - 9.2  
 * **Förväntat utfall** - Efter en taggning har skett skall en post på detta finnas i databasen.
-* **Beskrivning** - När en användare har taggat in med sin tag skall det komma en post om detta i databasen, innehålllandes medlemmens tagnummer, datum och användar id. Detta sker i funktionen "tagevent", i crosstag_server.py. 
+* **Beskrivning** - När en användare har taggat in med sin tag skall det komma en post om detta i databasen, innehålllandes medlemmens tagnummer, datum och användar id. Detta sker i funktionen "tagevent", i crosstag_server.py.  
+* **Utförande**  
+  * En användare taggar mot RFID-läsaren.  
+  * Tageventet sparas i databasen.  
+  * För att kolla upp det senaste tageventet navigerar man till "Last tagins" på admin sidan.  
+  * "Last tagin" visar de 10 senaste taggningar, även den nyaste som precis taggats.  
 
 ---  
 ### Test av Eftersläntare
@@ -99,7 +128,12 @@
 * **Pre-requisite** - T5   
 * **Krav** - K2
 * **Förväntat utfall** - En sida med aktiva(betalande) medlemmar ska visas på /inactive_check om det är över 2 veckor sedan senaste taggningen på specifika medlemmar.
-* **Beskrivning** - Om en medlem som betalar sin månadsavgift inte har taggat på över 2 veckor ska det visas i en egen sida för att ledningen ska kunna följa upp och se varför medlemmen inte har tränat.
+* **Beskrivning** - Om en medlem som betalar sin månadsavgift inte har taggat på över 2 veckor ska det visas i en egen sida för att ledningen ska kunna följa upp och se varför medlemmen inte har tränat.  
+* ***Utförande**  
+  * Navigera till "Latecomers" på admin sidan.  
+  * Ifall sidan är tom så finns det inga eftersläntrare.  
+  * Visas en användare så har personen inte taggat in på 2 veckor av någon anledning.  
+  * Sidan med latecomers visar information om användare för att man snabbt skall kunna ta kontakt med personen.  
 
 ---
 ### Test av Statistik
