@@ -60,7 +60,7 @@ Nästa vecka kommer vi testa bland annat den nya skuld-featuren samt Top-5 stati
 ---
  
 ######Sluttester  
-Under lördagen (12/3) hade vi en sista deploy mot pajen och utförde flera manuella tester för att säkerställa att allt fungerade.     
+Under lördagen (12/3) hade vi en sista deploy mot pajen och utförde flera manuella tester för att säkerställa att allt fungerade. Vi testade varje testfall igen och säkerställde att allt fungerade. Vi testade även att stresstesta RFID-läsaren och insåg att den inte klarar av för tung belastning, man kan inte tagga flera taggar i sekunden utan den läser bara av den första och registrerar den.
 
 |Datum |Testfall |Status |Kommentar |
 |---|---|---|---|
