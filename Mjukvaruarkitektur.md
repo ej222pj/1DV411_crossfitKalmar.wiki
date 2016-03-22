@@ -30,7 +30,11 @@ I exemplet ovan skickar readern ett tagevent med ett id till en URL. I crosstag 
     
 ---
 ### Arkitekturmodell  
+
+#####Hårdvaruarkitektur
 ![Modell av hårdvaran](http://i.imgur.com/1YD08FY.png)  
+  
+#####Mjukvaruarkitektur
 ![Modell av mjukvaran](http://i.imgur.com/clJHzLW.png)  
 ---
 ### Klasser  
