@@ -129,7 +129,7 @@
 * **Krav** - K2
 * **Förväntat utfall** - En sida med aktiva(betalande) medlemmar ska visas på /inactive_check om det är över 2 veckor sedan senaste taggningen på specifika medlemmar.
 * **Beskrivning** - Om en medlem som betalar sin månadsavgift inte har taggat på över 2 veckor ska det visas i en egen sida för att ledningen ska kunna följa upp och se varför medlemmen inte har tränat.  
-* ***Utförande**  
+* **Utförande**  
   * Navigera till "Latecomers" på admin sidan.  
   * Ifall sidan är tom så finns det inga eftersläntrare.  
   * Visas en användare så har personen inte taggat in på 2 veckor av någon anledning.  
