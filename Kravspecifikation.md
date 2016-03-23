@@ -68,7 +68,7 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Klart|[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar)[T16](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t16---top-5-taggningar)|  
+|6.1|Lösa så att man kan visa vem som har tränat mest under en specifik tid|R10|Klart|[T15](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t15---top-5-taggningar),[T16](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t16---top-5-taggningar)|  
 |6.2|Göra någon sorts tävling av bippandet|R10|Klart|-|  
 
 
@@ -83,7 +83,7 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|8.1|Kunden vill ha en nota för medlemmar som sedan kan betalas vid ett senare tillfälle |- | Klart|-|  
+|8.1|Kunden vill ha en nota för medlemmar som sedan kan betalas vid ett senare tillfälle |- | Klart|[T12](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t12---l%C3%A4gga-till-en-nota),[T13](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Testspecifikation#testfall--t13---ta-bort-en-nota)|  
 
 
 
