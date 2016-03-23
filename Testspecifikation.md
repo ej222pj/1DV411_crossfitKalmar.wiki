@@ -165,6 +165,20 @@
   * Scrolla längst ner och notera att siffran för åldersgrupp 15-25 har ökat med 1.  
   
 ---  
+
+#####Testfall  (T17) - En taggning ska synas i statistiken.
+
+* **Pre-requisite** - T14
+* **Krav** - 1.3-1.6
+* **Förväntat utfall** - Samtliga diagram som visar tagins på sidan  /statistics ska uppdateras med ytterligare en tag.
+* **Beskrivning** - När en ny taggning görs så ska det synas i diagrammen på statistiksidan.
+* **Utförande**  
+  * Navigera till statistiksidan och notera siffrorna för timme, dag och månad.  
+  * En person taggar in mot RFID-läsaren.  
+  * Uppdatera statistiksidan och notera att siffrorna för timme, dag och månad hör ökat med 1.  
+ 
+
+---  
 ### Test av Nota
 
 #####Testfall  (T12) - Lägga till en nota.  
@@ -242,20 +256,6 @@
 
 ---
 
-### Test av ytterligare statistik
-#####Testfall  (T17) - En taggning ska synas i statistiken.
-
-* **Pre-requisite** - T14
-* **Krav** - 1.3-1.6
-* **Förväntat utfall** - Samtliga diagram som visar tagins på sidan  /statistics ska uppdateras med ytterligare en tag.
-* **Beskrivning** - När en ny taggning görs så ska det synas i diagrammen på statistiksidan.
-* **Utförande**  
-  * Navigera till statistiksidan och notera siffrorna för timme, dag och månad.  
-  * En person taggar in mot RFID-läsaren.  
-  * Uppdatera statistiksidan och notera att siffrorna för timme, dag och månad hör ökat med 1.  
- 
----
-
 ### Test av CRON
   
 ---
@@ -317,4 +317,3 @@
   * Servern lägger in taggen in den lokala databasen.  
 
  
-
