@@ -217,8 +217,6 @@
 
 ### Test av Intaggningssida
 
----
-
 #####Testfall  (T14) - Medlem taggar in.  
 * **Pre-requisite** - Medlem är kopplad till tagg 
 * **Krav** - 10.1.1
@@ -257,8 +255,6 @@
 ---
 
 ### Test av CRON
-  
----
 
 #####Testfall  (T18) - Syncning med fortnox
 
@@ -301,8 +297,6 @@
 --- 
 
 ### Test av Hårdvara
-
----
 
 #####Testfall  (T21) - Radera tag counter i medlemsdatabasen
 
