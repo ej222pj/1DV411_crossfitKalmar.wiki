@@ -9,3 +9,9 @@
 [Iterationsplan 5 - vecka 8](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-5-V8)  
 
 [Iterationsplan 6 - vecka 9](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-6-V9)
+
+[Iterationsplan 7 - vecka 10](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-6-V9)  
+
+[Iterationsplan 8 - vecka 11](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-6-V9)  
+
+[Iterationsplan 9 - vecka 12](https://github.com/ej222pj/1DV411_crossfitKalmar/wiki/Iterationsplan-6-V9)  
