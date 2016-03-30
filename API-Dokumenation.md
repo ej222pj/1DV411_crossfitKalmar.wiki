@@ -119,7 +119,7 @@ Description : Deletes the specified User locally (not on fortnox).
 Request : /tagin_user  
 Method : POST/GET  
 Params : None  
-Return : Renders html page for with form for tagging in user (manually for testing)   
+Return : Renders html page for with form for tagging in user (mainly for testing)   
 Description : Reads the form posted on tagin_user.html (if posted) and stores statistics in the normal way. This page is for manually testing tagging in.   
 
 ---  
