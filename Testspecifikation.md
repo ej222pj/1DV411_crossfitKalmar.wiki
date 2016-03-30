@@ -298,7 +298,7 @@
 
 ### Test av Hårdvara
 
-#####Testfall  (T21) - Radera tag counter i medlemsdatabasen
+#####Testfall  (T21) - Test av läsare
 
 * **Pre-requisite** - 
 * **Krav** - 9.1 - 9.2
