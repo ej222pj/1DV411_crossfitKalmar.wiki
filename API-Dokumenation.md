@@ -258,12 +258,4 @@ Params : user_index INTEGER
 Return : If method GET it renders edit_user html page, if form is posted it will return user_page listing the user with specified index    
 Description : If method GET it renders edit_user html page, if form is posted it will return user_page listing the user with specified index   
 
----  
-
-Request : /edit_user/<user_index>  
-Method : GET/POST  
-Params : user_index INTEGER  
-Return : If method GET it renders edit_user html page, if form is posted it will return user_page listing the user with specified index    
-Description : If method GET it renders edit_user html page, if form is posted it will return user_page listing the user with specified index   
-
 
