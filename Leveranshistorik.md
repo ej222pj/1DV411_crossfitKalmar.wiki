@@ -46,9 +46,13 @@ Idag levererade vi en ny release av Crosstag till Johan Roth. Vi visade den stat
   
 Levererade till kunden det slutliga som vi har utvecklat. De var nöjda med arbetet och såg fram emot att börja testköra det. Dock hittade vi en bugg i programmet på "Last Tagins" att den visade 2 taggar. Vi kom överens om att en slutleverans sker nästa måndag (21/3) med en tillhörande lathund.  
 
+## Vecka 12
+
 ### Måndag 21/3-16
 
 Vi levererade användarmanualer till kund. De hade tyvärr inte hunnit testa systemet något ännu.
+
+## Vecka 13
 
 ### Onsdag 30/3-16
 
