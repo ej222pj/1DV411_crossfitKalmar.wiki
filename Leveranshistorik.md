@@ -50,7 +50,7 @@ Levererade till kunden det slutliga som vi har utvecklat. De var nöjda med arbe
 
 ### Måndag 21/3-16
 
-Vi levererade användarmanualer till kund. De hade tyvärr inte hunnit testa systemet något ännu.
+Buggen fixad. Vi levererade användarmanualer till kund. De hade tyvärr inte hunnit testa systemet något ännu.
 
 ## Vecka 13
 
