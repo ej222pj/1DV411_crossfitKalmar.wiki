@@ -37,9 +37,6 @@ I exemplet ovan skickar readern ett tagevent med ett id till en URL. I crosstag 
 #####Mjukvaruarkitektur
 ![Modell av mjukvaran](http://i.imgur.com/IJjk7rA.png)  
 ---
-### Klasser  
-![class diagram](http://i.imgur.com/93YGRzP.png)
----
 ### Databasdiagram
 ![databas diagram](http://i.imgur.com/L4eqWG7.png?1)
 ---
