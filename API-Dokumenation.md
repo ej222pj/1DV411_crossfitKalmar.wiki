@@ -14,7 +14,7 @@ Description : Renders a static page for the tagin view. Shows the person who tag
 Request : /crosstag/v1.0/get_events_from_user_by_tag_id/<tag_id>  
 Method : GET  
 Params : tag_id, STRING  
-Return : {'value'} , OBJECT
+Return : {'value'} , OBJECT  
 Description : Gets all tags last month for specified user.
 
 ---
@@ -22,7 +22,7 @@ Description : Gets all tags last month for specified user.
 Request :/crosstag/v1.0/tagevent/<tag_id>  
 Method : GET  
 Params : tag_id, STRING  
-Return : STRING
+Return : STRING  
 Description : Creates Tagevent, DetailedTagevent and increments the tagcounter in the User with the tagID and commits this to the database. The string returned is a concatenated string containing a timestamp and the tagged ID.
 
 ---
@@ -30,7 +30,7 @@ Description : Creates Tagevent, DetailedTagevent and increments the tagcounter i
 Request : /crosstag/v1.0/static_top_five 
 Method : GET  
 Params : tag_id, STRING  
-Return : {'name', 'amount'} JSON-OBJ in numeric array 
+Return : {'name', 'amount'} JSON-OBJ in numeric array   
 Description : This function creates an array containing objects containing a name and amount of tags of the fetched Users. It returns it in JSON format.
 
 ---
@@ -38,7 +38,7 @@ Description : This function creates an array containing objects containing a nam
 Request : /crosstag/v1.0/last_tagin  
 Method : GET  
 Params : None  
-Return : Tagevent in JSON format  
+Return : Tagevent in JSON format   
 Description : This function fetches the last Tagevent from the database, creates an object and returns in JSON format.  
 
 
@@ -47,7 +47,7 @@ Description : This function fetches the last Tagevent from the database, creates
 Request : /crosstag/v1.0/get_user_data_tag/<tag_id>  
 Method : GET  
 Params : tag_id string  
-Return : User in JSON format  
+Return : User in JSON format   
 Description : This function fetches a User with specified tag_id and returns it in a JSON format.  
 
 ---
@@ -55,7 +55,7 @@ Description : This function fetches a User with specified tag_id and returns it 
 Request : /all_tagevents  
 Method : GET  
 Params : None  
-Return : HTML page containing array of Tagevents  
+Return : HTML page containing array of Tagevents   
 Description : Template engine renders an HTML page listing all Tagevents from newest to oldest. 
  
 ---
@@ -63,7 +63,7 @@ Description : Template engine renders an HTML page listing all Tagevents from ne
 Request : /all_users/<filter>    
 Method : GET  
 Params : filter, STRING  
-Return : HTML page containing array of Users
+Return : HTML page containing array of Users   
 Description : Template engine renders an HTML page listing all Users with a filter option on the status of the Users.  
 
 ---
@@ -71,7 +71,7 @@ Description : Template engine renders an HTML page listing all Users with a filt
 Request : /crosstag/v1.0/get_user_data_tag_dict/<tag_id>  
 Method : GET  
 Params : tag_id, STRING  
-Return : User, OBJECT  
+Return : User, OBJECT   
 Description : Returns a user based on tag_id, in form of a dictionary  
 
 ---  
