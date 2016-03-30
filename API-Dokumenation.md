@@ -63,8 +63,8 @@ Description : Template engine renders an HTML page listing all Tagevents from ne
 Request : /all_users/<filter>    
 Method : GET  
 Params : filter, STRING  
-Return : HTML page containing array of Tagevents  
-Description : Template engine renders an HTML page listing all Tagevents from newest to oldest filtered.  
+Return : HTML page containing array of Users
+Description : Template engine renders an HTML page listing all Users with a filter option on the status of the Users.  
 
 ---
 
