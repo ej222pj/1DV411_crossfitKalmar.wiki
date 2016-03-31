@@ -13,7 +13,7 @@ Det huvudsakliga målet med projektet är att förbättra Crossfit Kalmars medle
 Systemet kommer att underlätta för ägarna till Crossfit Kalmar att hantera sina medlemmars kontaktuppgifter. Istället för att använda excelfiler som medlemsregister, så kommer systemet att tillföra en databas där ägarna kan lägga till och redigera medlemmar enkelt via ett admin interface. Ägarna kommer även att få användning av en statistiksida för att kunna läsa av information om hur ofta medlemmarna tränar och annan bra information.  
 Medlemmarna kommer taga in varje gång de kommer till gymmet och kan där med se hur ofta de tränar, och vid varje taggning så kommer medlemmen få information om deras konto med statistik och information om deras bindningstid etc. Tanken är även att medlemmar ska kunna se mer statistik från övningar vid taggning
 
-**Linkande system**
+**Liknande system**
 
 De flesta gym har någon form av taggningssystem. Allt från att kunna öppna dörren när gymmet är obemannat men även för att hålla koll på när och hur ofta medlemmar tränar. En del av projektgruppen tränar på olika gym runt om i Kalmar och kan därför jämföra vårat system vi bygger med befintliga från de andra gymmen och få idéer men även göra förbättring gentemot dessa befintliga tag-system.
 
